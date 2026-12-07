@@ -13,7 +13,7 @@ Site language is Finnish; `/en/` (English) and `/sv/` (Swedish) come in stage 2.
 | Firebase project | `teoriakoe-web` (Hosting only, Spark plan) |
 | GitHub repo | `tutenstein/teoriakoe-web`, private |
 | Contact email | `metinozetle@gmail.com` (same as the current support page) |
-| Publisher on `/tietoa/` | **TODO** – owner's name as shown as the App Store seller. Until then the site says "itsenäinen kehittäjä". |
+| Publisher / data controller | Salih Enes Metin, as already named in the app's published privacy policy (`publisher` in `site.config.js`) |
 | App Store link | Plain store link. **TODO** – replace with the App Store Connect campaign link (`ct=web_teoriakoefi`) in `site.config.js`. |
 | Video | None yet. **TODO** – unlisted YouTube id goes to `youtubeId` in `site.config.js`. |
 | Swedish | Stage 2 |
@@ -92,6 +92,11 @@ places an ad slot; `{{quiz}}`, `{{search}}`, `{{groups}}` and `{{signs}}` place 
 A section titled `## Usein kysytyt kysymykset` with `###` questions becomes an accordion and
 `FAQPage` JSON-LD.
 
+Test providers change on 1.1.2027: until the end of 2026 Ajovarma runs all theory and driving
+tests; from 2027 Traficom's providers differ by town (DEKRA Katsastus, CityKuljettajat, and
+Ajovarma for driving tests in Espoo and Helsinki). Pages therefore point readers to Traficom's
+list of service locations instead of naming one provider. Review `/teoriakoe/` pages in January 2027.
+
 Facts about the driving licence, the theory test, prices and age limits come only from
 traficom.fi, ajovarma.fi and Finlex, and every article lists its sources. Prices always carry
 their year. The site never names the source of the app's practice questions, never claims to be
@@ -148,10 +153,14 @@ Google-certified CMP only come with AdSense.
 - **Sign texts** – written for this site from Tieliikennelaki 729/2018 (sections 75–83 and
   annex 3, Finlex). Finnish legislation is not protected by copyright (Copyright Act, section 9).
 - **Font** – Manrope, SIL Open Font License 1.1; subset to Latin and served from this site.
-- **Store badges** – **TODO:** add the official badges unmodified as
-  `static/badges/app-store-fi.svg` (Apple Marketing Tools, Finnish "Lataa App Storesta") and
-  `static/badges/google-play-fi.svg` (Google Play badge generator, Finnish). The build uses
-  them automatically; until then plain text buttons are shown.
+- **Store badges** – the official badges, unmodified:
+  `static/badges/app-store-fi.svg` (Apple Marketing Tools, Finnish black badge:
+  `https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/fi-fi?size=250x83`)
+  and `static/badges/google-play-fi.png` (Google Play, Finnish:
+  `https://play.google.com/intl/en_us/badges/static/images/badges/fi_badge_web_generic.png`).
+  Both are shown at the same visible height (52 px). Apple and Google allow these badges only
+  unmodified and only as links to the app's store pages. Without the files the build falls
+  back to plain text buttons.
 
 ## AdSense stage (only when the owner says traffic is enough)
 
