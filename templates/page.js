@@ -82,7 +82,7 @@ ${sources(data.sources, data.updated)}
     updated: data.updated,
     faq: rendered.faq,
     ogType: isArticle ? 'article' : 'website',
-    scripts: data.layout === 'quiz' ? ['quiz'] : [],
+    scripts: [...(data.layout === 'quiz' ? ['quiz'] : []), ...(html.includes('data-calc') ? ['calculator'] : [])],
     jsonld
   };
 }

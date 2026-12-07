@@ -2,8 +2,8 @@
 export default {
   name: 'Teoriakoe FI',
   slogan: 'Harjoittele ajokortin teoriakokeeseen',
-  domain: 'teoriakoefi.fi',
-  origin: 'https://teoriakoefi.fi',
+  domain: 'teoria-koe.fi',
+  origin: 'https://teoria-koe.fi',
   lang: 'fi',
   locale: 'fi_FI',
   email: 'metinozetle@gmail.com',
@@ -12,12 +12,20 @@ export default {
   publisher: 'Salih Enes Metin',
   appStore: {
     id: '6821930495',
-    // TODO: replace with the App Store Connect campaign link (ct=web_teoriakoefi).
-    url: 'https://apps.apple.com/fi/app/id6821930495'
+    // Plain store link, used while there is no provider token.
+    url: 'https://apps.apple.com/fi/app/id6821930495',
+    // TODO: App Store Connect provider token (the `pt` value of a campaign
+    // link). Once set, every App Store link carries ct=web-<campaign>.
+    providerToken: null
   },
   play: {
     package: 'fi.roadsigns.finnish_road_signs'
   },
+  // utm_source of the Play referrer; campaign names are described in README.
+  campaignSource: 'teoria-koe-fi',
+  // The one sentence that describes Premium. Plan types and prices are set in
+  // the stores and may change, so the site names neither.
+  premiumNote: 'Premium on vapaaehtoinen tilaus. Vaihtoehdot ja hinta näkyvät sovelluksessa.',
   // TODO: unlisted YouTube video id for the home page; null hides the video block.
   youtubeId: null,
   // Read-only source for `npm run sync`. Never written to.

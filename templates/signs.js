@@ -241,18 +241,34 @@ ${cta(ctx, group.url, {
 ${content ? sources(data.sources, data.updated) : ''}
 </article>
 </div>`;
+  const description = clip(data.description || `${group.dfi} Ryhmän ${group.id} kaikki ${group.signs.length} merkkiä kuvineen.`);
   return {
     url: group.url,
     kind: 'group',
     title: data.title || fit(`${group.fi} – merkit ja merkitykset`),
-    description: clip(data.description || `${group.dfi} Ryhmän ${group.id} kaikki ${group.signs.length} merkkiä kuvineen.`),
+    description,
     body,
     breadcrumbs: crumbs,
     noindex: !content,
     sitemap: 'signs',
     updated: data.updated,
     faq: rendered.faq,
-    scripts: []
+    scripts: [],
+    jsonld: [collectionPage(ctx, group.url, data.h1 || group.fi, description)]
+  };
+}
+
+// Hub and group pages list signs; the sign pages carry their own ImageObject.
+function collectionPage(ctx, url, name, description) {
+  const { origin } = ctx.config;
+  return {
+    '@type': 'CollectionPage',
+    '@id': `${origin}${url}#sivu`,
+    url: origin + url,
+    name,
+    description,
+    inLanguage: 'fi',
+    isPartOf: { '@id': `${origin}/#sivusto` }
   };
 }
 
@@ -312,6 +328,7 @@ ${sources(data.sources, data.updated)}
     sitemap: 'signs',
     updated: data.updated,
     faq: rendered.faq,
-    scripts: ['search']
+    scripts: ['search'],
+    jsonld: [collectionPage(ctx, HUB_URL, data.h1, data.description)]
   };
 }

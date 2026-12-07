@@ -7,7 +7,8 @@ import config from '../site.config.js';
 import { Assets } from './lib/assets.js';
 import { parseFrontmatter } from './lib/frontmatter.js';
 import { createMarkdown } from './lib/markdown.js';
-import { adSlot, compareTable, screenshots } from '../templates/components.js';
+import { adSlot, campaignSlug, compareTable, MAX_CAMPAIGN, passCalculator, screenshots } from '../templates/components.js';
+import { signCodeSlug } from './lib/text.js';
 import { layout } from '../templates/layout.js';
 import { prepareSigns, signRoute, groupRoute, hubRoute, HUB_URL } from '../templates/signs.js';
 import { pageRoute } from '../templates/page.js';
@@ -75,7 +76,8 @@ async function buildAssets(assets) {
   for (const weight of [400, 600, 800]) fonts[weight] = await assets.file(`fonts/manrope-${weight}.woff2`);
   const css = await assets.css('css/site.css', { FONT_400: fonts[400], FONT_600: fonts[600], FONT_800: fonts[800] });
   const js = {};
-  for (const [name, file] of Object.entries({ site: 'site.js', search: 'search.js', quiz: 'quiz.js', signCheck: 'sign-check.js' })) {
+  const scripts = { site: 'site.js', search: 'search.js', quiz: 'quiz.js', signCheck: 'sign-check.js', calculator: 'calculator.js' };
+  for (const [name, file] of Object.entries(scripts)) {
     js[name] = await assets.js(`js/${file}`);
   }
   const screens = {};
@@ -200,6 +202,20 @@ async function main() {
   // Every URL is known before any page renders, so templates link only to pages that exist.
   const known = new Set(['/404.html', HUB_URL, ...pages.map((p) => p.url), ...signData.groups.map((g) => g.url), ...signData.signs.map((s) => s.url)]);
   const pageByUrl = new Map(pages.map((p) => [p.url, p]));
+
+  // Campaign names for store links (see campaignSlug in templates/components.js).
+  const campaigns = new Map([['/404.html', 'sivua-ei-loytynyt']]);
+  for (const g of signData.groups) campaigns.set(g.url, `ryhma-${g.id.toLowerCase()}`);
+  for (const s of signData.signs) campaigns.set(s.url, `merkki-${signCodeSlug(s.code)}`);
+  for (const p of pages) if (p.data.campaign) campaigns.set(p.url, String(p.data.campaign));
+  const campaignFor = (url) => campaigns.get(url) ?? campaignSlug(url);
+  for (const url of known) {
+    const name = campaignFor(url);
+    if (name.length > MAX_CAMPAIGN || !/^[a-z0-9-]+$/.test(name)) {
+      throw new Error(`Campaign name "${name}" for ${url}: use a-z, 0-9 and "-", at most ${MAX_CAMPAIGN} characters (frontmatter "campaign")`);
+    }
+  }
+
   const render = createMarkdown({
     resolveHref(href) {
       if (href.startsWith('merkki:')) {
@@ -216,9 +232,16 @@ async function main() {
     badges: urls.badges,
     routes: known,
     signData,
+    campaignFor,
     year: new Date().getFullYear(),
     markdown: (body, shortcodes = {}) =>
-      render(body, { ad: () => adSlot('inline'), compare: () => compareTable(), screens: () => screenshots(ctx), ...shortcodes }),
+      render(body, {
+        ad: () => adSlot('inline'),
+        compare: () => compareTable(ctx),
+        screens: () => screenshots(ctx),
+        laskuri: () => passCalculator(),
+        ...shortcodes
+      }),
     crumbsFor(url, name) {
       const crumbs = [{ name: 'Etusivu', url: '/' }];
       const parts = url.split('/').filter(Boolean);

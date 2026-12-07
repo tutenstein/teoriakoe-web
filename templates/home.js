@@ -1,6 +1,6 @@
 // Home page. Numbers come from the store listing and stay in sync with it.
 import { esc } from '../scripts/lib/text.js';
-import { adSlot, compareTable, notice, screenshots, storeLinks, DISCLAIMER } from './components.js';
+import { adSlot, compareTable, notice, screenshots, storeLinks, storePages, DISCLAIMER } from './components.js';
 
 const FEATURES = [
   ['Harjoituskoe', '70 tehtävää kolmessa osiossa ja yhteinen 30 minuutin aika koerakenteen mukaisesti. Jokainen osio hyväksytään tai hylätään erikseen, ja lopuksi käyt vastaukset läpi.'],
@@ -24,6 +24,7 @@ export function homeRoute(page, ctx) {
     ['/liikennemerkit/', 'Liikennemerkit ja niiden merkitykset', 'Kaikki 373 merkkiä kuvineen ja selityksineen.'],
     ['/liikennemerkkitesti/', 'Liikennemerkkitesti', '10 kysymystä selaimessa, tulos heti.'],
     ['/teoriakoe/', 'Teoriakoe', 'Miten koe etenee, mitä se maksaa ja mitä tehdä, jos se hylätään.'],
+    ['/teoriakoe/varaaminen/', 'Koepaikat ja varaaminen 2027', 'Kuka järjestää teoriakokeen kunnassasi 4.1.2027 alkaen.'],
     ['/ajokortti/b-ajokortti/', 'B-ajokortti vaihe vaiheelta', 'Ajokorttiluvasta ajokokeeseen.']
   ]
     .filter(([url]) => ctx.routes.has(url))
@@ -58,7 +59,7 @@ ${screenshots(ctx)}
 <div class="wrap prose">
 <h2 id="ilmainen-ja-premium">Ilmainen ja Premium</h2>
 <p>Sovelluksen lataaminen on ilmaista, ja ilmaisversiossa pääset harjoittelemaan heti. Premium avaa harjoituskokeen ja kaikki tehtävät.</p>
-${compareTable()}
+${compareTable(ctx)}
 </div>
 </section>
 ${links ? `<section class="section section-muted"><div class="wrap"><h2>Opiskele myös täällä</h2><ul class="features">${links}</ul></div></section>` : ''}
@@ -93,6 +94,7 @@ ${notice(DISCLAIMER)}
         url: `${ctx.config.origin}/`,
         image: ctx.config.origin + ctx.urls.icon512,
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+        sameAs: storePages(ctx.config),
         publisher: { '@id': `${ctx.config.origin}/#organisaatio` }
       },
       {

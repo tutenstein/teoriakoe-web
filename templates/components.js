@@ -3,7 +3,7 @@
 import { esc, fiDate } from '../scripts/lib/text.js';
 
 export const DISCLAIMER =
-  'Teoriakoe FI on itsenäinen sovellus. Se ei ole sidoksissa Traficomiin, Ajovarmaan tai muihin viranomaisiin, eivätkä ne ole hyväksyneet sitä. Harjoituskysymykset eivät ole varsinaisen teoriakokeen kysymyksiä.';
+  'Teoriakoe FI on itsenäinen sovellus. Se ei ole sidoksissa Traficomiin, muihin viranomaisiin eikä kuljettajantutkintoja järjestäviin yrityksiin, eivätkä ne ole hyväksyneet sitä. Harjoituskysymykset eivät ole varsinaisen teoriakokeen kysymyksiä.';
 
 export const SIGN_CREDIT = 'Liikennemerkkien lähde: Väylävirasto';
 export const SIGN_CREDIT_URL = 'https://vayla.fi/';
@@ -12,17 +12,36 @@ export function ld(data) {
   return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
 }
 
+// Campaign names for store links (README, "Store links and campaign names"):
+// the URL path with "-" for "/" ("teoriakoe-varaaminen") and "etusivu" for the
+// home page. The build gives sign pages "merkki-<code>" and group pages
+// "ryhma-<letter>". At most 36 characters, so that the App Store value
+// ct=web-<name> stays within Apple's 40.
+export const MAX_CAMPAIGN = 36;
+
 export function campaignSlug(url) {
   return url.replace(/^\/|\/$/g, '').replace(/\//g, '-') || 'etusivu';
 }
 
+// The app's store pages without campaign parameters.
+export function storePages(config) {
+  return [config.appStore.url, `https://play.google.com/store/apps/details?id=${config.play.package}`];
+}
+
 export function playUrl(ctx, url) {
-  const referrer = `utm_source=${ctx.config.domain}&utm_medium=web&utm_campaign=${campaignSlug(url)}`;
+  const referrer = `utm_source=${ctx.config.campaignSource}&utm_medium=web&utm_campaign=${ctx.campaignFor(url)}`;
   return `https://play.google.com/store/apps/details?id=${ctx.config.play.package}&referrer=${encodeURIComponent(referrer)}`;
 }
 
+// The plain store link until an App Store Connect provider token is set.
+export function appStoreUrl(ctx, url) {
+  const { id, url: plain, providerToken } = ctx.config.appStore;
+  if (!providerToken) return plain;
+  return `https://apps.apple.com/app/apple-store/id${id}?pt=${encodeURIComponent(providerToken)}&ct=web-${ctx.campaignFor(url)}&mt=8`;
+}
+
 export function storeLinks(ctx, url) {
-  const apple = ctx.config.appStore.url;
+  const apple = appStoreUrl(ctx, url);
   const play = playUrl(ctx, url);
   const { appStore, googlePlay } = ctx.badges;
   const link = (href, badge, label, text, cls) =>
@@ -126,9 +145,34 @@ const COMPARE = [
   ['Mainokset', 'Kyllä', 'Ei']
 ];
 
-export function compareTable() {
+export function compareTable(ctx) {
   const cell = (v) => (v === 'yes' ? '<td class="yes">✓<span class="visually-hidden"> sisältyy</span></td>' : v === 'no' ? '<td class="no">–<span class="visually-hidden"> ei sisälly</span></td>' : `<td>${esc(v)}</td>`);
   const rows = COMPARE.map(([label, free, premium]) => `<tr><th scope="row">${esc(label)}</th>${cell(free)}${cell(premium)}</tr>`).join('');
   return `<div class="table-scroll" data-shared><table class="compare"><caption class="visually-hidden">Ilmaisversion ja Premiumin sisältö</caption><thead><tr><th scope="col">Ominaisuus</th><th scope="col">Ilmainen</th><th scope="col">Premium</th></tr></thead><tbody>${rows}</tbody></table></div>
-<p class="meta" data-shared>Premium on viikko- tai kuukausitilaus, ja hinta näkyy sovelluksessa. Tilaus uusiutuu automaattisesti, kunnes perut sen App Storen tai Google Playn tililläsi.</p>`;
+<p class="meta" data-shared>${esc(ctx.config.premiumNote)} Tilaus uusiutuu automaattisesti, kunnes perut sen App Storen tai Google Playn tililläsi.</p>`;
+}
+
+// B-class theory test as set by Traficom's regulation in force since 29.5.2026:
+// questions and the minimum number of correct answers in each part.
+export const EXAM_PARTS = [
+  { key: 'monivalinta', name: 'Monivalintakysymykset', total: 15, min: 11 },
+  { key: 'kuva', name: 'Kuvakysymykset liikennetilanteista', total: 50, min: 43 },
+  { key: 'riski', name: 'Riskientunnistamisen kysymykset', total: 5, min: 4 }
+];
+
+// "Pääsisinkö läpi?" calculator (src/js/calculator.js). There is no form:
+// nothing is submitted or stored.
+export function passCalculator() {
+  const rows = EXAM_PARTS.map(
+    (p) => `<div class="calc-row">
+<label for="calc-${p.key}">${esc(p.name)} <span class="meta">${p.total} kysymystä, vähintään ${p.min} oikein</span></label>
+<input id="calc-${p.key}" type="number" inputmode="numeric" min="0" max="${p.total}" step="1" data-min="${p.min}" placeholder="0–${p.total}" autocomplete="off">
+<output for="calc-${p.key}" aria-live="polite"></output>
+</div>`
+  ).join('');
+  return `<div class="calc" data-calc>
+${rows}
+<p class="calc-total" data-calc-total aria-live="polite">Kirjoita jokaiseen osioon, montako oikeaa vastausta sait.</p>
+<noscript><p>Laskuri toimii selaimessa ja tarvitsee JavaScriptin. Osioiden rajat näet yllä olevasta taulukosta.</p></noscript>
+</div>`;
 }
