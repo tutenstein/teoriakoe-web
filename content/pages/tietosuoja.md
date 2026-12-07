@@ -1,10 +1,10 @@
 ---
-title: Tietosuojaseloste – teoriakoefi.fi
-description: Tietosuojaseloste teoriakoefi.fi-sivustolle: emme käytä evästeitä, analytiikkaa tai seurantaa. Selosteessa kerrotaan, mitä tietoja sivuston palvelin käsittelee.
+title: Tietosuojaseloste – teoria-koe.fi
+description: Tietosuojaseloste teoria-koe.fi-sivustolle: emme käytä evästeitä, analytiikkaa tai seurantaa. Selosteessa kerrotaan, mitä tietoja sivuston palvelin käsittelee.
 h1: Tietosuojaseloste
 crumb: Tietosuoja
-lead: Tämä seloste koskee teoriakoefi.fi-sivustoa. Teoriakoe FI -sovelluksella on oma tietosuojakäytäntönsä, johon on linkki alempana.
-updated: 2026-11-05
+lead: Tämä seloste koskee teoria-koe.fi-sivustoa. Teoriakoe FI -sovelluksella on oma tietosuojakäytäntönsä, johon on linkki alempana.
+updated: 2026-12-08
 layout: plain
 cta: false
 ---
@@ -29,7 +29,7 @@ Liikennemerkkitesti toimii kokonaan selaimessasi. Vastauksia tai tuloksia ei tal
 
 ## Ulkoiset linkit ja sovelluskaupat
 
-Sivustolla on linkkejä esimerkiksi Traficomin, Finlexin, App Storen ja Google Playn sivuille. Kun siirryt niihin, sovelletaan kyseisen palvelun omaa tietosuojakäytäntöä. Google Playn latauslinkki sisältää tiedon siitä, miltä sivulta latauspainiketta painettiin, mutta ei sinua koskevia tietoja.
+Sivustolla on linkkejä esimerkiksi Traficomin, Finlexin, App Storen ja Google Playn sivuille. Kun siirryt niihin, sovelletaan kyseisen palvelun omaa tietosuojakäytäntöä. Sovelluskauppojen latauslinkit voivat sisältää tiedon siitä, miltä sivulta latauspainiketta painettiin, mutta eivät sinua koskevia tietoja.
 
 ## Jos otat yhteyttä
 

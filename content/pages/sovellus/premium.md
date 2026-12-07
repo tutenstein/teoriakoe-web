@@ -3,8 +3,8 @@ title: Teoriakoe FI Premium – sisältö, tilaus ja peruutus
 description: Mitä Teoriakoe FI Premium sisältää ja miten tilauksen perut tai palautat. Premium avaa harjoituskokeen, kaikki 989 tehtävää ja koko Pelaa ja opi -kaupungin.
 h1: Teoriakoe FI Premium
 crumb: Premium
-lead: Premium on vapaaehtoinen viikko- tai kuukausitilaus, joka avaa sovelluksen koko sisällön ja poistaa mainokset. Hinta näkyy sovelluksessa.
-updated: 2026-11-05
+lead: Premium on vapaaehtoinen tilaus, joka avaa sovelluksen koko sisällön ja poistaa mainokset. Tilausvaihtoehdot ja hinnan näet sovelluksessa.
+updated: 2026-12-08
 ctaTitle: Kokeile ensin ilmaiseksi
 ctaText: Lataa sovellus ja harjoittele ilmaisversiolla. Premiumin voit tilata sovelluksesta myöhemmin, jos tarvitset harjoituskokeen ja kaikki tehtävät.
 ---
@@ -26,7 +26,7 @@ Premiumissa ei näytetä mainoksia.
 
 ## Tilaus ja hinta
 
-Premium on viikko- tai kuukausitilaus. Hinta riippuu sovelluskaupasta ja valuutasta, joten se näytetään sovelluksessa ennen ostoa. Maksu hoidetaan kokonaan App Storen tai Google Playn kautta, eikä sovelluksen tekijä näe maksutietojasi.
+Premium tilataan sovelluksesta. Hinta riippuu sovelluskaupasta ja valuutasta, joten näet vaihtoehdot ja hinnat sovelluksessa ennen ostoa. Maksu hoidetaan kokonaan App Storen tai Google Playn kautta, eikä sovelluksen tekijä näe maksutietojasi.
 
 Tilaus uusiutuu automaattisesti jokaisen jakson lopussa, kunnes perut sen.
 

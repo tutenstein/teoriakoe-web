@@ -4,7 +4,7 @@ description: Teoriakoe FI -sovelluksen tuki: kielen vaihto, edistymisen nollaus,
 h1: Tuki
 crumb: Tuki
 lead: Ohjeita Teoriakoe FI -sovelluksen käyttöön. Jos et löydä vastausta, lähetä sähköpostia – vastaamme suomeksi, ruotsiksi tai englanniksi.
-updated: 2026-11-05
+updated: 2026-12-08
 layout: plain
 cta: false
 ---
@@ -57,4 +57,6 @@ Sovelluksessa ei ole käyttäjätiliä eikä analytiikkaa, ja edistymisesi pysyy
 
 ## Lähteet ja huomautus
 
-Liikennemerkkitiedot perustuvat Väyläviraston julkaisemiin merkkikuviin ja tieliikennelakiin 729/2018. Teoriakoe FI on itsenäinen sovellus. Se ei ole sidoksissa Traficomiin, Ajovarmaan tai Suomen valtioon, eivätkä ne ole hyväksyneet sitä.
+Liikennemerkkitiedot perustuvat Väyläviraston julkaisemiin merkkikuviin ja tieliikennelakiin 729/2018.
+
+{{disclaimer}}

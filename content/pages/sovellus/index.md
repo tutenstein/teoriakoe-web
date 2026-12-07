@@ -4,9 +4,9 @@ description: Teoriakoe FI on harjoitussovellus B-ajokortin teoriakokeeseen: harj
 h1: Teoriakoe FI -sovellus
 crumb: Sovellus
 lead: Teoriakoe FI on harjoitussovellus henkilöauton ajokortin teoriakokeeseen. Se toimii iPhonessa ja Android-puhelimissa ilman käyttäjätiliä ja ilman verkkoyhteyttä.
-updated: 2026-11-05
+updated: 2026-12-08
 ctaTitle: Lataa Teoriakoe FI
-ctaText: Sovellus on ilmainen ladata App Storesta ja Google Playsta. Premium on vapaaehtoinen viikko- tai kuukausitilaus.
+ctaText: Sovellus on ilmainen ladata App Storesta ja Google Playsta. Premium on vapaaehtoinen tilaus.
 ---
 
 {{screens}}

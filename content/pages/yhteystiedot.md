@@ -4,7 +4,7 @@ description: Ota yhteyttä Teoriakoe FI:hin sähköpostilla. Vastaamme suomeksi,
 h1: Yhteystiedot
 crumb: Yhteystiedot
 lead: Teoriakoe FI:n tavoittaa sähköpostilla. Vastaamme suomeksi, ruotsiksi tai englanniksi.
-updated: 2026-11-05
+updated: 2026-12-08
 layout: plain
 cta: false
 ---
@@ -25,6 +25,6 @@ Monet kysymykset on jo vastattu [tukisivulla](/tuki/).
 
 ## Huomaa
 
-Emme ole viranomainen, emmekä voi varata koeaikoja, käsitellä ajokorttilupia tai vastata yksittäisen kokeen tulokseen. Niissä asioissa ota yhteyttä Traficomiin tai kokeen järjestäjään. Ajantasaiset yhteystiedot löydät [Traficomin sivuilta](https://traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat).
+Emme ole viranomainen, emmekä voi varata koeaikoja, käsitellä ajokorttilupia tai vastata yksittäisen kokeen tulokseen. Niissä asioissa ota yhteyttä Traficomiin tai kuljettajantutkintoja järjestävään yritykseen. Ajantasaiset yhteystiedot löydät [Traficomin sivuilta](https://traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat).
 
 Rekisterinpitäjän tiedot ovat [tietosuojaselosteessa](/tietosuoja/).

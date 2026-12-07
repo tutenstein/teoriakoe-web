@@ -1,10 +1,10 @@
 ---
 layout: home
-title: Teoriakoe FI – harjoittele teoriakokeeseen sovelluksella
-description: Harjoitussovellus B-ajokortin teoriakokeeseen: harjoituskoe, 989 harjoitustehtävää ja kaikki 373 liikennemerkkiä suomeksi, ruotsiksi ja englanniksi.
+title: 'Teoriakoe-harjoittelu: harjoituskoe ja liikennemerkit'
+description: Harjoituskoe virallisen koerakenteen mukaan, 989 tehtävää liikennekuvineen ja kaikki 373 liikennemerkkiä suomeksi, ruotsiksi tai englanniksi.
 h1: Harjoittele ajokortin teoriakokeeseen
 lead: Teoriakoe FI kokoaa liikennemerkit, liikennesäännöt, harjoitustehtävät liikennekuvineen ja täyden harjoituskokeen samaan sovellukseen. Opiskele suomeksi, ruotsiksi tai englanniksi, myös ilman verkkoyhteyttä.
-updated: 2026-11-05
+updated: 2026-12-08
 ---
 
 ## Kenelle sovellus sopii
@@ -17,7 +17,7 @@ Sovellus ei korvaa autokoulun tai opetusluvan opetusta. Sillä kerrataan teoriaa
 
 ### Onko Teoriakoe FI ilmainen?
 
-Sovelluksen lataaminen on ilmaista. Ilmaisversiossa ovat kaikki liikennemerkit, teorian tiivistelmät, perussääntöjen harjoittelu, yksi pikatesti päivässä (lyhyillä mainoksilla jopa kolme lisää), 10 kortin harjoituspakka ja viisi Pelaa ja opi -tilannetta päivässä. Premium on viikko- tai kuukausitilaus, ja sen hinta näkyy sovelluksessa.
+Sovelluksen lataaminen on ilmaista. Ilmaisversiossa ovat kaikki liikennemerkit, teorian tiivistelmät, perussääntöjen harjoittelu, yksi pikatesti päivässä (lyhyillä mainoksilla jopa kolme lisää), 10 kortin harjoituspakka ja viisi Pelaa ja opi -tilannetta päivässä. Premium on vapaaehtoinen tilaus, jonka vaihtoehdot ja hinnan näet sovelluksessa.
 
 ### Mitä Premium sisältää?
 
@@ -25,7 +25,7 @@ Premium avaa harjoituskokeen, kaikki harjoitustehtävät, harjoittelun aiheittai
 
 ### Ovatko harjoituskysymykset samoja kuin oikeassa teoriakokeessa?
 
-Eivät. Sovelluksen tehtävät ovat teoriakokeen tyylisiä harjoituskysymyksiä, mutta ne eivät ole varsinaisen kokeen kysymyksiä. Harjoituskoe noudattaa koerakennetta, jossa on kolme osiota, 70 tehtävää ja yhteinen 30 minuutin aika. Kokeen ajantasaiset tiedot kannattaa aina tarkistaa [Ajovarman sivuilta](https://www.ajovarma.fi/).
+Eivät. Sovelluksen tehtävät ovat teoriakokeen tyylisiä harjoituskysymyksiä, mutta ne eivät ole varsinaisen kokeen kysymyksiä. Harjoituskoe noudattaa koerakennetta, jossa on kolme osiota, 70 tehtävää ja yhteinen 30 minuutin aika. Kokeen ajantasaiset tiedot kannattaa aina tarkistaa [Traficomin kuljettajantutkintosivulta](https://traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto).
 
 ### Toimiiko sovellus ilman verkkoyhteyttä?
 

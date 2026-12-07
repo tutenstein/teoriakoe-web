@@ -32,6 +32,12 @@ Kokonaismäärää tärkeämpää on se, missä osassa virheet ovat. Periaattees
 
 Pienin virhemarginaali on siis riskientunnistamisessa. Suhteessa kysymysmäärään tiukin raja on kuitenkin kuvakysymyksissä, joissa 50 kysymyksestä on saatava 86 prosenttia oikein. Kuvakysymykset ovat myös kokeen suurin osa, joten niihin kannattaa harjoitella eniten.
 
+## Pääsisinkö läpi? Laske osioiden tulos
+
+Kirjoita jokaiseen kenttään, montako oikeaa vastausta sait esimerkiksi harjoituskokeessa. Laskuri näyttää heti, menisikö osio läpi ja montako virhettä sinulla olisi vielä varaa tehdä. Mitään ei tallenneta eikä lähetetä minnekään.
+
+{{laskuri}}
+
 ## Millaisia kysymykset ovat
 
 **Monivalintakysymykset** ovat sanallisia kysymyksiä liikennesäännöistä, ajoneuvosta ja kuljettajan vastuusta. Niissä mitataan, tunnetko säännöt sellaisinaan.
