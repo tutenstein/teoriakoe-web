@@ -1,21 +1,22 @@
 ---
-title: Teoriakokeen hinta 2026 – koe, suullinen koe ja peruutus
-description: Teoriakoe maksoi Ajovarmalla vuonna 2026 46 euroa ja suullinen koe 119 euroa. Katso myös peruutusmaksu ja muut ajokortin viranomaismaksut.
+title: 'Teoriakokeen hinta: koe, suullinen koe ja muut maksut'
+description: Teoriakoe maksaa Traficomin hinnaston mukaan 46 euroa ja suullinen koe 119 euroa (2026). Katso myös peruutusmaksut ja muut ajokortin maksut.
 h1: Teoriakokeen hinta
 crumb: Hinta
-lead: Teoriakokeen hinta on viranomaismaksu, joka perustuu liikenne- ja viestintäministeriön maksuasetukseen. Tällä sivulla ovat vuoden 2026 hinnat ja muut maksut, joihin kannattaa varautua.
+lead: Teoriakokeen hinta on Traficomin hinnaston mukainen maksu, ja se on sama kaikissa palvelupisteissä. Tällä sivulla ovat vuoden 2026 hinnat ja muut maksut, joihin kannattaa varautua.
 published: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-08
 disclaimer: true
 sources:
-  - Ajovarma: Kuljettajantutkintojen ja lupien hinnat (tarkistettu 5.11.2026) | https://www.a-katsastus.fi/palvelupisteet-ja-hinnat/ajokorttien-ja-lupien-hinnat/
-  - Traficom: Kuljettajantutkinto | https://traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto
-  - Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiointipaikat | https://traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat
+  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat (päivitetty 9.10.2026, tarkistettu 8.12.2026) | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat'
+  - 'Liikenne- ja viestintäministeriön asetus Liikenne- ja viestintäviraston liikennettä koskevista maksullisista suoritteista 1337/2025 (Finlex) | https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2025/1337'
+  - Traficom: Kuljettajantutkinto | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto
+  - Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiointipaikat | https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat
 ---
 
-## Teoriakokeen hinnat vuonna 2026
+## Teoriakokeen hinnat
 
-Ajovarman hinnaston mukaan (tarkistettu 5.11.2026) teoriakokeen hinnat olivat vuonna 2026 seuraavat:
+Traficomin asiakashinnaston mukaan (päivitetty 9.10.2026) teoriakokeen hinnat ovat seuraavat:
 
 | Koe | Hinta 2026 |
 |---|---|
@@ -23,33 +24,41 @@ Ajovarman hinnaston mukaan (tarkistettu 5.11.2026) teoriakokeen hinnat olivat vu
 | Suullinen teoriakoe | 119,00 € |
 | Suullinen teoriakoe terveysperustein | 46,00 € |
 
-Hinnat ovat viranomaismaksuja, joista ei peritä arvonlisäveroa. Ne määräytyvät kulloinkin voimassa olevan liikenne- ja viestintäministeriön maksuasetuksen mukaan, joten ne voivat muuttua vuodenvaihteessa. Sama hinta maksetaan jokaisesta yrityksestä, myös uusintakokeesta.
+Hinnat perustuvat liikenne- ja viestintäministeriön maksuasetukseen, ja ne voivat muuttua vuodenvaihteessa. Sama hinta maksetaan jokaisesta yrityksestä, myös uusintakokeesta.
 
 ## Muuttuuko hinta vuonna 2027?
 
-Traficomin palveluntuottajat vaihtuvat 1.1.2027. Siitä alkaen tutkinto- ja lupapalveluja saa 43 paikkakunnalla, ja palveluntuottaja riippuu paikkakunnasta. Tarkista siksi hinta ja peruutusehdot siltä palveluntuottajalta, jolta varaat ajan. Paikkakuntakohtainen lista on Traficomin [asiointipaikkasivulla](https://traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat).
+Palveluntuottaja ei vaikuta hintaan. Traficomin mukaan kaikki tutkinto- ja lupapalvelupisteet perivät maksut Traficomin hinnaston mukaisesti, joten kun palvelupisteet vaihtuvat 4.1.2027, teoriakoe maksaa saman verran riippumatta siitä, kenen luona sen teet.
+
+Jos hinnat muuttuvat vuodenvaihteessa, Traficom päivittää ne [asiakashinnastoonsa](https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat). Tarkista hinta sieltä ennen kuin varaat ajan. Palvelupisteet ja ajanvarausohjeet on koottu sivulle [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).
 
 ## Peruutusmaksu
 
-Ajovarman ehtojen mukaan varaus on peruttava tai siirrettävä viimeistään koetta edeltävänä arkipäivänä puhelinpalvelun aukioloaikana. Myöhemmin perutusta varauksesta peritään 50 prosentin peruutusmaksu. Sama maksu peritään, jos koetta ei voida tehdä esimerkiksi puuttuvien asiakirjojen takia.
+Traficomin hinnastossa suullisen teoriakokeen peruutusmaksu on 50 prosenttia kokeen hinnasta. Ajokokeen peruuttamisesta peritään samoin puolet hinnasta. Tavallisen teoriakokeen peruutusehdot tarkistat palveluntuottajalta, jolta varaat ajan.
 
-Tarkista siis ennen koepäivää, että mukanasi on kuvallinen henkilötodistus ja tarvittaessa todistus ensimmäisen ajokortin suorittajan koulutuksesta. Ilman niitä koe voi jäädä tekemättä ja maksu menettää puolet arvostaan.
+Varmista ennen koepäivää, että mukanasi on kuvallinen henkilötodistus ja tarvittaessa todistus ensimmäisen ajokortin suorittajan koulutuksesta. Traficomin mukaan kokeeseen osallistuminen voidaan estää, jos henkilöllisyydestäsi ei voida varmistua.
 
 ## Kuka voi tehdä suullisen kokeen?
 
-Suullinen teoriakoe on tarkoitettu tilanteisiin, joissa tavallinen koe ei sovi. Terveysperusteisen suullisen kokeen voi tehdä esimerkiksi lukihäiriön tai kuurouden perusteella, ja siitä tarvitaan lausunto tai selvitys. Se maksaa saman verran kuin tavallinen teoriakoe.
+Suullisessa kokeessa aikaa on tunti, ja tutkinnon vastaanottaja istuu mukana ja voi lukea kysymykset ääneen kokeen kielellä. Kokeesta on kaksi muotoa, ja niiden hinnat eroavat toisistaan.
 
-Varsinainen suullinen koe on tarkoitettu esimerkiksi sille, jonka äidinkieli on muu kuin suomi, ruotsi tai englanti eikä hän hallitse hyvin mitään näistä kielistä. Se on tavallista koetta kalliimpi, koska tutkinnon vastaanottaja on mukana koko kokeen ajan. Traficomin mukaan ajokorttilaki uudistui 29.5.2026, ja ennen lain voimaantuloa asetettu suullisen kokeen vaatimus on voimassa 31.12.2026 saakka.
+Terveysperusteinen suullinen koe maksaa saman verran kuin tavallinen teoriakoe. Sen voi tehdä, jos olet kuuro tai äidinkielesi on viittomakieli, jos sinulla on lukihäiriö tai jos suulliselle kokeelle on muu terveydellinen syy. Perusteesta tarvitaan lausunto tai selvitys: lukihäiriöstä sen voi laatia terveydenhuollon ammattihenkilö tai erityisopettaja, muista syistä terveydenhuollon ammattihenkilö.
+
+Tavallinen suullinen koe maksaa 119 euroa. Siihen on oikeus, jos äidinkielesi on muu kuin suomi, ruotsi tai englanti etkä hallitse hyvin mitään näistä kielistä, jos olet lukutaidoton tai jos olet vähintään 75-vuotias ja tavallinen teoriakokeesi on aiemmin hylätty. Jos olet aiemmin toiminut kokeessa vilpillisesti, koe on tehtävä suullisena.
+
+Ajokorttilaki uudistui 29.5.2026. Traficomin mukaan ennen lain voimaantuloa asetettu velvollisuus tehdä koe suullisena on voimassa 31.12.2026 saakka, ja 1.1.2027 alkaen kokeen saa tehdä tavallisena.
 
 ## Muut ajokortin maksut
 
-Teoriakoe on vain yksi B-ajokortin viranomaismaksuista. Ajovarman hinnaston mukaan vuonna 2026:
+Teoriakoe on vain yksi B-ajokortin maksuista. Traficomin hinnaston mukaan vuonna 2026:
 
-| Maksu | Hinta 2026 |
-|---|---|
-| Ajokorttilupahakemus | 45,00 € |
-| Ajokoe B-luokan ajoneuvolla | 110,00 € |
-| Opetuslupahakemus | 42,00 € |
+| Maksu | Sähköisesti | Palvelupisteellä |
+|---|---|---|
+| Ajokorttilupahakemus | 28,00 € | 45,00 € |
+| Opetuslupahakemus | 29,00 € | 42,00 € |
+| Ajokoe B-luokan ajoneuvolla | – | 110,00 € |
+
+Sähköinen hakemus tehdään Traficomin Oma asiointi -palvelussa. Sähköinen opetuslupahakemus koskee yhtä opettajaa ja yhtä oppilasta, palvelupisteellä tehty enintään kahta opettajaa ja kahta oppilasta.
 
 Suurin kustannus syntyy yleensä opetuksesta. Autokoulujen hinnat vaihtelevat, eikä niitä ole tällä sivulla. Koko prosessi on kuvattu sivulla [B-ajokortti vaihe vaiheelta](/ajokortti/b-ajokortti/), ja itse kokeesta kerrotaan lisää sivulla [teoriakokeen kysymykset ja rakenne](/teoriakoe/kysymykset/).
 
@@ -61,4 +70,4 @@ Kyllä. Jokainen teoriakoe on oma suorituksensa, ja siitä maksetaan hinnaston m
 
 ### Miten teoriakokeen voi maksaa?
 
-Ajovarman verkkoajanvarauksessa voi maksaa suomalaisten pankkien maksupainikkeilla, ja palvelupisteessä pankkikortilla, yleisimmillä luotto- ja maksukorteilla tai käteisellä. Vuodesta 2027 maksutavat riippuvat palveluntuottajasta.
+Maksutavat riippuvat palveluntuottajasta, joten tarkista ne ajanvarauksen yhteydessä. Palveluntuottajien ajanvaraukset löydät sivulta [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).

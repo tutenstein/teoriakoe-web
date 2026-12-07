@@ -1,6 +1,7 @@
 // Markdown-driven pages: articles, legal pages and the sign quiz page.
 import { esc } from '../scripts/lib/text.js';
 import { adSlot, breadcrumb, cta, notice, sources, DISCLAIMER } from './components.js';
+import { providerTable, servicePointTables } from './service-points.js';
 
 const DEFAULT_CTA = {
   title: 'Harjoittele Teoriakoe FI -sovelluksella',
@@ -34,7 +35,9 @@ export function pageRoute(page, ctx) {
         'GROUP_OPTIONS',
         ctx.signData.groups.map((g) => `<option value="${g.id}">${esc(g.id)} ${esc(g.fi)} (${g.signs.length})</option>`).join('')
       ),
-    disclaimer: () => notice(DISCLAIMER)
+    disclaimer: () => notice(DISCLAIMER),
+    koepaikat: () => servicePointTables(ctx.servicePoints),
+    palveluntuottajat: () => providerTable(ctx.servicePoints)
   };
   const rendered = ctx.markdown(page.body, shortcodes);
   const isArticle = (data.layout || 'article') === 'article';

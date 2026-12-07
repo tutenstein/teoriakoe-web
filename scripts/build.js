@@ -232,6 +232,7 @@ async function main() {
     badges: urls.badges,
     routes: known,
     signData,
+    servicePoints: await readJson('data/service-points-2027.json'),
     campaignFor,
     year: new Date().getFullYear(),
     markdown: (body, shortcodes = {}) =>

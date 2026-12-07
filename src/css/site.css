@@ -599,3 +599,10 @@ main { display: block; padding-bottom: 48px; }
   .compare th, .compare td { padding: 8px 4px; }
   .compare th:first-child { width: 40%; }
 }
+
+/* Service point and provider tables on /teoriakoe/varaaminen/: narrow enough
+   for a 360 px screen without sideways scrolling. */
+.table-scroll table.points { min-width: 0; font-size: 0.93rem; }
+.points th, .points td { padding: 8px 6px; }
+.points th[scope='row'] { width: 28%; }
+.points td a { display: inline-flex; align-items: center; min-height: 44px; }

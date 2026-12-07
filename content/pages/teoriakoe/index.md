@@ -1,24 +1,25 @@
 ---
-title: Teoriakoe 2026 – näin B-ajokortin teoriakoe toimii
+title: Teoriakoe 2027 – näin B-ajokortin teoriakoe toimii
 description: Teoriakoe on kuljettajantutkinnon ensimmäinen osa. Katso kokeen rakenne, kuka kokeeseen pääsee, mitä se maksaa ja mitä tehdä, jos koe hylätään.
 h1: Teoriakoe
 crumb: Teoriakoe
 lead: Teoriakoe on kuljettajantutkinnon ensimmäinen osa, ja se on suoritettava ennen ajokoetta. Tältä sivulta näet pääkohdat ja linkit tarkempiin ohjeisiin.
 published: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-08
 disclaimer: true
 sources:
-  - Traficom: Kuljettajantutkinto | https://traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto
-  - Traficom: Henkilöauton ajokortin hankkiminen | https://traficom.fi/fi/autoilijat/ajokortit/henkiloauton-ajokortin-hankkiminen
-  - Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiointipaikat | https://traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat
-  - Ajovarma: Mitä teoriakokeessa tapahtuu? | https://www.a-katsastus.fi/ajokortit-ja-luvat/mita-teoriakokeessa-tapahtuu/
+  - Traficom: Kuljettajantutkinto | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto
+  - Traficom: Henkilöauton ajokortin hankkiminen | https://www.traficom.fi/fi/autoilijat/ajokortit/henkiloauton-ajokortin-hankkiminen
+  - Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiointipaikat | https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat
+  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelut uudistuvat – vinkkejä asiointiin (4.12.2026) | https://www.traficom.fi/fi/uutiset/tieliikenteen-tutkinto-ja-lupapalvelut-uudistuvat-vinkkeja-asiointiin'
+  - Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat
 ---
 
 ## Mikä teoriakoe on
 
 Teoriakokeessa varmistetaan, että tunnet liikennesäännöt ja osaat tunnistaa liikenteen riskejä niin hyvin, että voit toimia vastuullisena kuljettajana. Kuljettajantutkinto koostuu teoria- ja ajokokeesta, ja teoriakoe tehdään aina ensin. Hyväksytty teoriakoe on voimassa vuoden, joten ajokoe on suoritettava sen aikana.
 
-Koe tehdään tabletilla valvotussa koetilassa. Vastausaikaa on 30 minuuttia, ja kysymykset riippuvat siitä, mitä ajokorttiluokkaa suoritat. Kokeen voi tehdä suomeksi, ruotsiksi tai englanniksi.
+Koe tehdään tabletilla valvotussa koetilassa, ja vuoden 2027 alusta kokeet järjestetään ryhmätilaisuuksina, joissa kaikki aloittavat yhtä aikaa. Vastausaikaa on 30 minuuttia, ja kysymykset riippuvat siitä, mitä ajokorttiluokkaa suoritat. Kokeen voi tehdä suomeksi, ruotsiksi tai englanniksi.
 
 ## Kuka pääsee teoriakokeeseen
 
@@ -36,9 +37,9 @@ B-luokan kokeessa on kolme osaa: 15 monivalintakysymystä, 50 kuvakysymystä lii
 
 ## Ajanvaraus ja koepaikat
 
-Vuoden 2026 loppuun teoriakokeet järjestää Ajovarma, jonka palvelupisteisiin varataan aika etukäteen. Traficomin palveluntuottajat ja asiointipaikat muuttuvat 1.1.2027. Silloin tutkinto- ja lupapalveluja saa 43 paikkakunnalla, ja palveluntuottaja riippuu paikkakunnasta. Tarkista oma koepaikkasi Traficomin [asiointipaikkojen listasta](https://traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat) ennen kuin varaat ajan.
+Teoriakoe tehdään Traficomin palveluntuottajan palvelupisteessä, ja aika varataan etukäteen suoraan palveluntuottajalta. Vuoden 2026 loppuun kokeet järjestää Ajovarma. Maanantaina 4.1.2027 avautuvia uusia palvelupisteitä ylläpitää kolme yritystä 43 paikkakunnalla, ja kullakin on oma ajanvarauksensa. Paikkakuntakohtainen lista ja ohjeet ovat sivulla [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).
 
-Teoriakokeen hinta oli vuonna 2026 Ajovarmalla 46 euroa. Hinnat, suullinen koe ja peruutusehdot on koottu sivulle [teoriakokeen hinta](/teoriakoe/hinta/).
+Traficomin hinnaston mukaan teoriakoe maksaa 46 euroa (2026), ja hinta on sama kaikissa palvelupisteissä. Suullisen kokeen hinta ja peruutusmaksut on koottu sivulle [teoriakokeen hinta](/teoriakoe/hinta/).
 
 ## Kun koe on tehty
 
