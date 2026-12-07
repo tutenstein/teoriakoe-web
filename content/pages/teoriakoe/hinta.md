@@ -34,7 +34,7 @@ Jos hinnat muuttuvat vuodenvaihteessa, Traficom päivittää ne [asiakashinnasto
 
 ## Peruutusmaksu
 
-Traficomin hinnastossa suullisen teoriakokeen peruutusmaksu on 50 prosenttia kokeen hinnasta. Ajokokeen peruuttamisesta peritään samoin puolet hinnasta. Tavallisen teoriakokeen peruutusehdot tarkistat palveluntuottajalta, jolta varaat ajan.
+Traficomin hinnastossa suullisen teoriakokeen peruutusmaksu on 50 prosenttia kokeen hinnasta, ja ajokokeen peruutusmaksu on samoin puolet hinnasta. Milloin maksu peritään ja miten tavallisen teoriakokeen voi perua tai siirtää, kerrotaan sen palveluntuottajan ehdoissa, jolta varaat ajan.
 
 Varmista ennen koepäivää, että mukanasi on kuvallinen henkilötodistus ja tarvittaessa todistus ensimmäisen ajokortin suorittajan koulutuksesta. Traficomin mukaan kokeeseen osallistuminen voidaan estää, jos henkilöllisyydestäsi ei voida varmistua.
 
@@ -42,7 +42,7 @@ Varmista ennen koepäivää, että mukanasi on kuvallinen henkilötodistus ja ta
 
 Suullisessa kokeessa aikaa on tunti, ja tutkinnon vastaanottaja istuu mukana ja voi lukea kysymykset ääneen kokeen kielellä. Kokeesta on kaksi muotoa, ja niiden hinnat eroavat toisistaan.
 
-Terveysperusteinen suullinen koe maksaa saman verran kuin tavallinen teoriakoe. Sen voi tehdä, jos olet kuuro tai äidinkielesi on viittomakieli, jos sinulla on lukihäiriö tai jos suulliselle kokeelle on muu terveydellinen syy. Perusteesta tarvitaan lausunto tai selvitys: lukihäiriöstä sen voi laatia terveydenhuollon ammattihenkilö tai erityisopettaja, muista syistä terveydenhuollon ammattihenkilö.
+Terveysperusteinen suullinen koe maksaa saman verran kuin tavallinen teoriakoe. Sen voi tehdä, jos olet kuuro tai äidinkielesi on viittomakieli, jos sinulla on lukihäiriö tai jos suulliselle kokeelle on muu terveydellinen syy. Lukihäiriöstä tarvitaan terveydenhuollon ammattihenkilön tai erityisopettajan lausunto tai selvitys, ja muusta terveydellisestä syystä terveydenhuollon ammattihenkilön lausunto.
 
 Tavallinen suullinen koe maksaa 119 euroa. Siihen on oikeus, jos äidinkielesi on muu kuin suomi, ruotsi tai englanti etkä hallitse hyvin mitään näistä kielistä, jos olet lukutaidoton tai jos olet vähintään 75-vuotias ja tavallinen teoriakokeesi on aiemmin hylätty. Jos olet aiemmin toiminut kokeessa vilpillisesti, koe on tehtävä suullisena.
 

@@ -19,16 +19,16 @@ sources:
 
 ## Mikä muuttuu 4.1.2027
 
-Traficomin tieliikenteen tutkinto- ja lupapalvelujen verkosto uudistuu. Yhtä lukuun ottamatta kaikki nykyiset palvelupisteet sulkeutuvat, ja uudet avautuvat maanantaina 4.1.2027 kello 12. Palveluista vastaa jatkossa kolme palveluntuottajaa: Ajovarma Oy, CityKuljettajat Oy ja DEKRA Ajolupa. Vuoden 2026 loppuun lupa-asiat ja kuljettajantutkinnot hoitaa Ajovarma omissa palvelupisteissään.
+Traficomin tieliikenteen tutkinto- ja lupapalvelujen palveluverkosto uudistuu. Yhtä lukuun ottamatta kaikki nykyiset palvelupisteet sulkeutuvat, ja uudet avautuvat maanantaina 4.1.2027 kello 12. Palveluista vastaa jatkossa kolme palveluntuottajaa: Ajovarma Oy, CityKuljettajat Oy ja DEKRA Ajolupa. Vuoden 2026 loppuun lupa-asiat ja kuljettajantutkinnot hoitaa Ajovarma omissa palvelupisteissään.
 
 Kaikilla kolmella on oma ajanvarausjärjestelmänsä, joten varmista ensin, kuka järjestää teoriakokeen haluamallasi paikkakunnalla. Uudet palvelupisteet ovat avoinna arkisin kello 8–16.15.
 
-Traficomin listassa on 43 paikkakuntaa. Niistä 36:ssa on täyden palvelun palvelupiste, jossa voi tehdä teoria- ja ajokokeen ja hoitaa lupa-asiat. Helsingissä, Espoossa, Tampereella, Porissa, Ikaalisissa ja Jämsässä teoriakokeen ja ajokokeen järjestävät eri yritykset eri osoitteissa. Hyvinkäällä palvelut on jaettu kahteen palvelupisteeseen saman palveluntuottajan alla, ja Vantaalla ajokokeisiin lähdetään kahdesta paikasta.
+Traficomin listassa on 43 paikkakuntaa. Niistä 36:ssa on täyden palvelun palvelupiste, jossa voi tehdä teoria- ja ajokokeen ja hoitaa lupa-asiat. Helsingissä, Espoossa, Tampereella, Porissa, Ikaalisissa ja Jämsässä teoriakokeen ja ajokokeen järjestävät eri yritykset eri osoitteissa. Hyvinkäällä sama palveluntuottaja hoitaa palvelut kahdessa eri palvelupisteessä, ja Vantaalla ajokokeisiin lähdetään kahdesta paikasta.
 
 ## Näin varaat ajan teoriakokeeseen
 
 - **Etsi palvelupiste.** Alempana olevasta taulukosta näet, kuka järjestää teoriakokeet kullakin paikkakunnalla ja missä osoitteessa.
-- **Varaa aika palveluntuottajalta.** Varauksen voi tehdä palveluntuottajan verkkopalvelussa tai puhelimitse. Vuoden 2027 aikoja on voinut varata 1.12.2026 alkaen. Traficomin asiakaspalvelun kautta aikaa ei saa varattua.
+- **Varaa aika palveluntuottajalta.** Varauksen voi tehdä palveluntuottajan verkkopalvelussa tai puhelimitse. Vuoden 2027 aikoja on voinut varata 1.12.2026 alkaen. Traficomin asiakaspalvelun kautta aikaa ei voi varata.
 - **Tarkista osoite ennen koepäivää.** Lähes kaikki palvelupisteet muuttavat uuteen paikkaan, joten vanha osoite ei välttämättä enää päde.
 
 {{palveluntuottajat}}
@@ -47,7 +47,7 @@ Traficomin ohjeen mukaan henkilöllisyys tarkistetaan ennen koetta, joten varaa 
 
 Tavarat jätetään koetilan ulkopuolelle ennen kuin koe alkaa. Kuka kokeeseen pääsee ja missä iässä, kerrotaan [teoriakokeen pääsivulla](/teoriakoe/).
 
-## Jos olet jo aloittanut ajokortin
+## Jos olet jo aloittanut ajokortin suorittamisen
 
 Palveluntuottajien vaihtuminen ei vaikuta jo suoritettuihin tutkinnon osiin eikä myönnettyihin ajokorttilupiin. Hyväksytty teoriakoe on edelleen voimassa vuoden, ja keskeneräistä kuljettajantutkintoa voi jatkaa missä tahansa palvelupisteessä, joka tarjoaa tarvittavaa palvelua. Jos lupahakemuksesi on vuodenvaihteessa kesken, uutta hakemusta ei tarvita.
 
@@ -55,13 +55,13 @@ Ajokokeen saat varata mille tahansa ajokoepisteelle riippumatta siitä, millä p
 
 ## Mitä teoriakoe maksaa
 
-Palvelupisteet perivät maksut Traficomin hinnaston mukaan, joten hinta ei riipu siitä, kenen luona teet kokeen. Traficomin asiakashinnastossa (päivitetty 9.10.2026) teoriakoe maksaa 46 euroa ja B-luokan ajokoe 110 euroa. Ajokorttilupahakemus on edullisempi sähköisesti: 28 euroa Traficomin Oma asiointi -palvelussa ja 45 euroa palvelupisteellä.
+Palvelupisteet perivät maksut Traficomin hinnaston mukaan, joten hinta ei riipu siitä, kenen luona teet kokeen. Traficomin asiakashinnaston mukaan vuonna 2026 teoriakoe maksaa 46 euroa ja B-luokan ajokoe 110 euroa. Vuoden 2026 hinnoin ajokorttilupahakemus on edullisempi sähköisesti: 28 euroa Traficomin Oma asiointi -palvelussa ja 45 euroa palvelupisteellä.
 
-Hinnat perustuvat liikenne- ja viestintäministeriön maksuasetukseen, joten ne voivat muuttua vuodenvaihteessa. Tarkista vuoden 2027 hinta Traficomin hinnastosta ennen kuin varaat ajan. Suullisen kokeen hinta ja peruutusmaksut ovat sivulla [teoriakokeen hinta](/teoriakoe/hinta/).
+Maksut perustuvat ministeriön asetukseen ja voivat muuttua vuodenvaihteessa, joten tarkista vuoden 2027 hinta Traficomin hinnastosta ennen kuin varaat ajan. Suullisen kokeen hinta ja peruutusmaksut ovat sivulla [teoriakokeen hinta](/teoriakoe/hinta/).
 
 ## Koepaikat paikkakunnittain
 
-Lupa-asiat, kuten ajokorttiluvan hakeminen, hoidetaan samassa palvelupisteessä kuin teoriakoe. Jos paikkakunnalla on kaksi osoitetta, ajokoe on eri paikassa kuin teoriakoe.
+Lupa-asiat, kuten ajokorttiluvan hakeminen, hoidetaan samassa palvelupisteessä kuin teoriakoe. Jos kortissa on erikseen teoriakokeen ja ajokokeen tiedot, tarkista ajokokeen osoite erikseen.
 
 {{koepaikat}}
 

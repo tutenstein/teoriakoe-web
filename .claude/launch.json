@@ -6,6 +6,12 @@
       "runtimeExecutable": "node",
       "runtimeArgs": ["scripts/dev.js", "--port", "8080"],
       "port": 8080
+    },
+    {
+      "name": "firebase-hosting",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["--no-install", "firebase", "serve", "--only", "hosting", "--port", "5050"],
+      "port": 5050
     }
   ]
 }

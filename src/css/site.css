@@ -506,7 +506,7 @@ main { display: block; padding-bottom: 48px; }
 .chips { list-style: none; padding: 0; margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips li { margin: 0; }
 .chips a {
-  display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px;
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px;
   border: 1px solid var(--border); border-radius: 999px; background: var(--surface);
   color: var(--ink); font-size: 0.92rem; font-weight: 600; text-decoration: none;
 }
@@ -552,6 +552,10 @@ main { display: block; padding-bottom: 48px; }
 .features li { margin: 0; }
 .features h3 { margin: 0 0 6px; }
 .features p { margin: 0; color: var(--ink-muted); }
+/* A card whose heading is a link is clickable as a whole (a large touch target). */
+.features .card:has(h3 a) { position: relative; }
+.features h3 a::after { content: ''; position: absolute; inset: 0; border-radius: var(--radius); }
+.features .card:has(h3 a):hover { border-color: var(--primary); }
 
 .faq details { border-bottom: 1px solid var(--border); }
 .faq summary {
@@ -585,7 +589,7 @@ main { display: block; padding-bottom: 48px; }
 .footer-nav h2 { font-size: 0.95rem; margin: 0 0 6px; color: var(--ink); }
 .footer-nav ul { list-style: none; padding: 0; margin: 0; }
 .footer-nav li + li { margin: 0; }
-.footer-nav a { display: inline-flex; align-items: center; min-height: 40px; color: var(--ink-muted); }
+.footer-nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink-muted); }
 .footer-nav a:hover { color: var(--ink); }
 .site-footer .disclaimer { max-width: var(--measure); }
 .site-footer p { margin: 0 0 0.8em; }
@@ -600,9 +604,15 @@ main { display: block; padding-bottom: 48px; }
   .compare th:first-child { width: 40%; }
 }
 
-/* Service point and provider tables on /teoriakoe/varaaminen/: narrow enough
-   for a 360 px screen without sideways scrolling. */
-.table-scroll table.points { min-width: 0; font-size: 0.93rem; }
-.points th, .points td { padding: 8px 6px; }
-.points th[scope='row'] { width: 28%; }
-.points td a { display: inline-flex; align-items: center; min-height: 44px; }
+/* Service points and providers on /teoriakoe/varaaminen/: one card per place. */
+.points {
+  list-style: none; padding: 0; margin: 0 0 1.5em; display: grid; gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+}
+.points li { margin: 0; padding: 12px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.points h4 { margin: 0 0 6px; font-size: 1.05rem; }
+.points p { margin: 0 0 8px; font-size: 0.95rem; }
+.points p:last-child { margin-bottom: 0; }
+.points .meta { display: block; font-size: 0.85rem; }
+.providers p { margin: 0; }
+.providers a { display: inline-flex; align-items: center; min-height: 44px; }

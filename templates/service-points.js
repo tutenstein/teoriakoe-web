@@ -1,6 +1,7 @@
 // Driving examination service points from 4.1.2027 (/teoriakoe/varaaminen/).
 // Data: data/service-points-2027.json, copied from Traficom's list of service
-// points; README explains how to check and update it.
+// points; README explains how to check and update it. Rendered as cards rather
+// than a table: long Finnish street names do not fit three columns at 360 px.
 import { esc, fiDate, slugify } from '../scripts/lib/text.js';
 
 function phoneHref(phone) {
@@ -8,39 +9,35 @@ function phoneHref(phone) {
 }
 
 export function providerTable(data) {
-  const rows = data.providers
+  const items = data.providers
     .map(
-      (p) => `<tr><th scope="row">${esc(p.name)}</th>
-<td><a href="${esc(p.booking)}" rel="noopener">Ajanvaraus<span class="visually-hidden">: ${esc(p.name)}</span></a></td>
-<td><a href="${phoneHref(p.phone)}">${esc(p.phone)}</a></td></tr>`
+      (p) => `<li><strong>${esc(p.name)}</strong>
+<p><a href="${esc(p.booking)}" rel="noopener">Ajanvaraus verkossa<span class="visually-hidden">: ${esc(p.name)}</span></a></p>
+<p><a href="${phoneHref(p.phone)}">Puhelin ${esc(p.phone)}</a></p></li>`
     )
     .join('');
-  return `<div class="table-scroll"><table class="points"><caption class="visually-hidden">Palveluntuottajien ajanvaraus</caption>
-<thead><tr><th scope="col">Palveluntuottaja</th><th scope="col">Verkossa</th><th scope="col">Puhelimitse</th></tr></thead>
-<tbody>${rows}</tbody></table></div>`;
+  return `<ul class="points providers" aria-label="Palveluntuottajien ajanvaraus">${items}</ul>`;
 }
 
 export function servicePointTables(data) {
-  const cell = (entry) => `<strong>${esc(entry.provider)}</strong><br>${entry.addresses.map(esc).join('<br>')}`;
+  const line = (label, entry) =>
+    `<p><span class="meta">${label}</span><strong>${esc(entry.provider)}</strong>, ${entry.addresses.map(esc).join(' tai ')}</p>`;
   const regionId = (region) => `alue-${slugify(region.name)}`;
   const jump = `<nav aria-label="Alueet"><ul class="chips">${data.regions
     .map((r) => `<li><a href="#${regionId(r)}">${esc(r.name)}</a></li>`)
     .join('')}</ul></nav>`;
-  const tables = data.regions
+  const regions = data.regions
     .map((region) => {
-      const rows = region.places
-        .map((p) =>
-          p.all
-            ? `<tr><th scope="row">${esc(p.name)}</th><td colspan="2">${cell(p.all)}<br><span class="meta">kaikki palvelut samassa paikassa</span></td></tr>`
-            : `<tr><th scope="row">${esc(p.name)}</th><td>${cell(p.theory)}</td><td>${cell(p.driving)}</td></tr>`
+      const cards = region.places
+        .map(
+          (p) => `<li><h4>${esc(p.name)}</h4>${
+            p.all ? line('Teoriakoe, ajokoe ja lupa-asiat', p.all) : line('Teoriakoe ja lupa-asiat', p.theory) + line('Ajokoe', p.driving)
+          }</li>`
         )
         .join('');
-      return `<h3 id="${regionId(region)}">${esc(region.name)}</h3>
-<div class="table-scroll"><table class="points"><caption class="visually-hidden">Palvelupisteet: ${esc(region.name)}</caption>
-<thead><tr><th scope="col">Paikkakunta</th><th scope="col">Teoriakoe ja lupa-asiat</th><th scope="col">Ajokoe</th></tr></thead>
-<tbody>${rows}</tbody></table></div>`;
+      return `<h3 id="${regionId(region)}">${esc(region.name)}</h3><ul class="points">${cards}</ul>`;
     })
     .join('');
   const source = `<p class="meta">Lähde: <a href="${esc(data.source)}" rel="noopener">Traficomin asiointipaikkalista</a>, tarkistettu ${fiDate(data.checked)}.</p>`;
-  return `${jump}${tables}${source}`;
+  return `${jump}${regions}${source}`;
 }
