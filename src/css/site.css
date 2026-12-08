@@ -251,7 +251,7 @@ main { display: block; padding-bottom: 48px; }
 .prose th, .prose td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
 .prose th { font-weight: 600; }
 .table-scroll { position: relative; overflow-x: auto; margin-bottom: 1em; }
-.table-scroll table { margin: 0; min-width: 32rem; }
+.table-scroll table { margin: 0; }
 
 .section { padding: 32px 0; }
 .section-muted { background: var(--surface-muted); }
@@ -600,7 +600,7 @@ main { display: block; padding-bottom: 48px; }
 }
 
 @media (max-width: 599px) {
-  .compare { min-width: 0 !important; font-size: 0.9rem; }
+  .compare { font-size: 0.9rem; }
   .compare th, .compare td { padding: 8px 4px; }
   .compare th:first-child { width: 40%; }
 }
