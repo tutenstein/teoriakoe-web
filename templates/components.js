@@ -242,6 +242,39 @@ export function compareTable(ctx) {
 <p class="meta" data-shared>${esc(note)} ${c.renews}</p>`;
 }
 
+// The app's 14 theory topics on /liikennesaannot/ ({{aiheet}}): the names come
+// from data/theory-topics.json, the lines below say what each topic covers.
+// They describe scope, not rules: every rule on the site is written in an
+// article with its section of the Road Traffic Act.
+const TOPIC_SCOPE = {
+  rules: 'Tienkäyttäjän yleiset velvollisuudet, oikeanpuoleinen liikenne, turvaväli, valojen käyttö ja kuljettajan tarkkaavaisuus.',
+  priority: 'Oikealta tulevan väistäminen, etuajo-oikeutettu tie, kärkikolmio, stop-merkki, kääntyminen ja liikenneympyrä.',
+  speed: 'Yleiset nopeusrajoitukset 50 ja 80 km/h, merkityt rajoitukset ja nopeuden sovittaminen olosuhteisiin.',
+  markings: 'Sulkuviivat, varoitusviivat, pysäytysviiva, suojatie ja muut ajoradan merkinnät.',
+  signals: 'Liikennevalot, nuolivalot, liikenteenohjaajan merkit ja se, mitä noudatetaan ensin.',
+  overtaking: 'Ohittaminen, ohituskiellot, kohtaaminen, ryhmittyminen ja kaistanvaihto.',
+  parking: 'Pysäyttämisen ja pysäköinnin ero, lain kiellot, kieltomerkit ja lisäkilvet.',
+  motorway: 'Moottoritielle liittyminen ja sieltä poistuminen, kaistojen käyttö ja moottoritien kiellot.',
+  vulnerable: 'Suojatiet, pyörätien jatkeet, pihakatu, kävelykatu ja pyöräkatu.',
+  winter: 'Talvirenkaat, liukas keli, näkyvyys ja turvaväli talviolosuhteissa.',
+  fitness: 'Alkoholi, väsymys, lääkkeet ja muut ajokykyyn vaikuttavat asiat.',
+  vehicle: 'Ajoneuvon liikennekelpoisuus, renkaat, valot, varusteet ja kuorman kiinnittäminen.',
+  accident: 'Toiminta onnettomuuspaikalla, hätäilmoitus ja ensiavun perusteet.',
+  eco: 'Ennakoiva ajotapa, tarpeettoman joutokäynnin kielto ja polttoaineen kulutukseen vaikuttavat asiat.'
+};
+
+export function topicList(ctx) {
+  const items = ctx.theoryTopics
+    .map((t) => {
+      // A topic with an article links to it; the whole card is the link (CSS).
+      const article = ctx.topicArticles.get(t.id);
+      const title = article ? `<a href="${article.url}">${esc(t.fi)}</a>` : esc(t.fi);
+      return `<li class="card"><h3>${title}</h3><p>${esc(TOPIC_SCOPE[t.id] || '')}</p></li>`;
+    })
+    .join('');
+  return `<ul class="features topics">${items}</ul>`;
+}
+
 // B-class theory test as set by Traficom's regulation in force since 29.5.2026:
 // questions and the minimum number of correct answers in each part.
 export const EXAM_PARTS = [

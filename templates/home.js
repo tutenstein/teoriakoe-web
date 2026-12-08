@@ -29,6 +29,7 @@ const TEXT = {
       ['/liikennemerkkitesti/', 'Liikennemerkkitesti', '10 kysymystä selaimessa, tulos heti.'],
       ['/teoriakoe/', 'Teoriakoe', 'Miten koe etenee, mitä se maksaa ja mitä tehdä, jos se hylätään.'],
       ['/teoriakoe/varaaminen/', 'Koepaikat ja varaaminen 2027', 'Kuka järjestää teoriakokeen kunnassasi 4.1.2027 alkaen.'],
+      ['/liikennesaannot/', 'Liikennesäännöt aiheittain', 'Väistämissäännöt, pysäköinti ja pihakatu tieliikennelain mukaan.'],
       ['/ajokortti/b-ajokortti/', 'B-ajokortti vaihe vaiheelta', 'Ajokorttiluvasta ajokokeeseen.']
     ]
   },

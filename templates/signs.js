@@ -147,6 +147,10 @@ export function signRoute(sign, ctx, content) {
     .map((s) => `<li><a href="${s.url}">${signImage(s, { alt: '' })}<span>${esc(s.code)} ${esc(s.nameFi)}</span></a></li>`)
     .join('');
 
+  // A traffic rule article that explains this sign (front matter `signs:`).
+  const article = ctx.signArticles?.get(sign.code);
+  const rulesLink = article ? `<p class="rules-link">Liikennesäännöt: <a href="${article.url}">${esc(article.title)}</a></p>` : '';
+
   const i = group.signs.indexOf(sign);
   const prev = group.signs[i - 1];
   const next = group.signs[i + 1];
@@ -176,7 +180,7 @@ ${adSlot('top')}
 <div class="prose">
 ${rendered ? rendered.html : signFallback(sign)}
 ${signCheck(sign, data, byCode)}
-<section class="related" aria-labelledby="liittyvat"><h2 id="liittyvat">Liittyvät merkit</h2><ul>${related}</ul></section>
+<section class="related" aria-labelledby="liittyvat"><h2 id="liittyvat">Liittyvät merkit</h2><ul>${related}</ul>${rulesLink}</section>
 </div>
 ${cta(ctx, sign.url, {
   title: 'Opettele kaikki 373 merkkiä sovelluksella',

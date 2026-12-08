@@ -7,7 +7,7 @@ import config from '../site.config.js';
 import { Assets } from './lib/assets.js';
 import { parseFrontmatter } from './lib/frontmatter.js';
 import { createMarkdown } from './lib/markdown.js';
-import { adSlot, campaignSlug, compareTable, MAX_CAMPAIGN, passCalculator, screenshots } from '../templates/components.js';
+import { adSlot, campaignSlug, compareTable, MAX_CAMPAIGN, passCalculator, screenshots, topicList } from '../templates/components.js';
 import { signCodeSlug } from './lib/text.js';
 import { layout } from '../templates/layout.js';
 import { langOf, ui } from '../templates/i18n.js';
@@ -224,6 +224,27 @@ async function main() {
   const pageByUrl = new Map(pages.map((p) => [p.url, p]));
 
   // Campaign names for store links (see campaignSlug in templates/components.js).
+  // Traffic rule articles name their theory topic (`topic: parking`) and the
+  // signs they explain (`signs: [C37, C38]`); the topic list on
+  // /liikennesaannot/ and those sign pages link to them.
+  const theoryTopics = (await readJson('data/theory-topics.json')).topics;
+  const topicArticles = new Map();
+  const signArticles = new Map();
+  for (const page of pages) {
+    const article = { url: page.url, title: page.data.crumb || page.data.h1 };
+    if (page.data.topic) {
+      const topic = String(page.data.topic);
+      if (!theoryTopics.some((t) => t.id === topic)) throw new Error(`${page.file}: unknown topic "${topic}"`);
+      if (topicArticles.has(topic)) throw new Error(`${page.file}: topic "${topic}" already has ${topicArticles.get(topic).url}`);
+      topicArticles.set(topic, article);
+    }
+    for (const code of [].concat(page.data.signs || []).map(String)) {
+      if (!signData.byCode.has(code)) throw new Error(`${page.file}: unknown sign code ${code} in "signs"`);
+      if (signArticles.has(code)) throw new Error(`${page.file}: sign ${code} already links to ${signArticles.get(code).url}`);
+      signArticles.set(code, article);
+    }
+  }
+
   const campaigns = new Map([['/404.html', 'sivua-ei-loytynyt']]);
   for (const g of signData.groups) campaigns.set(g.url, `ryhma-${g.id.toLowerCase()}`);
   for (const s of signData.signs) campaigns.set(s.url, `merkki-${signCodeSlug(s.code)}`);
@@ -256,6 +277,9 @@ async function main() {
     routes: known,
     signData,
     servicePoints: await readJson('data/service-points-2027.json'),
+    theoryTopics,
+    topicArticles,
+    signArticles,
     campaignFor,
     year: new Date().getFullYear(),
     markdown(body, shortcodes = {}) {
@@ -263,6 +287,7 @@ async function main() {
         ad: () => adSlot('inline'),
         compare: () => compareTable(this),
         screens: () => screenshots(this),
+        aiheet: () => topicList(this),
         laskuri: () => passCalculator(),
         ...shortcodes
       });
