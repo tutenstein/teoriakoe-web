@@ -86,9 +86,9 @@ export function breadcrumbLd(ctx, items) {
   };
 }
 
-export function signImage(sign, { lazy = true, alt } = {}) {
+export function signImage(sign, { lazy = true, priority = false, alt } = {}) {
   const img = sign.img;
-  return `<img src="${img.src}" width="${img.width}" height="${img.height}" alt="${esc(alt ?? sign.nameFi)}"${lazy ? ' loading="lazy"' : ''} decoding="async">`;
+  return `<img src="${img.src}" width="${img.width}" height="${img.height}" alt="${esc(alt ?? sign.nameFi)}"${lazy ? ' loading="lazy"' : ''}${priority ? ' fetchpriority="high"' : ''} decoding="async">`;
 }
 
 export function signCard(sign, { desc = false, lazy = true } = {}) {

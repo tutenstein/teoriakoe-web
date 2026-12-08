@@ -160,7 +160,7 @@ ${breadcrumb(crumbs)}
 <h1>${esc(sign.nameFi)} (${esc(sign.code)})</h1>
 </header>
 <div class="sign-hero">
-<figure><span class="tile">${signImage(sign, { lazy: false })}</span><figcaption>${SIGN_CREDIT}</figcaption></figure>
+<figure><span class="tile">${signImage(sign, { lazy: false, priority: true })}</span><figcaption>${SIGN_CREDIT}</figcaption></figure>
 <div>
 <table class="names">
 <tr><th scope="row">Tunnus</th><td>${esc(sign.code)}</td></tr>

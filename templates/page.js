@@ -8,6 +8,14 @@ const DEFAULT_CTA = {
   text: 'Sovelluksessa on harjoituskoe, 989 harjoitustehtävää ja kaikki 373 liikennemerkkiä suomeksi, ruotsiksi ja englanniksi. Lataaminen on ilmaista, Premium on vapaaehtoinen.'
 };
 
+// Google's Article data wants date-times with a time zone, not bare dates.
+// Front matter only has the day, so the page is dated at noon, Helsinki time.
+const HELSINKI = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Helsinki', timeZoneName: 'longOffset' });
+function articleDateTime(day) {
+  const zone = HELSINKI.formatToParts(new Date(`${day}T10:00:00Z`)).find((p) => p.type === 'timeZoneName').value;
+  return `${day}T12:00:00${zone.replace('GMT', '')}`;
+}
+
 // Puts the in-article ad slot before the second h2, if the page has one.
 function withInlineAd(html) {
   const first = html.indexOf('<h2');
@@ -65,8 +73,8 @@ ${sources(data.sources, data.updated)}
       headline: data.h1,
       description: data.description,
       inLanguage: 'fi',
-      datePublished: data.published || data.updated,
-      dateModified: data.updated,
+      datePublished: articleDateTime(data.published || data.updated),
+      dateModified: articleDateTime(data.updated),
       mainEntityOfPage: ctx.config.origin + url,
       image: ctx.config.origin + ctx.urls.og,
       author: { '@id': `${ctx.config.origin}/#organisaatio` },
