@@ -212,12 +212,15 @@ Google-certified CMP only come with AdSense.
   these Finnish sign drawings as public domain under section 9 of the Finnish Copyright Act)
   and Väylävirasto's published sign images. Every sign page, the hub and the footer credit
   "Liikennemerkkien lähde: Väylävirasto".
-  **TODO before launch:** vayla.fi answers with a Cloudflare "verify you are human" check,
-  which only a person may complete, so the terms of use of Väylävirasto's traffic sign images
-  have not been read yet. Open the sign image page on vayla.fi in a browser, copy the
-  licence/terms sentence into this section and adjust the credit line in
-  `templates/components.js` (`SIGN_CREDIT`) if the terms ask for a specific form; then add the
-  licence URL as `license` to the sign pages' `ImageObject` data (`templates/signs.js`).
+  The publisher read Väylävirasto's road sign pages on 8.12.2026 ("Road Signs" and
+  [All road signs](https://vayla.fi/en/transport-network/road-signs/all-road-signs); vayla.fi
+  shows automated browsers a Cloudflare human check). The pages show every sign with its image
+  and set no licence or conditions for using the images, so the credit line stays as it is.
+  The sign pages' `ImageObject` data has no `license` field because there is no licence page to
+  point to; the Rich Results test lists `license`, `acquireLicensePage` and `copyrightNotice`
+  as optional fields that are missing. If Väylävirasto publishes terms for the images later,
+  follow them: adjust `SIGN_CREDIT` and `SIGN_CREDIT_URL` in `templates/components.js` and add
+  the licence URL as `license` in `templates/signs.js`.
 - **Sign texts** – written for this site from Tieliikennelaki 729/2018 (sections 75–83 and
   annex 3, Finlex). Finnish legislation is not protected by copyright (Copyright Act, section 9).
 - **Font** – Manrope, SIL Open Font License 1.1; subset to Latin and served from this site.
