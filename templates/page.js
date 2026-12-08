@@ -1,7 +1,7 @@
 // Markdown-driven pages: articles, legal pages and the sign quiz page, in
-// Finnish (content/pages/) and English (content/en/).
+// Finnish (content/pages/), Swedish (content/sv/) and English (content/en/).
 import { esc } from '../scripts/lib/text.js';
-import { adSlot, breadcrumb, cta, notice, sources } from './components.js';
+import { adSlot, breadcrumb, cta, notice, ogImage as ogImageFor, sources } from './components.js';
 import { ui } from './i18n.js';
 import { providerTable, servicePointTables } from './service-points.js';
 
@@ -9,6 +9,10 @@ const DEFAULT_CTA = {
   fi: {
     title: 'Harjoittele Teoriakoe FI -sovelluksella',
     text: 'Sovelluksessa on harjoituskoe, 989 harjoitustehtävää ja kaikki 373 liikennemerkkiä suomeksi, ruotsiksi ja englanniksi. Lataaminen on ilmaista, Premium on vapaaehtoinen.'
+  },
+  sv: {
+    title: 'Öva med appen Teoriakoe FI',
+    text: 'Appen har ett provtest, 989 övningsuppgifter och alla 373 vägmärken på svenska, finska och engelska. Det är gratis att ladda ned appen, och Premium är frivilligt.'
   },
   en: {
     title: 'Practise with the Teoriakoe FI app',
@@ -61,7 +65,7 @@ export function pageRoute(page, ctx) {
   const html = isArticle ? withInlineAd(rendered.html) : rendered.html;
   const defaults = DEFAULT_CTA[T.lang];
   const ctaBlock = data.cta === false ? '' : cta(ctx, url, { title: data.ctaTitle || defaults.title, text: data.ctaText || defaults.text });
-  const ogImage = T.lang === 'en' && ctx.urls.ogEn ? ctx.urls.ogEn : ctx.urls.og;
+  const ogImage = ogImageFor(ctx);
   const body = `<div class="wrap">
 ${breadcrumb(crumbs, T.lang)}
 <article>
@@ -100,7 +104,7 @@ ${sources(data.sources, data.updated, T.lang)}
     body,
     breadcrumbs: crumbs,
     noindex: data.noindex === true,
-    sitemap: data.sitemap || (T.lang === 'en' ? 'en' : 'core'),
+    sitemap: data.sitemap || (T.lang === 'fi' ? 'core' : T.lang),
     ogImage,
     updated: data.updated,
     faq: rendered.faq,

@@ -16,14 +16,14 @@ const MIN_SIGN_WORDS = 200;
 // Names that must never appear on the site or in the repo, base64-encoded so
 // that this file passes its own scan.
 const BANNED = new RegExp(['YXV0b2xpaXQ=', 'YWpva291bHU='].map((b) => Buffer.from(b, 'base64').toString()).join('|'), 'i');
-const BANNED_TEXT = /\btekoäly|\bchatgpt\b|\bclaude\b|\bAI\b|\bartificial intelligence\b|\bgpt-\d/i;
+const BANNED_TEXT = /\btekoäly|\bchatgpt\b|\bclaude\b|\bAI\b|\bartificial intelligence\b|\bartificiell intelligens\b|\bgpt-\d/i;
 // Premium plan types stay out of page text: they are set in the stores and may
-// change. The one Premium sentence lives in site.config.js (premiumNote,
-// premiumNoteEn).
-const PLAN_TYPES = /(viikko|kuukausi|vuosi)tilau|viikko- tai kuukausi|kuukausi- tai vuosi|\b(weekly|monthly|yearly|annual) (subscription|plan)|\bweekly or monthly\b/i;
-// English pages live under /en/; everything else is Finnish.
-const langOf = (url) => (url.startsWith('/en/') ? 'en' : 'fi');
-const HOMES = new Set(['/', '/en/']);
+// change. The one Premium sentence per language lives in site.config.js
+// (premiumNote, premiumNoteSv, premiumNoteEn).
+const PLAN_TYPES = /(viikko|kuukausi|vuosi)tilau|viikko- tai kuukausi|kuukausi- tai vuosi|\b(weekly|monthly|yearly|annual) (subscription|plan)|\bweekly or monthly\b|(vecko|månads|års)(prenumeration|abonnemang)|vecko- eller månads/i;
+// Swedish pages live under /sv/, English pages under /en/; the rest is Finnish.
+const langOf = (url) => (url.startsWith('/en/') ? 'en' : url.startsWith('/sv/') ? 'sv' : 'fi');
+const HOMES = new Set(['/', '/sv/', '/en/']);
 
 const errors = [];
 const warnings = [];

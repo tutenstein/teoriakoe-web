@@ -11,7 +11,7 @@ import { adSlot, campaignSlug, compareTable, MAX_CAMPAIGN, passCalculator, scree
 import { signCodeSlug } from './lib/text.js';
 import { layout } from '../templates/layout.js';
 import { langOf, ui } from '../templates/i18n.js';
-import { prepareSigns, signRoute, groupRoute, hubRoute, enHubRoute, HUB_URL } from '../templates/signs.js';
+import { prepareSigns, signRoute, groupRoute, hubRoute, signListRoute, HUB_URL } from '../templates/signs.js';
 import { pageRoute } from '../templates/page.js';
 import { homeRoute } from '../templates/home.js';
 import { notFoundRoute } from '../templates/notfound.js';
@@ -56,7 +56,7 @@ function requireFields(content, keys = REQUIRED) {
 }
 
 // content/pages/teoriakoe/hinta.md -> /teoriakoe/hinta/, index.md -> parent
-// folder. English pages: content/en/finnish-theory-test.md -> /en/finnish-theory-test/.
+// folder. Swedish and English pages: content/sv/teoriprov.md -> /sv/teoriprov/.
 function pageUrl(file, dir = 'pages', prefix = '/') {
   const rel = path.relative(path.join(contentDir, dir), file).replace(/\\/g, '/').replace(/\.md$/, '');
   const clean = rel === 'index' ? '' : rel.replace(/\/index$/, '');
@@ -82,10 +82,10 @@ async function buildAssets(assets) {
   for (const [name, file] of Object.entries(scripts)) {
     js[name] = await assets.js(`js/${file}`);
   }
-  // Store screenshots per language: static/img/screens/ (Finnish) and
-  // static/img/screens/en/, both written by `npm run sync`.
+  // Store screenshots per language: static/img/screens/ (Finnish),
+  // static/img/screens/sv/ and static/img/screens/en/, all written by `npm run sync`.
   const screens = {};
-  for (const [lang, dir] of [['fi', 'img/screens'], ['en', 'img/screens/en']]) {
+  for (const [lang, dir] of [['fi', 'img/screens'], ['sv', 'img/screens/sv'], ['en', 'img/screens/en']]) {
     if (!(await exists(path.join(root, 'static', dir)))) continue;
     screens[lang] = {};
     for (const entry of await fs.readdir(path.join(root, 'static', dir), { withFileTypes: true })) {
@@ -97,7 +97,7 @@ async function buildAssets(assets) {
   // the badge, so it is drawn taller and that edge is trimmed with CSS
   // (.store-badge.play).
   const badges = {};
-  for (const lang of ['fi', 'en']) {
+  for (const lang of ['fi', 'sv', 'en']) {
     badges[lang] = {};
     for (const [key, file, height] of [['appStore', `badges/app-store-${lang}.svg`, 52], ['googlePlay', `badges/google-play-${lang}.png`, 68]]) {
       const full = path.join(root, 'static', file);
@@ -107,7 +107,11 @@ async function buildAssets(assets) {
       badges[lang][key] = { src: await assets.file(file), height, width: Math.round((size.width / size.height) * height) };
     }
   }
-  const ogEn = path.join(root, 'static/img/og-en.jpg');
+  // Share images per language; a page without one in its language uses the Finnish image.
+  const ogs = {};
+  for (const [lang, file] of [['fi', 'img/og-default.jpg'], ['sv', 'img/og-sv.jpg'], ['en', 'img/og-en.jpg']]) {
+    if (await exists(path.join(root, 'static', file))) ogs[lang] = await assets.file(file);
+  }
   return {
     css,
     js,
@@ -117,8 +121,8 @@ async function buildAssets(assets) {
     icon64: await assets.file('img/icon-64.png'),
     icon192: await assets.file('img/icon-192.png'),
     icon512: await assets.file('img/icon-512.png'),
-    og: await assets.file('img/og-default.jpg'),
-    ogEn: (await exists(ogEn)) ? await assets.file('img/og-en.jpg') : null
+    og: ogs.fi,
+    ogs
   };
 }
 
@@ -154,7 +158,7 @@ async function writeSitemaps(routes) {
     (groups[r.sitemap] ||= []).push(r);
   }
   const index = [];
-  for (const name of ['core', 'signs', 'blog', 'en']) {
+  for (const name of ['core', 'signs', 'blog', 'sv', 'en']) {
     const entries = groups[name];
     if (!entries?.length) continue;
     const file = `sitemap-${name}.xml`;
@@ -189,7 +193,7 @@ async function main() {
   );
 
   const pages = [];
-  for (const [dir, prefix] of [['pages', '/'], ['en', '/en/']]) {
+  for (const [dir, prefix] of [['pages', '/'], ['sv', '/sv/'], ['en', '/en/']]) {
     for (const file of await walk(path.join(contentDir, dir))) {
       const page = await readContent(file);
       if (page.data.draft === true) continue;
@@ -242,8 +246,9 @@ async function main() {
       return href;
     }
   });
-  // Templates read the page language from ctx.lang; English pages get a copy of
-  // ctx with lang 'en'. markdown() uses `this`, so shortcodes see that copy.
+  // Templates read the page language from ctx.lang; Swedish and English pages
+  // get a copy of ctx with their lang. markdown() uses `this`, so shortcodes see
+  // that copy.
   const ctx = {
     config,
     urls,
@@ -266,7 +271,7 @@ async function main() {
       const T = ui(langOf(url));
       const crumbs = [{ name: T.home, url: T.homeUrl }];
       const parts = url.split('/').filter(Boolean);
-      const first = T.lang === 'en' ? 2 : 1;
+      const first = T.lang === 'fi' ? 1 : 2;
       for (let i = first; i < parts.length; i++) {
         const parent = `/${parts.slice(0, i).join('/')}/`;
         const p = pageByUrl.get(parent);
@@ -276,30 +281,32 @@ async function main() {
       return crumbs;
     }
   };
-  const enCtx = { ...ctx, lang: 'en' };
+  const ctxFor = { fi: ctx, sv: { ...ctx, lang: 'sv' }, en: { ...ctx, lang: 'en' } };
 
   const routes = [];
   for (const page of pages) {
-    const c = langOf(page.url) === 'en' ? enCtx : ctx;
+    const c = ctxFor[langOf(page.url)];
     const layoutName = page.data.layout;
-    routes.push(layoutName === 'home' ? homeRoute(page, c) : layoutName === 'sign-list' ? enHubRoute(page, c) : pageRoute(page, c));
+    routes.push(layoutName === 'home' ? homeRoute(page, c) : layoutName === 'sign-list' ? signListRoute(page, c) : pageRoute(page, c));
   }
   routes.push(hubRoute(ctx, hub));
   for (const group of signData.groups) routes.push(groupRoute(group, ctx, groupContent[group.id]));
   for (const sign of signData.signs) routes.push(signRoute(sign, ctx, signContent[sign.code]));
   routes.push(notFoundRoute(ctx));
 
-  // Translations: an English page names its Finnish version in front matter
-  // (`fi: /teoriakoe/`); both pages then list each other in hreflang.
+  // Translations: a Swedish or English page names its Finnish version in front
+  // matter (`fi: /teoriakoe/`). All versions of a page share one alternates
+  // object, so each lists the others in hreflang.
   const routeByUrl = new Map(routes.map((r) => [r.url, r]));
   for (const page of pages) {
     if (!page.data.fi) continue;
+    const lang = langOf(page.url);
     const fi = routeByUrl.get(String(page.data.fi));
     if (!fi || langOf(fi.url) !== 'fi') throw new Error(`${page.file}: "fi: ${page.data.fi}" is not a Finnish page`);
-    if (fi.alternates) throw new Error(`${page.file}: ${fi.url} already has an English version`);
-    const pair = { fi: fi.url, en: page.url };
-    fi.alternates = pair;
-    routeByUrl.get(page.url).alternates = pair;
+    const versions = (fi.alternates ||= { fi: fi.url });
+    if (versions[lang]) throw new Error(`${page.file}: ${fi.url} already has a "${lang}" version (${versions[lang]})`);
+    versions[lang] = page.url;
+    routeByUrl.get(page.url).alternates = versions;
   }
   for (const route of routes) route.lang = langOf(route.url);
 

@@ -2,7 +2,7 @@
 // language (route.lang; templates/i18n.js).
 import { esc } from '../scripts/lib/text.js';
 import { SIGN_CREDIT_URL, ld, breadcrumbLd, appStoreUrl, playUrl } from './components.js';
-import { langOf, ui } from './i18n.js';
+import { LANGS, langOf, ui } from './i18n.js';
 
 const NAV = {
   fi: [
@@ -11,6 +11,11 @@ const NAV = {
     ['/teoriakoe/', 'Teoriakoe'],
     ['/ajokortti/b-ajokortti/', 'B-ajokortti'],
     ['/sovellus/', 'Sovellus']
+  ],
+  sv: [
+    ['/sv/', 'Appen'],
+    ['/sv/teoriprov/', 'Teoriprov'],
+    ['/sv/vagmarken/', 'Vägmärken']
   ],
   en: [
     ['/en/', 'App'],
@@ -39,14 +44,31 @@ const FOOTER = {
     ['Sovellus', [
       ['/sovellus/', 'Teoriakoe FI -sovellus'],
       ['/sovellus/premium/', 'Premium'],
-      ['/tuki/', 'Tuki ja UKK'],
-      ['/en/', 'In English', 'en']
+      ['/tuki/', 'Tuki ja UKK']
     ]],
     ['Tietoa', [
       ['/tietoa/', 'Tietoa sivustosta'],
       ['/yhteystiedot/', 'Yhteystiedot'],
       ['/tietosuoja/', 'Tietosuoja'],
       ['/kayttoehdot/', 'Käyttöehdot']
+    ]]
+  ],
+  sv: [
+    ['På svenska', [
+      ['/sv/', 'Appen Teoriakoe FI'],
+      ['/sv/teoriprov/', 'Teoriprovet'],
+      ['/sv/vagmarken/', 'Vägmärken i Finland']
+    ]],
+    ['På finska', [
+      ['/', 'Teoriakoe FI suomeksi', 'fi'],
+      ['/teoriakoe/varaaminen/', 'Provställen från 2027'],
+      ['/liikennemerkkitesti/', 'Vägmärkestest']
+    ]],
+    ['Om webbplatsen (på finska)', [
+      ['/tietoa/', 'Om webbplatsen'],
+      ['/yhteystiedot/', 'Kontakt'],
+      ['/tietosuoja/', 'Dataskydd'],
+      ['/kayttoehdot/', 'Användarvillkor']
     ]]
   ],
   en: [
@@ -106,11 +128,19 @@ export function layout(route, ctx) {
     if (!items.length) return '';
     return `<div><h2>${title}</h2><ul>${items.map(([url, label, labelLang]) => `<li>${link(url, label, T.lang, labelLang)}</li>`).join('')}</ul></div>`;
   }).join('');
-  // The other language's version of this page, or its home page.
-  const other = T.switchTo;
-  const otherUrl = route.alternates?.[other.lang] || ui(other.lang).homeUrl;
-  const langSwitch = exists(otherUrl)
-    ? `<a class="lang-switch" href="${otherUrl}" hreflang="${other.lang}" lang="${other.lang}">${other.short}<span class="visually-hidden"> – ${other.name}</span></a>`
+  // Each language links to this page's version in it, or to its home page.
+  const versions = route.alternates || { [T.lang]: route.url };
+  const languageUrls = LANGS.map((lang) => [lang, versions[lang] || ui(lang).homeUrl]).filter(([, url]) => exists(url));
+  const langSwitch = languageUrls
+    .filter(([lang]) => lang !== T.lang)
+    .map(([lang, url]) => `<a class="lang-switch" href="${url}" hreflang="${lang}" lang="${lang}">${ui(lang).short}<span class="visually-hidden"> – ${ui(lang).name}</span></a>`)
+    .join('');
+  const footerLangs = languageUrls.length > 1
+    ? `<nav class="footer-langs" aria-label="${T.languages}"><ul>${languageUrls
+        .map(([lang, url]) => (lang === T.lang
+          ? `<li><span aria-current="true">${ui(lang).name}</span></li>`
+          : `<li><a href="${url}" hreflang="${lang}" lang="${lang}">${ui(lang).name}</a></li>`))
+        .join('')}</ul></nav>`
     : '';
 
   const graph = [organization(ctx), ...(route.jsonld || [])];
@@ -118,7 +148,6 @@ export function layout(route, ctx) {
   const ogImage = config.origin + (route.ogImage || urls.og);
   const robots = route.noindex ? '<meta name="robots" content="noindex,follow">' : '';
   // hreflang only between real translations; x-default is the Finnish page.
-  const versions = route.alternates || { [T.lang]: route.url };
   const alternates = route.noindex
     ? ''
     : [...Object.entries(versions), ['x-default', versions.fi || route.url]]
@@ -171,9 +200,9 @@ ${scripts}
 <header class="site-header">
 <div class="wrap">
 <a class="brand" href="${T.homeUrl}"><img src="${urls.icon64}" width="32" height="32" alt="">${config.name}</a>
-<a class="menu-toggle" href="#valikko" aria-controls="site-nav" aria-expanded="false">${T.menu}</a>
+<a class="menu-toggle" href="#valikko" aria-controls="site-nav" aria-expanded="false"><span class="menu-label">${T.menu}</span></a>
 <nav class="site-nav" id="site-nav" aria-label="${T.mainNav}"><ul>${navItems}</ul></nav>
-${langSwitch}
+${langSwitch ? `<div class="lang-links">${langSwitch}</div>` : ''}
 </div>
 </header>
 <main id="sisalto" tabindex="-1">
@@ -182,6 +211,7 @@ ${route.body}
 <footer class="site-footer" id="valikko">
 <div class="wrap">
 <nav class="footer-nav" aria-label="${T.footerNav}">${footerCols}</nav>
+${footerLangs}
 <div class="disclaimer" data-shared>
 <p>${T.disclaimer}</p>
 <p><a href="${SIGN_CREDIT_URL}" rel="noopener">${T.signCredit}</a>.</p>

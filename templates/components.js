@@ -126,6 +126,14 @@ const SCREENS = {
     ['05_road_signs', 'Liikennemerkit ryhmittäin ja haku'],
     ['06_result', 'Harjoituskokeen tulos osioittain']
   ],
+  sv: [
+    ['01_home', 'Appens startsida: provtest, snabbtest och Spela och lär'],
+    ['02_mock_exam', 'Provtest med tre delar och en gemensam tid'],
+    ['03_play_learn', 'Staden i Spela och lär sedd ovanifrån'],
+    ['04_practice_explained', 'Övningsuppgift med förklaring till svaret'],
+    ['05_road_signs', 'Vägmärken per grupp, med sökning'],
+    ['06_result', 'Provtestets resultat för varje del']
+  ],
   en: [
     ['01_home', 'Home screen of the app: mock exam, quick quiz and Play & Learn'],
     ['02_mock_exam', 'Mock exam with three parts and one clock'],
@@ -138,6 +146,11 @@ const SCREENS = {
 
 export function screenUrls(ctx) {
   return ctx.urls.screens[ui(ctx.lang).lang] || ctx.urls.screens.fi;
+}
+
+// Share image in the page language (static/img/og-*.jpg), Finnish as fallback.
+export function ogImage(ctx) {
+  return ctx.urls.ogs[ui(ctx.lang).lang] || ctx.urls.og;
 }
 
 export function screenshots(ctx) {
@@ -174,6 +187,27 @@ const COMPARE = {
       ['Mainokset', 'Kyllä', 'Ei']
     ]
   },
+  sv: {
+    caption: 'Vad gratisversionen och Premium innehåller',
+    head: ['Funktion', 'Gratis', 'Premium'],
+    yes: 'ingår',
+    no: 'ingår inte',
+    renews: 'Prenumerationen förnyas automatiskt tills du säger upp den i ditt konto i App Store eller Google Play.',
+    rows: [
+      ['Alla 373 vägmärken och märkessökning', 'yes', 'yes'],
+      ['Teorisammanfattningar, 14 avsnitt', 'yes', 'yes'],
+      ['Övning på de grundläggande trafikreglerna', 'yes', 'yes'],
+      ['Snabbtest (10 frågor)', '1 om dagen, upp till 3 till med korta annonser', 'yes'],
+      ['Kortlek', '10 kort', 'yes'],
+      ['Spela och lär', '5 situationer om dagen, 5 till med en annons', 'Hela staden, 140 situationer'],
+      ['Provtest (70 uppgifter, 30 min)', 'no', 'yes'],
+      ['Alla 989 övningsuppgifter', 'no', 'yes'],
+      ['Övning per ämne och märkesgrupp', 'no', 'yes'],
+      ['Svaga punkter', 'no', 'yes'],
+      ['Detaljerade framsteg', 'no', 'yes'],
+      ['Annonser', 'Ja', 'Nej']
+    ]
+  },
   en: {
     caption: 'What the free version and Premium include',
     head: ['Feature', 'Free', 'Premium'],
@@ -200,7 +234,7 @@ const COMPARE = {
 export function compareTable(ctx) {
   const T = ui(ctx.lang);
   const c = COMPARE[T.lang];
-  const note = T.lang === 'en' ? ctx.config.premiumNoteEn : ctx.config.premiumNote;
+  const note = { fi: ctx.config.premiumNote, sv: ctx.config.premiumNoteSv, en: ctx.config.premiumNoteEn }[T.lang];
   const cell = (v) => (v === 'yes' ? `<td class="yes">✓<span class="visually-hidden"> ${c.yes}</span></td>` : v === 'no' ? `<td class="no">–<span class="visually-hidden"> ${c.no}</span></td>` : `<td>${esc(v)}</td>`);
   const rows = c.rows.map(([label, free, premium]) => `<tr><th scope="row">${esc(label)}</th>${cell(free)}${cell(premium)}</tr>`).join('');
   const head = c.head.map((h) => `<th scope="col">${h}</th>`).join('');
