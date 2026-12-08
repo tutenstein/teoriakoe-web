@@ -259,7 +259,7 @@ ${content ? sources(data.sources, data.updated) : ''}
 }
 
 // Hub and group pages list signs; the sign pages carry their own ImageObject.
-function collectionPage(ctx, url, name, description) {
+function collectionPage(ctx, url, name, description, lang = 'fi') {
   const { origin } = ctx.config;
   return {
     '@type': 'CollectionPage',
@@ -267,8 +267,77 @@ function collectionPage(ctx, url, name, description) {
     url: origin + url,
     name,
     description,
-    inLanguage: 'fi',
+    inLanguage: lang,
     isPartOf: { '@id': `${origin}/#sivusto` }
+  };
+}
+
+// English list of all signs (/en/finnish-road-signs/). Every card links to the
+// sign's Finnish page; the names come from data/signs.json.
+function signCardEn(sign, lazy) {
+  return `<a class="sign-card" href="${sign.url}" hreflang="fi"><span class="tile">${signImage(sign, { lazy, alt: sign.nameEn })}</span><span class="code">${esc(sign.code)}</span><span class="name">${esc(sign.nameEn)}</span><span class="desc"><span lang="fi">${esc(sign.nameFi)}</span> · <span lang="sv">${esc(sign.nameSv)}</span></span></a>`;
+}
+
+export function enHubRoute(page, ctx) {
+  const { data, url } = page;
+  const { groups } = ctx.signData;
+  const crumbs = ctx.crumbsFor(url, data.crumb || data.h1);
+  let eager = 8;
+  const groupList = groups
+    .map((g) => {
+      const id = g.id.toLowerCase();
+      const cards = g.signs
+        .map((s) => {
+          const terms = [s.code, s.nameEn, s.nameFi, s.nameSv].join(' ');
+          return `<li data-search="${esc(terms.toLowerCase())}">${signCardEn(s, eager-- <= 0)}</li>`;
+        })
+        .join('');
+      return `<section data-group-section id="group-${id}" aria-labelledby="heading-${id}">
+<div class="group-head"><h2 id="heading-${id}">${esc(g.id)} ${esc(g.en)} <span class="meta">(${g.signs.length})</span></h2></div>
+<p>${esc(g.den)} In Finnish: <a href="${g.url}" hreflang="fi" lang="fi">${esc(g.fi)}</a>.</p>
+<ul class="sign-grid">${cards}</ul>
+</section>`;
+    })
+    .join('');
+  const search = `<div class="search" role="search">
+<label for="sign-search">Search for a sign by name or code</label>
+<input id="sign-search" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. C37 or parking" data-msg-found="%n signs found" data-msg-none="No matches. Try a sign code, for example C37.">
+<p id="search-status" class="search-status" aria-live="polite"></p>
+</div>`;
+  const jump = `<nav aria-label="Sign groups"><ul class="chips">${groups
+    .map((g) => `<li><a href="#group-${g.id.toLowerCase()}">${esc(g.id)} ${esc(g.en)}</a></li>`)
+    .join('')}</ul></nav>`;
+  const rendered = ctx.markdown(page.body, {
+    search: () => search,
+    groups: () => `${jump}<div class="hub-groups">${groupList}</div>`
+  });
+  const body = `<div class="wrap">
+${breadcrumb(crumbs, 'en')}
+<header class="page-head">
+<h1>${esc(data.h1)}</h1>
+${data.lead ? `<p class="lead">${esc(data.lead)}</p>` : ''}
+</header>
+${adSlot('top')}
+<div class="hub">${rendered.html}</div>
+${cta(ctx, url, {
+  title: data.ctaTitle || 'Every sign on your phone',
+  text: data.ctaText || 'The Teoriakoe FI app has all 373 signs with search and flashcards, and it works offline. Downloading it is free.'
+})}
+${sources(data.sources, data.updated, 'en')}
+</div>`;
+  return {
+    url,
+    kind: 'hub',
+    title: data.title,
+    description: data.description,
+    body,
+    breadcrumbs: crumbs,
+    sitemap: 'en',
+    updated: data.updated,
+    faq: rendered.faq,
+    scripts: ['search'],
+    ogImage: ctx.urls.ogEn || ctx.urls.og,
+    jsonld: [collectionPage(ctx, url, data.h1, data.description, 'en')]
   };
 }
 

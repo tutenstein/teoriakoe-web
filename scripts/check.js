@@ -16,10 +16,14 @@ const MIN_SIGN_WORDS = 200;
 // Names that must never appear on the site or in the repo, base64-encoded so
 // that this file passes its own scan.
 const BANNED = new RegExp(['YXV0b2xpaXQ=', 'YWpva291bHU='].map((b) => Buffer.from(b, 'base64').toString()).join('|'), 'i');
-const BANNED_TEXT = /\btekoäly|\bchatgpt\b|\bclaude\b|\bAI\b|\bgpt-\d/i;
+const BANNED_TEXT = /\btekoäly|\bchatgpt\b|\bclaude\b|\bAI\b|\bartificial intelligence\b|\bgpt-\d/i;
 // Premium plan types stay out of page text: they are set in the stores and may
-// change. The one Premium sentence lives in site.config.js (premiumNote).
-const PLAN_TYPES = /(viikko|kuukausi|vuosi)tilau|viikko- tai kuukausi|kuukausi- tai vuosi/i;
+// change. The one Premium sentence lives in site.config.js (premiumNote,
+// premiumNoteEn).
+const PLAN_TYPES = /(viikko|kuukausi|vuosi)tilau|viikko- tai kuukausi|kuukausi- tai vuosi|\b(weekly|monthly|yearly|annual) (subscription|plan)|\bweekly or monthly\b/i;
+// English pages live under /en/; everything else is Finnish.
+const langOf = (url) => (url.startsWith('/en/') ? 'en' : 'fi');
+const HOMES = new Set(['/', '/en/']);
 
 const errors = [];
 const warnings = [];
@@ -82,7 +86,9 @@ async function main() {
     const where = url;
     const is404 = url === '/404.html';
     if (!html.startsWith('<!doctype html>')) err(where, 'missing <!doctype html>');
-    if (!/<html lang="[a-z]{2}"/.test(html)) err(where, 'missing <html lang>');
+    const lang = html.match(/<html lang="([a-z]{2})"/)?.[1];
+    if (!lang) err(where, 'missing <html lang>');
+    else if (lang !== langOf(url)) err(where, `<html lang="${lang}"> on a page that belongs to "${langOf(url)}"`);
     const h1 = html.match(/<h1[\s>]/g)?.length || 0;
     if (h1 !== 1) err(where, `expected one <h1>, found ${h1}`);
     const title = decode(html.match(/<title>([^<]*)<\/title>/)?.[1] || '');
@@ -96,7 +102,7 @@ async function main() {
       const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
       if (canonical !== config.origin + url) err(where, `canonical ${canonical} does not match the page URL`);
       if (!noindex && !/hreflang="x-default"/.test(html)) err(where, 'missing hreflang x-default');
-      if (url !== '/' && !html.includes('"BreadcrumbList"')) err(where, 'missing BreadcrumbList JSON-LD');
+      if (!HOMES.has(url) && !html.includes('"BreadcrumbList"')) err(where, 'missing BreadcrumbList JSON-LD');
     }
     if (noindex && sitemapUrls.has(url)) err(where, 'noindex page is listed in a sitemap');
     if (!noindex && !is404) {
@@ -150,6 +156,28 @@ async function main() {
     if (BANNED.test(html)) err(where, 'contains a banned name');
     if (BANNED_TEXT.test(text)) err(where, `mentions AI tooling: "${text.match(BANNED_TEXT)[0]}"`);
     if (PLAN_TYPES.test(text)) err(where, `names a Premium plan type: "${text.match(PLAN_TYPES)[0]}"`);
+  }
+
+  // hreflang: every language version exists, is in that language, lists the
+  // page back, and the set includes the page itself.
+  for (const [url, { html }] of pages) {
+    const links = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)].map((m) => [m[1], m[2].replace(config.origin, '')]);
+    if (!links.length) continue;
+    const own = langOf(url);
+    if (!links.some(([lang, target]) => lang === own && target === url)) err(url, `hreflang set does not list the page itself as "${own}"`);
+    for (const [lang, target] of links) {
+      if (lang === 'x-default') {
+        if (langOf(target) !== 'fi') err(url, `hreflang x-default points to ${target}, not a Finnish page`);
+        continue;
+      }
+      const other = pages.get(target);
+      if (!other) {
+        err(url, `hreflang ${lang} points to a missing page ${target}`);
+        continue;
+      }
+      if (!other.html.includes(`<html lang="${lang}"`)) err(url, `hreflang ${lang} points to ${target}, which is not in that language`);
+      if (target !== url && !other.html.includes(`hreflang="${own}" href="${config.origin}${url}"`)) err(url, `hreflang ${lang} → ${target} has no link back`);
+    }
   }
 
   // Asset URLs referenced from HTML must exist.
