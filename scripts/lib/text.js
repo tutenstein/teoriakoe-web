@@ -65,3 +65,11 @@ export function fiDate(iso) {
   const [y, m, d] = String(iso).split('-').map(Number);
   return `${d}.${m}.${y}`;
 }
+
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+// English date for display: 2026-11-05 -> 5 November 2026.
+export function enDate(iso) {
+  const [y, m, d] = String(iso).split('-').map(Number);
+  return `${d} ${MONTHS[m - 1]} ${y}`;
+}

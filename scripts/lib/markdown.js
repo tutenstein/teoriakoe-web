@@ -2,11 +2,12 @@
 // - `merkki:C37` links resolve to sign pages; other links are checked by `npm run check`
 // - external links get rel="noopener"; tables scroll sideways on small screens
 // - a paragraph holding only {{name}} or {{name:arg}} is replaced by a component
-// - a "## Usein kysytyt kysymykset" section becomes <details> items + FAQ data
+// - a "## Usein kysytyt kysymykset" section (English pages: "## Frequently
+//   asked questions") becomes <details> items + FAQ data
 import { Marked } from 'marked';
 import { esc, slugify, stripTags } from './text.js';
 
-export const FAQ_HEADING = 'Usein kysytyt kysymykset';
+export const FAQ_HEADINGS = ['Usein kysytyt kysymykset', 'Frequently asked questions'];
 
 export function createMarkdown({ resolveHref }) {
   const marked = new Marked({ gfm: true });
@@ -35,7 +36,7 @@ export function createMarkdown({ resolveHref }) {
       return shortcodes[name](arg?.trim());
     });
     const faq = [];
-    const start = html.indexOf(`>${FAQ_HEADING}</h2>`);
+    const start = Math.max(...FAQ_HEADINGS.map((heading) => html.indexOf(`>${heading}</h2>`)));
     if (start !== -1) {
       const h2Start = html.lastIndexOf('<h2', start);
       const next = html.indexOf('<h2', start);

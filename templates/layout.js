@@ -1,43 +1,81 @@
-// Page shell: head, header, footer and the mobile download bar.
+// Page shell: head, header, footer and the mobile download bar, in the page's
+// language (route.lang; templates/i18n.js).
 import { esc } from '../scripts/lib/text.js';
-import { DISCLAIMER, SIGN_CREDIT, SIGN_CREDIT_URL, ld, breadcrumbLd, appStoreUrl, playUrl } from './components.js';
+import { SIGN_CREDIT_URL, ld, breadcrumbLd, appStoreUrl, playUrl } from './components.js';
+import { langOf, ui } from './i18n.js';
 
-const NAV = [
-  ['/liikennemerkit/', 'Liikennemerkit'],
-  ['/liikennemerkkitesti/', 'Merkkitesti'],
-  ['/teoriakoe/', 'Teoriakoe'],
-  ['/ajokortti/b-ajokortti/', 'B-ajokortti'],
-  ['/sovellus/', 'Sovellus']
-];
-
-const FOOTER = [
-  ['Liikennemerkit', [
-    ['/liikennemerkit/', 'Kaikki liikennemerkit'],
-    ['/liikennemerkkitesti/', 'Liikennemerkkitesti'],
-    ['/liikennemerkit/varoitusmerkit/', 'Varoitusmerkit'],
-    ['/liikennemerkit/kielto-ja-rajoitusmerkit/', 'Kielto- ja rajoitusmerkit'],
-    ['/liikennemerkit/maaraysmerkit/', 'Määräysmerkit']
-  ]],
-  ['Ajokortti', [
+const NAV = {
+  fi: [
+    ['/liikennemerkit/', 'Liikennemerkit'],
+    ['/liikennemerkkitesti/', 'Merkkitesti'],
     ['/teoriakoe/', 'Teoriakoe'],
-    ['/teoriakoe/varaaminen/', 'Koepaikat ja varaaminen 2027'],
-    ['/teoriakoe/kysymykset/', 'Teoriakokeen rakenne'],
-    ['/teoriakoe/hinta/', 'Teoriakokeen hinta'],
-    ['/teoriakoe/hylatty/', 'Teoriakoe hylätty'],
-    ['/ajokortti/b-ajokortti/', 'B-ajokortti vaihe vaiheelta']
-  ]],
-  ['Sovellus', [
-    ['/sovellus/', 'Teoriakoe FI -sovellus'],
-    ['/sovellus/premium/', 'Premium'],
-    ['/tuki/', 'Tuki ja UKK']
-  ]],
-  ['Tietoa', [
-    ['/tietoa/', 'Tietoa sivustosta'],
-    ['/yhteystiedot/', 'Yhteystiedot'],
-    ['/tietosuoja/', 'Tietosuoja'],
-    ['/kayttoehdot/', 'Käyttöehdot']
-  ]]
-];
+    ['/ajokortti/b-ajokortti/', 'B-ajokortti'],
+    ['/sovellus/', 'Sovellus']
+  ],
+  en: [
+    ['/en/', 'App'],
+    ['/en/finnish-theory-test/', 'Theory test'],
+    ['/en/finnish-road-signs/', 'Road signs']
+  ]
+};
+
+const FOOTER = {
+  fi: [
+    ['Liikennemerkit', [
+      ['/liikennemerkit/', 'Kaikki liikennemerkit'],
+      ['/liikennemerkkitesti/', 'Liikennemerkkitesti'],
+      ['/liikennemerkit/varoitusmerkit/', 'Varoitusmerkit'],
+      ['/liikennemerkit/kielto-ja-rajoitusmerkit/', 'Kielto- ja rajoitusmerkit'],
+      ['/liikennemerkit/maaraysmerkit/', 'Määräysmerkit']
+    ]],
+    ['Ajokortti', [
+      ['/teoriakoe/', 'Teoriakoe'],
+      ['/teoriakoe/varaaminen/', 'Koepaikat ja varaaminen 2027'],
+      ['/teoriakoe/kysymykset/', 'Teoriakokeen rakenne'],
+      ['/teoriakoe/hinta/', 'Teoriakokeen hinta'],
+      ['/teoriakoe/hylatty/', 'Teoriakoe hylätty'],
+      ['/ajokortti/b-ajokortti/', 'B-ajokortti vaihe vaiheelta']
+    ]],
+    ['Sovellus', [
+      ['/sovellus/', 'Teoriakoe FI -sovellus'],
+      ['/sovellus/premium/', 'Premium'],
+      ['/tuki/', 'Tuki ja UKK'],
+      ['/en/', 'In English', 'en']
+    ]],
+    ['Tietoa', [
+      ['/tietoa/', 'Tietoa sivustosta'],
+      ['/yhteystiedot/', 'Yhteystiedot'],
+      ['/tietosuoja/', 'Tietosuoja'],
+      ['/kayttoehdot/', 'Käyttöehdot']
+    ]]
+  ],
+  en: [
+    ['In English', [
+      ['/en/', 'Teoriakoe FI app'],
+      ['/en/finnish-theory-test/', 'Finnish theory test'],
+      ['/en/finnish-road-signs/', 'Finnish road signs']
+    ]],
+    ['In Finnish', [
+      ['/', 'Teoriakoe FI suomeksi', 'fi'],
+      ['/teoriakoe/varaaminen/', 'Test locations from 2027'],
+      ['/liikennemerkkitesti/', 'Road sign quiz']
+    ]],
+    ['About (in Finnish)', [
+      ['/tietoa/', 'About this site'],
+      ['/yhteystiedot/', 'Contact'],
+      ['/tietosuoja/', 'Privacy policy'],
+      ['/kayttoehdot/', 'Terms of use']
+    ]]
+  ]
+};
+
+// A link to a page in the other language carries hreflang; a label written in
+// the other language carries lang, so screen readers pronounce it right.
+function link(url, label, lang, labelLang) {
+  const other = langOf(url) !== lang ? ` hreflang="${langOf(url)}"` : '';
+  const spoken = labelLang && labelLang !== lang ? ` lang="${labelLang}"` : '';
+  return `<a href="${url}"${other}${spoken}>${label}</a>`;
+}
 
 function organization(ctx) {
   const { origin, name, email } = ctx.config;
@@ -53,27 +91,37 @@ function organization(ctx) {
 
 export function layout(route, ctx) {
   const { config, urls } = ctx;
+  const T = ui(route.lang);
   const canonical = config.origin + route.url;
   const exists = (url) => ctx.routes.has(url);
-  const navItems = NAV.filter(([url]) => exists(url))
+  const navItems = NAV[T.lang]
+    .filter(([url]) => exists(url))
     .map(([url, label]) => {
-      const current = route.url === url || (url !== '/' && route.url.startsWith(url));
+      const current = route.url === url || (url !== T.homeUrl && route.url.startsWith(url));
       return `<li><a href="${url}"${current ? ' aria-current="page"' : ''}>${label}</a></li>`;
     })
     .join('');
-  const footerCols = FOOTER.map(([title, links]) => {
+  const footerCols = FOOTER[T.lang].map(([title, links]) => {
     const items = links.filter(([url]) => exists(url));
     if (!items.length) return '';
-    return `<div><h2>${title}</h2><ul>${items.map(([url, label]) => `<li><a href="${url}">${label}</a></li>`).join('')}</ul></div>`;
+    return `<div><h2>${title}</h2><ul>${items.map(([url, label, labelLang]) => `<li>${link(url, label, T.lang, labelLang)}</li>`).join('')}</ul></div>`;
   }).join('');
+  // The other language's version of this page, or its home page.
+  const other = T.switchTo;
+  const otherUrl = route.alternates?.[other.lang] || ui(other.lang).homeUrl;
+  const langSwitch = exists(otherUrl)
+    ? `<a class="lang-switch" href="${otherUrl}" hreflang="${other.lang}" lang="${other.lang}">${other.short}<span class="visually-hidden"> – ${other.name}</span></a>`
+    : '';
 
   const graph = [organization(ctx), ...(route.jsonld || [])];
   if (route.breadcrumbs?.length > 1) graph.push(breadcrumbLd(ctx, route.breadcrumbs));
   const ogImage = config.origin + (route.ogImage || urls.og);
   const robots = route.noindex ? '<meta name="robots" content="noindex,follow">' : '';
+  // hreflang only between real translations; x-default is the Finnish page.
+  const versions = route.alternates || { [T.lang]: route.url };
   const alternates = route.noindex
     ? ''
-    : [...Object.entries(route.alternates || { fi: route.url }), ['x-default', (route.alternates || {}).fi || route.url]]
+    : [...Object.entries(versions), ['x-default', versions.fi || route.url]]
         .map(([lang, url]) => `<link rel="alternate" hreflang="${lang}" href="${config.origin + url}">`)
         .join('');
   const scripts = [urls.js.site, ...(route.scripts || []).map((name) => urls.js[name])]
@@ -83,13 +131,13 @@ export function layout(route, ctx) {
     ? ''
     : `<div class="sticky-cta" data-shared>
 <img src="${urls.icon64}" width="36" height="36" alt="">
-<p><strong>Teoriakoe FI</strong><br>Harjoittele teoriakokeeseen</p>
-<a class="btn btn-primary" href="/#lataa" data-store-auto data-ios="${esc(appStoreUrl(ctx, route.url))}" data-android="${esc(playUrl(ctx, route.url))}" rel="noopener">Lataa</a>
-<button class="sticky-cta-close" type="button" aria-label="Sulje latauspalkki">×</button>
+<p><strong>Teoriakoe FI</strong><br>${T.sticky.text}</p>
+<a class="btn btn-primary" href="${T.sticky.href}" data-store-auto data-ios="${esc(appStoreUrl(ctx, route.url))}" data-android="${esc(playUrl(ctx, route.url))}" rel="noopener">${T.sticky.button}</a>
+<button class="sticky-cta-close" type="button" aria-label="${T.sticky.close}">×</button>
 </div>`;
 
   return `<!doctype html>
-<html lang="${route.lang || 'fi'}">
+<html lang="${T.lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -107,7 +155,7 @@ ${robots}${alternates}
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="${route.ogType || 'website'}">
 <meta property="og:site_name" content="${config.name}">
-<meta property="og:locale" content="${config.locale}">
+<meta property="og:locale" content="${T.locale}">
 <meta property="og:title" content="${esc(route.ogTitle || route.title)}">
 <meta property="og:description" content="${esc(route.description)}">
 <meta property="og:url" content="${canonical}">
@@ -119,12 +167,13 @@ ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 ${scripts}
 </head>
 <body>
-<a class="skip-link" href="#sisalto">Siirry sisältöön</a>
+<a class="skip-link" href="#sisalto">${T.skip}</a>
 <header class="site-header">
 <div class="wrap">
-<a class="brand" href="/"><img src="${urls.icon64}" width="32" height="32" alt="">${config.name}</a>
-<a class="menu-toggle" href="#valikko" aria-controls="site-nav" aria-expanded="false">Valikko</a>
-<nav class="site-nav" id="site-nav" aria-label="Päävalikko"><ul>${navItems}</ul></nav>
+<a class="brand" href="${T.homeUrl}"><img src="${urls.icon64}" width="32" height="32" alt="">${config.name}</a>
+<a class="menu-toggle" href="#valikko" aria-controls="site-nav" aria-expanded="false">${T.menu}</a>
+<nav class="site-nav" id="site-nav" aria-label="${T.mainNav}"><ul>${navItems}</ul></nav>
+${langSwitch}
 </div>
 </header>
 <main id="sisalto" tabindex="-1">
@@ -132,10 +181,10 @@ ${route.body}
 </main>
 <footer class="site-footer" id="valikko">
 <div class="wrap">
-<nav class="footer-nav" aria-label="Sivuston osiot">${footerCols}</nav>
+<nav class="footer-nav" aria-label="${T.footerNav}">${footerCols}</nav>
 <div class="disclaimer" data-shared>
-<p>${DISCLAIMER}</p>
-<p><a href="${SIGN_CREDIT_URL}" rel="noopener">${SIGN_CREDIT}</a>.</p>
+<p>${T.disclaimer}</p>
+<p><a href="${SIGN_CREDIT_URL}" rel="noopener">${T.signCredit}</a>.</p>
 <p>© ${ctx.year} ${esc(config.publisher || config.name)} · <a href="mailto:${config.email}">${config.email}</a></p>
 </div>
 </div>

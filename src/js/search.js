@@ -43,7 +43,10 @@
       if (match) shown++;
     }
     for (const section of sections) section.hidden = !section.querySelector('[data-search]:not([hidden])');
+    // The English list carries its own messages in data-msg-found / data-msg-none.
+    const found = input.dataset.msgFound || '%n merkkiä löytyi';
+    const none = input.dataset.msgNone || 'Ei osumia. Kokeile merkin tunnusta, esimerkiksi C37.';
     if (!query) say('');
-    else say(shown ? `${shown} merkkiä löytyi` : 'Ei osumia. Kokeile merkin tunnusta, esimerkiksi C37.');
+    else say(shown ? found.replace('%n', shown) : none);
   });
 })();

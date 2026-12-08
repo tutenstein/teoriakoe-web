@@ -616,3 +616,22 @@ main { display: block; padding-bottom: 48px; }
 .points .meta { display: block; font-size: 0.85rem; }
 .providers p { margin: 0; }
 .providers a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Language switch (FI/EN) at the end of the header */
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.lang-switch:hover { border-color: var(--primary); color: var(--ink); }

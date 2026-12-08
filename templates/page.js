@@ -1,11 +1,19 @@
-// Markdown-driven pages: articles, legal pages and the sign quiz page.
+// Markdown-driven pages: articles, legal pages and the sign quiz page, in
+// Finnish (content/pages/) and English (content/en/).
 import { esc } from '../scripts/lib/text.js';
-import { adSlot, breadcrumb, cta, notice, sources, DISCLAIMER } from './components.js';
+import { adSlot, breadcrumb, cta, notice, sources } from './components.js';
+import { ui } from './i18n.js';
 import { providerTable, servicePointTables } from './service-points.js';
 
 const DEFAULT_CTA = {
-  title: 'Harjoittele Teoriakoe FI -sovelluksella',
-  text: 'Sovelluksessa on harjoituskoe, 989 harjoitustehtävää ja kaikki 373 liikennemerkkiä suomeksi, ruotsiksi ja englanniksi. Lataaminen on ilmaista, Premium on vapaaehtoinen.'
+  fi: {
+    title: 'Harjoittele Teoriakoe FI -sovelluksella',
+    text: 'Sovelluksessa on harjoituskoe, 989 harjoitustehtävää ja kaikki 373 liikennemerkkiä suomeksi, ruotsiksi ja englanniksi. Lataaminen on ilmaista, Premium on vapaaehtoinen.'
+  },
+  en: {
+    title: 'Practise with the Teoriakoe FI app',
+    text: 'The app has a mock exam, 989 practice tasks and all 373 road signs in English, Finnish and Swedish. Downloading it is free, and Premium is optional.'
+  }
 };
 
 // Google's Article data wants date-times with a time zone, not bare dates.
@@ -36,6 +44,7 @@ const QUIZ = `<div class="quiz" id="merkkitesti" data-quiz data-src="QUIZ_SRC">
 
 export function pageRoute(page, ctx) {
   const { data, url } = page;
+  const T = ui(ctx.lang);
   const crumbs = ctx.crumbsFor(url, data.crumb || data.h1);
   const shortcodes = {
     quiz: () =>
@@ -43,26 +52,28 @@ export function pageRoute(page, ctx) {
         'GROUP_OPTIONS',
         ctx.signData.groups.map((g) => `<option value="${g.id}">${esc(g.id)} ${esc(g.fi)} (${g.signs.length})</option>`).join('')
       ),
-    disclaimer: () => notice(DISCLAIMER),
+    disclaimer: () => notice(T.disclaimer),
     koepaikat: () => servicePointTables(ctx.servicePoints),
-    palveluntuottajat: () => providerTable(ctx.servicePoints)
+    palveluntuottajat: () => providerTable(ctx.servicePoints, T.lang)
   };
   const rendered = ctx.markdown(page.body, shortcodes);
   const isArticle = (data.layout || 'article') === 'article';
   const html = isArticle ? withInlineAd(rendered.html) : rendered.html;
-  const ctaBlock = data.cta === false ? '' : cta(ctx, url, { title: data.ctaTitle || DEFAULT_CTA.title, text: data.ctaText || DEFAULT_CTA.text });
+  const defaults = DEFAULT_CTA[T.lang];
+  const ctaBlock = data.cta === false ? '' : cta(ctx, url, { title: data.ctaTitle || defaults.title, text: data.ctaText || defaults.text });
+  const ogImage = T.lang === 'en' && ctx.urls.ogEn ? ctx.urls.ogEn : ctx.urls.og;
   const body = `<div class="wrap">
-${breadcrumb(crumbs)}
+${breadcrumb(crumbs, T.lang)}
 <article>
 <header class="page-head">
 <h1>${esc(data.h1)}</h1>
 ${data.lead ? `<p class="lead">${esc(data.lead)}</p>` : ''}
 </header>
-${data.disclaimer ? notice(DISCLAIMER) : ''}
+${data.disclaimer ? notice(T.disclaimer) : ''}
 ${isArticle ? adSlot('top') : ''}
 <div class="prose">${html}</div>
 ${ctaBlock}
-${sources(data.sources, data.updated)}
+${sources(data.sources, data.updated, T.lang)}
 </article>
 </div>`;
 
@@ -72,11 +83,11 @@ ${sources(data.sources, data.updated)}
       '@type': 'Article',
       headline: data.h1,
       description: data.description,
-      inLanguage: 'fi',
+      inLanguage: T.lang,
       datePublished: articleDateTime(data.published || data.updated),
       dateModified: articleDateTime(data.updated),
       mainEntityOfPage: ctx.config.origin + url,
-      image: ctx.config.origin + ctx.urls.og,
+      image: ctx.config.origin + ogImage,
       author: { '@id': `${ctx.config.origin}/#organisaatio` },
       publisher: { '@id': `${ctx.config.origin}/#organisaatio` }
     });
@@ -89,7 +100,8 @@ ${sources(data.sources, data.updated)}
     body,
     breadcrumbs: crumbs,
     noindex: data.noindex === true,
-    sitemap: data.sitemap || 'core',
+    sitemap: data.sitemap || (T.lang === 'en' ? 'en' : 'core'),
+    ogImage,
     updated: data.updated,
     faq: rendered.faq,
     ogType: isArticle ? 'article' : 'website',

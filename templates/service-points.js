@@ -8,15 +8,21 @@ function phoneHref(phone) {
   return `tel:+358${phone.replace(/\s/g, '').replace(/^0/, '')}`;
 }
 
-export function providerTable(data) {
+const PROVIDER_TEXT = {
+  fi: { book: 'Ajanvaraus verkossa', phone: 'Puhelin', label: 'Palveluntuottajien ajanvaraus' },
+  en: { book: 'Book online', phone: 'Phone', label: 'Booking with the service providers' }
+};
+
+export function providerTable(data, lang = 'fi') {
+  const t = PROVIDER_TEXT[lang] || PROVIDER_TEXT.fi;
   const items = data.providers
     .map(
       (p) => `<li><strong>${esc(p.name)}</strong>
-<p><a href="${esc(p.booking)}" rel="noopener">Ajanvaraus verkossa<span class="visually-hidden">: ${esc(p.name)}</span></a></p>
-<p><a href="${phoneHref(p.phone)}">Puhelin ${esc(p.phone)}</a></p></li>`
+<p><a href="${esc(p.booking)}" rel="noopener">${t.book}<span class="visually-hidden">: ${esc(p.name)}</span></a></p>
+<p><a href="${phoneHref(p.phone)}">${t.phone} ${esc(p.phone)}</a></p></li>`
     )
     .join('');
-  return `<ul class="points providers" aria-label="Palveluntuottajien ajanvaraus">${items}</ul>`;
+  return `<ul class="points providers" aria-label="${t.label}">${items}</ul>`;
 }
 
 export function servicePointTables(data) {

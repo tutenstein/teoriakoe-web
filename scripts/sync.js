@@ -106,19 +106,27 @@ async function syncImages() {
   await fs.writeFile(path.join(img, 'favicon-32.png'), fav);
   await fs.writeFile(path.join(img, 'favicon.ico'), pngToIco(fav, 32));
 
-  await sharp(path.join(app, 'store/ios/creative_assets/fi/header_3840x1646.png'))
-    .resize(1200, 630, { fit: 'cover' })
-    .jpeg({ quality: 84, mozjpeg: true })
-    .toFile(path.join(img, 'og-default.jpg'));
+  // Share image and store screenshots for each site language:
+  // [iOS creative assets folder, Play listing folder, share image, screenshot folder].
+  for (const [iosDir, playDir, ogFile, shotsDir] of [
+    ['fi', 'fi-FI', 'og-default.jpg', 'screens'],
+    ['en-US', 'en-US', 'og-en.jpg', 'screens/en']
+  ]) {
+    await sharp(path.join(app, `store/ios/creative_assets/${iosDir}/header_3840x1646.png`))
+      .resize(1200, 630, { fit: 'cover' })
+      .jpeg({ quality: 84, mozjpeg: true })
+      .toFile(path.join(img, ogFile));
 
-  const shots = path.join(app, 'store/android/metadata/fi-FI/images/phoneScreenshots');
-  for (const name of await fs.readdir(shots)) {
-    if (!name.endsWith('.png')) continue;
-    for (const width of [360, 540, 720]) {
-      await sharp(path.join(shots, name))
-        .resize({ width })
-        .webp({ quality: 80 })
-        .toFile(path.join(img, 'screens', `${name.replace('.png', '')}-${width}.webp`));
+    const shots = path.join(app, `store/android/metadata/${playDir}/images/phoneScreenshots`);
+    await fs.mkdir(path.join(img, shotsDir), { recursive: true });
+    for (const name of await fs.readdir(shots)) {
+      if (!name.endsWith('.png')) continue;
+      for (const width of [360, 540, 720]) {
+        await sharp(path.join(shots, name))
+          .resize({ width })
+          .webp({ quality: 80 })
+          .toFile(path.join(img, shotsDir, `${name.replace('.png', '')}-${width}.webp`));
+      }
     }
   }
 }
@@ -130,8 +138,15 @@ function syncFonts() {
   if (res.status !== 0) console.warn('Font subsetting skipped: install fontTools and brotli (pip install fonttools brotli).');
 }
 
-const signs = await syncData();
-await syncSigns(signs);
-await syncImages();
-syncFonts();
-console.log(`Synced ${signs.signs.length} signs, images and fonts from ${app}`);
+// `npm run sync -- images` refreshes only the icons, share images and
+// screenshots; plain `npm run sync` copies everything.
+if (process.argv[2] === 'images') {
+  await syncImages();
+  console.log(`Synced icons, share images and screenshots from ${app}`);
+} else {
+  const signs = await syncData();
+  await syncSigns(signs);
+  await syncImages();
+  syncFonts();
+  console.log(`Synced ${signs.signs.length} signs, images and fonts from ${app}`);
+}
