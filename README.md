@@ -51,6 +51,7 @@ npm run build        # content/ + data/ + templates/ -> dist/
 npm run dev          # build, then serve dist/ at http://localhost:8080
 npm run check        # quality gate, see below
 npm run sync         # refresh data/ and static/ from the app repo
+npm run sync -- images   # refresh only icons, share images and screenshots (FI and EN)
 ```
 
 `npm run check` fails the build when it finds:
@@ -61,6 +62,10 @@ npm run sync         # refresh data/ and static/ from the app repo
 - indexed pages missing from the sitemaps, or `noindex` pages listed in them
 - an indexed sign page with fewer than 200 words, CSS over 30 KB
 - banned names anywhere in the repo or output, or mentions of AI tooling in page text
+- Premium plan types in page text, in Finnish or English
+- an `<html lang>` that does not match the page's language (`/en/` is English, the rest Finnish),
+  or hreflang links that point to a missing page or one in another language, lack the link
+  back, leave out the page itself or send `x-default` anywhere but a Finnish page
 - two indexed pages sharing more than 30 % of their sentences (headings, CTA boxes and notices excluded)
 
 ## Layout
@@ -68,6 +73,7 @@ npm run sync         # refresh data/ and static/ from the app repo
 ```
 content/
   pages/                 Markdown pages; path = URL (pages/teoriakoe/hinta.md -> /teoriakoe/hinta/)
+  en/                    English pages under /en/ (en/finnish-theory-test.md -> /en/finnish-theory-test/)
   liikennemerkit/
     index.md             sign hub text
     ryhmat/<A-I>.md      sign group pages
@@ -95,7 +101,8 @@ Frontmatter (between `---` lines):
 | `crumb` | short name in breadcrumbs |
 | `published`, `updated` | `YYYY-MM-DD`; `updated` is shown as "Päivitetty" and used as sitemap `lastmod` |
 | `sources` | list of `Title \| https://url` lines, shown as "Lähteet" |
-| `layout` | `article` (default), `plain`, `quiz`, `home` |
+| `layout` | `article` (default), `plain`, `quiz`, `home`, `sign-list` (the English sign list) |
+| `fi` | English pages only: the URL of the Finnish version, e.g. `fi: /teoriakoe/`; the two pages then name each other in hreflang |
 | `disclaimer: true` | shows the independence notice at the top (all pages about the theory test) |
 | `ctaTitle`, `ctaText`, `cta: false` | the app box at the end of the page |
 | `campaign` | campaign name for the page's store links, when its path is longer than 36 characters |
@@ -111,13 +118,42 @@ places an ad slot. Other paragraph-only components: `{{quiz}}`, `{{search}}`, `{
 `{{signs}}` (sign pages), `{{screens}}` and `{{compare}}` (app screenshots, free vs Premium),
 `{{disclaimer}}` (independence notice), `{{laskuri}}` (pass calculator), `{{koepaikat}}` and
 `{{palveluntuottajat}}` (2027 service points and providers' bookings). A section titled
-`## Usein kysytyt kysymykset` with `###` questions becomes an accordion and `FAQPage` JSON-LD.
+`## Usein kysytyt kysymykset` (English pages: `## Frequently asked questions`) with `###`
+questions becomes an accordion and `FAQPage` JSON-LD.
 
 Facts about the driving licence, the theory test, prices and age limits come only from
 traficom.fi and Finlex, and every article lists its sources; the providers' own pages are linked
 for booking only. Prices always carry their year. The site never names the source of the app's
 practice questions, never claims to be official or approved, and never shows prices of the app
 ("hinta näkyy sovelluksessa").
+
+### English pages
+
+Three pages in English (proposal Ö3), each paired with a Finnish page:
+
+| English | Finnish version | Content |
+|---|---|---|
+| `/en/` | `/` | the app; `content/en/index.md` with `layout: home` |
+| `/en/finnish-theory-test/` | `/teoriakoe/` | the theory test: format, languages, oral test and interpreter, booking from 2027, prices |
+| `/en/finnish-road-signs/` | `/liikennemerkit/` | all 373 signs with English, Finnish and Swedish names from `data/signs.json`; every card links to the Finnish sign page |
+
+- The words of the shared page parts (menu, footer, download bar, notices, breadcrumbs,
+  "Sources / Updated") are in `templates/i18n.js`; the free vs Premium table and the
+  screenshot texts are in `templates/components.js`, the home page texts in `templates/home.js`.
+  `premiumNoteEn` in `site.config.js` is the one English sentence about Premium.
+- The `fi:` key of an English page makes the pair: both pages list `fi` and `en` in hreflang,
+  and `x-default` is the Finnish page. Pages without a translation list only themselves. The
+  header's "EN"/"FI" link goes to the other version, or to the other language's home page.
+- English pages go to `sitemap-en.xml`, use `og:locale` `en_GB`, the English share image
+  (`static/img/og-en.jpg`), the English screenshots (`static/img/screens/en/`) and the English
+  store badges. Campaign names follow the path rule: `en`, `en-finnish-theory-test`,
+  `en-finnish-road-signs`.
+- British spelling, as in the app's English store texts ("licence", "practise").
+- Facts come from Traficom's English pages (driving examination, B licence, prices, service
+  points, the 4.12.2026 tips), checked on 8.12.2026. The legal pages exist only in Finnish; the
+  English footer links them under "About (in Finnish)".
+- Not yet written: `/en/driving-licence-in-finland/`, `/en/exchange-foreign-driving-licence-finland/`,
+  English sign pages and `/sv/` (stage 2).
 
 ### Driving test providers from 2027
 
@@ -136,8 +172,9 @@ Review in January 2027:
 
 - [ ] Traficom's [customer price list](https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat):
       the site shows the 2026 amounts; update `/teoriakoe/hinta/`, `/teoriakoe/varaaminen/`,
-      `/teoriakoe/` and `/ajokortti/b-ajokortti/` if they change
-- [ ] Sentences about "the end of 2026" on the same pages and `/teoriakoe/hylatty/`
+      `/teoriakoe/`, `/ajokortti/b-ajokortti/` and `/en/finnish-theory-test/` if they change
+- [ ] Sentences about "the end of 2026" on the same pages and `/teoriakoe/hylatty/`; on the
+      English page, the interpreter exemptions that end on 31.12.2026
 - [ ] `data/service-points-2027.json` against Traficom's list
 
 ## Store links and campaign names
@@ -149,8 +186,9 @@ of store link or campaign rule is made in one place. The names follow the app re
 - **Google Play:** `referrer=utm_source=teoria-koe-fi&utm_medium=web&utm_campaign=<campaign>`
 - **App Store:** the plain link while `appStore.providerToken` is empty; with the token,
   `https://apps.apple.com/app/apple-store/id6821930495?pt=<token>&ct=web-<campaign>&mt=8`
-- **`<campaign>`:** the page path with `-` for `/` (`teoriakoe-varaaminen`), `etusivu` for the
-  home page, `merkki-<code>` for sign pages (`merkki-c37`, `merkki-a1-1`) and `ryhma-<letter>`
+- **`<campaign>`:** the page path with `-` for `/` (`teoriakoe-varaaminen`,
+  `en-finnish-theory-test`), `etusivu` for the home page, `en` for the English home page,
+  `merkki-<code>` for sign pages (`merkki-c37`, `merkki-a1-1`) and `ryhma-<letter>`
   for group pages. The build stops on names over 36 characters (`ct` may have 40); set
   `campaign` in the frontmatter of such a page.
 
@@ -211,7 +249,8 @@ Google-certified CMP only come with AdSense.
 - **Sign images** – from the app: the public-domain sign drawing set (Wikimedia Commons marks
   these Finnish sign drawings as public domain under section 9 of the Finnish Copyright Act)
   and Väylävirasto's published sign images. Every sign page, the hub and the footer credit
-  "Liikennemerkkien lähde: Väylävirasto".
+  "Liikennemerkkien lähde: Väylävirasto" (English footer: "Road sign source: Väylävirasto
+  (Finnish Transport Infrastructure Agency)").
   The publisher read Väylävirasto's road sign pages on 8.12.2026 ("Road Signs" and
   [All road signs](https://vayla.fi/en/transport-network/road-signs/all-road-signs); vayla.fi
   shows automated browsers a Cloudflare human check). The pages show every sign with its image
@@ -229,7 +268,11 @@ Google-certified CMP only come with AdSense.
   `https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/fi-fi?size=250x83`)
   and `static/badges/google-play-fi.png` (Google Play, Finnish:
   `https://play.google.com/intl/en_us/badges/static/images/badges/fi_badge_web_generic.png`).
-  Both are shown at the same visible height (52 px). Apple and Google allow these badges only
+  The English pages use `static/badges/app-store-en.svg` (Apple Marketing Tools, English (US)
+  black badge: `https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us?size=250x83`)
+  and `static/badges/google-play-en.png` (Google Play, English:
+  `https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png`),
+  both downloaded on 8.12.2026. All badges are shown at the same visible height (52 px). Apple and Google allow these badges only
   unmodified and only as links to the app's store pages. Without the files the build falls
   back to plain text buttons.
 

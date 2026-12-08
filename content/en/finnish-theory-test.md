@@ -1,0 +1,118 @@
+---
+title: 'Finnish driving theory test: format, language and booking'
+description: How the Finnish category B theory test works – 70 questions in three parts, the pass marks, test languages, booking from January 2027 and the price.
+h1: The Finnish driving theory test, explained in English
+crumb: Theory test
+lead: What the category B theory test looks like, which languages you can take it in, how booking works from January 2027 and what the test costs.
+fi: /teoriakoe/
+published: 2026-12-08
+updated: 2026-12-08
+disclaimer: true
+ctaTitle: Practise the test format in English
+ctaText: The Teoriakoe FI app has a mock exam with the same three parts and the same 30-minute limit, plus 989 practice tasks. Downloading it is free, and the mock exam is part of Premium.
+sources:
+  - 'Traficom: Driving examination (checked 8 December 2026) | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination'
+  - 'Traficom: Obtaining a driving licence for a passenger car | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/obtaining-driving-licence-passenger-car'
+  - 'Traficom: Changes to road transport examination and licensing services – tips for customers (4 December 2026) | https://www.traficom.fi/en/news/changes-road-transport-examination-and-licensing-services-tips-customers'
+  - 'Traficom: Service points for road transport examination and licensing services | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/service-points-road-transport-examination-and-licensing-services'
+  - 'Traficom: Customer prices for road transport examination and licensing services | https://www.traficom.fi/en/hinnat/customer-prices-road-transport-examination-and-licensing-services'
+---
+
+## The test at a glance
+
+You take the theory test on a tablet, and it lasts 30 minutes. The category B test has 70 questions in three parts, and each part needs a minimum number of correct answers:
+
+| Part | Questions | Correct answers needed |
+|---|---|---|
+| Multiple-choice questions | 15 | at least 11 |
+| Questions about images of traffic situations | 50 | at least 43 |
+| Risk identification questions | 5 | at least 4 |
+
+Every part is assessed on its own. If you fall below the limit in one part, the whole test is failed, however well the other two went. Put the other way round, you can afford at most four mistakes in the multiple-choice part, seven in the image part and one in the risk identification part.
+
+When you finish, the tablet shows your result and feedback for each part, and the feedback also arrives by email. A passed theory test is valid for one year, and you always take it before the driving test.
+
+## Which language you can take it in
+
+Traficom names three test languages: Finnish, Swedish and English. If you read English well, you take the same tablet test as everyone else, with the questions in English.
+
+### The oral theory test
+
+In an oral theory test you have 60 minutes, and the examiner can read the questions aloud in the test language. You may take the test orally if
+
+- your first language is not Finnish, Swedish or English and you do not have good skills in any of them,
+- you cannot read and write, or
+- you are 75 or older and have failed a normal theory test before.
+
+Health reasons can also entitle you to an oral test: being deaf or having sign language as your first language, dyslexia, or another health reason. For dyslexia you need a statement from a healthcare professional or a special needs teacher, and for other health reasons a statement from a healthcare professional that includes the diagnosis code.
+
+### Using an interpreter
+
+An interpreter is allowed only in the oral test, and only in two cases: your first language is not Finnish, Swedish or English and you do not have good skills in any of them, or you are deaf and sign language is your first language. The interpreter proves their competence with a degree or qualification certificate from a university, a university of applied sciences or a vocational institution, and you pay the interpreter's costs. Check the certificate in advance, because an interpreter whose competence cannot be confirmed is not let into the test. If you need an interpreter, book the test by phone.
+
+Exemptions granted earlier for remote interpretation or from the interpreter's qualification requirement are valid until 31 December 2026 at the latest, and new ones are no longer granted.
+
+## Before the test: permit, training and age
+
+You need a valid driving licence permit before you can take the theory test, and the test organiser checks it in Traficom's system. At 2026 prices, applying for the permit costs 28 euros in Traficom's online service and 45 euros at a service point.
+
+For your first driving licence you also need the training for candidates for first driving licences (EAS), which is four theory lessons, and you bring a paper certificate of it to the test. You can take the theory test one month before you turn 18, or one month before you turn 17 if you have an age exception permit. If you are banned from driving, you cannot take the test.
+
+## Booking from January 2027
+
+The service points for driving tests change at the turn of the year. The new ones open on Monday 4 January 2027 at 12 noon, and three service providers run them: Ajovarma Oy, CityKuljettajat Oy and DEKRA Ajolupa. Each provider has its own booking system and phone number, so first check which company runs the theory test where you want to take it. Appointments for early 2027 have been bookable since 1 December 2026, and Traficom's customer service cannot book them for you.
+
+{{palveluntuottajat}}
+
+All 43 municipalities and addresses are listed on our page [Koepaikat ja varaaminen 2027](/teoriakoe/varaaminen/) (in Finnish) and on Traficom's English page about service points. Every service point is open on weekdays from 8.00 to 16.15.
+
+### Group sessions from 2027
+
+From the beginning of 2027 the theory test is a supervised group session. Several candidates take their own tests in the same room, everyone starts at the same time, and you can leave once you have finished. A supervisor is always present, and the room has video surveillance with recording.
+
+If you started your driving licence before the change, the parts you have passed and your driving licence permit stay valid. You can continue at any service point that offers the service you need.
+
+## On the test day
+
+Bring a photo ID, such as a passport or an ID card, and for a first licence the paper certificate of the EAS training. Your belongings stay outside the test room, including mobile phones, earphones, other communication or recording devices, outdoor clothing and other accessories. Religious headwear, as well as headwear and wigs worn for health reasons, are allowed and are checked before you go in.
+
+Misconduct, such as copying test content or taking the test on behalf of someone else, leads to a six-month ban from taking the theory test.
+
+## What the test costs
+
+The service points charge Traficom's customer prices, so the price is the same whichever company runs your test. These were the prices in 2026:
+
+| Service | Price |
+|---|---|
+| Theory test | 46 € |
+| Oral theory test | 119 € |
+| Oral theory test for health reasons | 46 € |
+| Cancelling an oral theory test | 50 % of the price |
+
+Fees can change at the turn of the year, so check the current price on Traficom's price list before you book.
+
+## If you fail
+
+The feedback email shows the number of correct and incorrect answers in each subject area. Revise the areas where you scored lowest and book a new test. Traficom does not disclose the test questions or go through them afterwards. If you want an administrative review of the decision, the instructions come attached to the feedback email.
+
+## Frequently asked questions
+
+### Can I take the Finnish theory test in English?
+
+Yes. The test can be taken in Finnish, Swedish or English. You take the same tablet test as everyone else, with English as the test language.
+
+### How many mistakes can I make in the category B theory test?
+
+At most four of the 15 multiple-choice questions, seven of the 50 image questions and one of the five risk identification questions. Each part is assessed separately, so too many mistakes in any one part fail the test.
+
+### Can I bring an interpreter?
+
+Only to an oral theory test, and only if your first language is not Finnish, Swedish or English and you do not have good skills in any of them, or if you are deaf and sign language is your first language. The interpreter needs a qualification certificate, and you pay their costs.
+
+### Where do I book the theory test in 2027?
+
+Directly with the company that runs the theory test in the municipality you choose, online or by phone. Traficom's customer service does not book appointments.
+
+### How long is a passed theory test valid?
+
+One year. Book your driving test within that time.
