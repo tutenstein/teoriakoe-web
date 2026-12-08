@@ -9,16 +9,33 @@ Site language is Finnish; `/en/` (English) and `/sv/` (Swedish) come in stage 2.
 
 | Item | Value |
 |---|---|
-| Domain | `teoriakoefi.fi` (bought by the owner) |
+| Domain | `teoria-koe.fi`, registered by the owner on 8.12.2026 through Planeetta Internet Oy (Domainhotelli); its DNS is edited in the Domainhotelli control panel. "FI" in the app name is the country, which the `.fi` ending already carries. |
 | Firebase project | `teoriakoe-web` (Hosting only, Spark plan) |
 | GitHub repo | `tutenstein/teoriakoe-web`, private |
 | Contact email | `metinozetle@gmail.com` (same as the current support page) |
-| Publisher on `/tietoa/` | **TODO** – owner's name as shown as the App Store seller. Until then the site says "itsenäinen kehittäjä". |
-| App Store link | Plain store link. **TODO** – replace with the App Store Connect campaign link (`ct=web_teoriakoefi`) in `site.config.js`. |
-| Video | None yet. **TODO** – unlisted YouTube id goes to `youtubeId` in `site.config.js`. |
-| Swedish | Stage 2 |
+| Publisher / data controller | Salih Enes Metin, as already named in the app's published privacy policy (`publisher` in `site.config.js`) |
+| App Store link | Plain store link. **TODO** – once the owner creates a campaign link in App Store Connect, put its `pt` value into `appStore.providerToken`; every App Store link then carries `ct=web-<campaign>` (see "Store links and campaign names"). |
+| Video | None yet (8.12.2026). The unlisted YouTube id goes to `youtubeId`; `null` hides the video block. |
+| Premium wording | No plan types and no prices: plans may change and prices differ by store and currency. The one Premium sentence is `premiumNote`; `npm run check` fails when page text names a plan type. |
+| Swedish | Stage 2, as its first job |
 
 All of these live in [`site.config.js`](site.config.js).
+
+## Decisions on the marketing plan proposals (8.12.2026)
+
+The app repository's growth plan (`marketing/08-organic-acquisition.md`, §3.1) proposed eight
+changes to the site brief. The owner approved them as follows:
+
+| Code | Proposal | Decision |
+|---|---|---|
+| Ö1 | 2027 test locations page, provider-neutral wording, Traficom and Finlex as sources | Yes, stage 1: `/teoriakoe/varaaminen/`; the independence notice names Traficom, other authorities and the companies that run driving tests |
+| Ö2 | Campaign names after `marketing/13-analytics-tracking.md` §6 | Yes: `utm_source=teoria-koe-fi`, `ct=web-<campaign>` (below) |
+| Ö3 | Three English pages in stage 1 | Yes, as a second pull request after the Finnish core |
+| Ö4 | Merge same-name sign variants (131 instead of 164 indexed pages) | Not now: all 164 A–E texts are written and unique; revisit with Search Console data |
+| Ö5 | No separate "Kuinka monta virhettä" post | Yes: `/teoriakoe/kysymykset/` covers it |
+| Ö6 | Pass calculator, pihakatu article, `/teoriakoe/tilastot/` | Calculator in stage 1 (`/teoriakoe/kysymykset/`); the other two in stage 2 |
+| Ö7 | Home page targets "teoriakoe harjoittelu" | Yes for title and description; the H1 stays the slogan |
+| Ö8 | `/sv/` first in stage 2 | Yes |
 
 ## Requirements
 
@@ -55,7 +72,8 @@ content/
     index.md             sign hub text
     ryhmat/<A-I>.md      sign group pages
     merkit/<CODE>.md     long sign texts (e.g. C37.md); a sign without a file gets a noindex page
-data/                    copied from the app by `npm run sync` (signs, tips, theory topics only)
+data/                    copied from the app by `npm run sync` (signs, tips, theory topics only),
+                         plus service-points-2027.json (from Traficom, by hand; see below)
 static/                  fonts (WOFF2 subsets), images, sign images, store badges
 src/css, src/js          one stylesheet; small scripts loaded only where needed
 templates/               page templates (plain JS functions returning HTML)
@@ -80,6 +98,7 @@ Frontmatter (between `---` lines):
 | `layout` | `article` (default), `plain`, `quiz`, `home` |
 | `disclaimer: true` | shows the independence notice at the top (all pages about the theory test) |
 | `ctaTitle`, `ctaText`, `cta: false` | the app box at the end of the page |
+| `campaign` | campaign name for the page's store links, when its path is longer than 36 characters |
 | `noindex: true`, `draft: true` | keep a page out of search / out of the build |
 
 Sign texts (`content/liikennemerkit/merkit/C37.md`) also take `summary`, `confused: [C38]`
@@ -88,14 +107,54 @@ its text has at least 200 words; otherwise it is built with `noindex,follow` and
 sitemap. Group F–I pages are expanded in batches of 10–20 the same way.
 
 In Markdown, `[C38](merkki:C38)` links to a sign page. A paragraph that holds only `{{ad}}`
-places an ad slot; `{{quiz}}`, `{{search}}`, `{{groups}}` and `{{signs}}` place page components.
-A section titled `## Usein kysytyt kysymykset` with `###` questions becomes an accordion and
-`FAQPage` JSON-LD.
+places an ad slot. Other paragraph-only components: `{{quiz}}`, `{{search}}`, `{{groups}}` and
+`{{signs}}` (sign pages), `{{screens}}` and `{{compare}}` (app screenshots, free vs Premium),
+`{{disclaimer}}` (independence notice), `{{laskuri}}` (pass calculator), `{{koepaikat}}` and
+`{{palveluntuottajat}}` (2027 service points and providers' bookings). A section titled
+`## Usein kysytyt kysymykset` with `###` questions becomes an accordion and `FAQPage` JSON-LD.
 
 Facts about the driving licence, the theory test, prices and age limits come only from
-traficom.fi, ajovarma.fi and Finlex, and every article lists its sources. Prices always carry
-their year. The site never names the source of the app's practice questions, never claims to be
-official or approved, and never shows prices of the app ("hinta näkyy sovelluksessa").
+traficom.fi and Finlex, and every article lists its sources; the providers' own pages are linked
+for booking only. Prices always carry their year. The site never names the source of the app's
+practice questions, never claims to be official or approved, and never shows prices of the app
+("hinta näkyy sovelluksessa").
+
+### Driving test providers from 2027
+
+Traficom's road transport examination and licensing services move to new service points that
+open on Monday 4.1.2027 at 12. Three providers run them: Ajovarma Oy, CityKuljettajat Oy and
+DEKRA Ajolupa, each with its own booking. Until the end of 2026 Ajovarma runs them as before.
+Prices follow Traficom's customer price list at every service point.
+
+`/teoriakoe/varaaminen/` lists the 43 places and the providers' bookings from
+`data/service-points-2027.json`, copied from Traficom's
+[list of service points](https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat)
+and checked against it row by row on 8.12.2026. To update it, compare the page with the JSON,
+change the rows that differ and set `checked` to the date of the check.
+
+Review in January 2027:
+
+- [ ] Traficom's [customer price list](https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat):
+      the site shows the 2026 amounts; update `/teoriakoe/hinta/`, `/teoriakoe/varaaminen/`,
+      `/teoriakoe/` and `/ajokortti/b-ajokortti/` if they change
+- [ ] Sentences about "the end of 2026" on the same pages and `/teoriakoe/hylatty/`
+- [ ] `data/service-points-2027.json` against Traficom's list
+
+## Store links and campaign names
+
+Every download link is built in `templates/components.js` from `site.config.js`, so a change
+of store link or campaign rule is made in one place. The names follow the app repository's
+`marketing/13-analytics-tracking.md` §6:
+
+- **Google Play:** `referrer=utm_source=teoria-koe-fi&utm_medium=web&utm_campaign=<campaign>`
+- **App Store:** the plain link while `appStore.providerToken` is empty; with the token,
+  `https://apps.apple.com/app/apple-store/id6821930495?pt=<token>&ct=web-<campaign>&mt=8`
+- **`<campaign>`:** the page path with `-` for `/` (`teoriakoe-varaaminen`), `etusivu` for the
+  home page, `merkki-<code>` for sign pages (`merkki-c37`, `merkki-a1-1`) and `ryhma-<letter>`
+  for group pages. The build stops on names over 36 characters (`ct` may have 40); set
+  `campaign` in the frontmatter of such a page.
+
+Taps on Safari's Smart App Banner (`apple-itunes-app` meta tag) carry no campaign.
 
 ## Deployment
 
@@ -103,6 +162,9 @@ official or approved, and never shows prices of the app ("hinta näkyy sovelluks
 with its link posted on the PR. Both workflows build and run `npm run check` first.
 
 ### One-time setup (owner, in web consoles)
+
+Steps 1–3 were done in November 2026: the repository exists, and the site built from `main`
+is live at `teoriakoe-web.web.app`.
 
 1. **GitHub** – create the private repository `tutenstein/teoriakoe-web` without README or
    .gitignore. Then push this repo (`git remote add origin …` and `git push -u origin main`).
@@ -116,16 +178,25 @@ with its link posted on the PR. Both workflows build and run `npm run check` fir
    *API Keys Viewer* and *Cloud Run Viewer* → *Keys → Add key → JSON*. In GitHub: *Settings →
    Secrets and variables → Actions → New repository secret* named `FIREBASE_SERVICE_ACCOUNT`,
    paste the whole JSON file, then delete the downloaded file. The key never goes into the repo.
-4. **Custom domain** – Firebase console → *Hosting → Add custom domain* → `teoriakoefi.fi`, then
-   again `www.teoriakoefi.fi` with "redirect to teoriakoefi.fi". Firebase shows a **TXT** record
-   (ownership) and **A** records; add them in the DNS settings of the domain registrar. SSL is
-   issued automatically once DNS has propagated (from minutes to a day).
+4. **Custom domain** – after the stage 1 pull request is merged:
+   1. Firebase console → project `teoriakoe-web` → *Hosting* → *Add custom domain* →
+      `teoria-koe.fi` (leave "redirect" off) → *Continue*.
+   2. Firebase lists DNS records: a **TXT** record that proves ownership and one or more **A**
+      records. In the Domainhotelli control panel, open the DNS settings of `teoria-koe.fi`, add
+      exactly these records, and remove any other A or AAAA record of the bare domain (for
+      example the registrar's parking page), because they conflict with Firebase.
+   3. *Add custom domain* again → `www.teoria-koe.fi` → tick *Redirect to an existing website* →
+      `teoria-koe.fi`. Add the record Firebase shows for `www` in Domainhotelli as well.
+   4. Firebase verifies the records and issues the SSL certificate by itself, usually within an
+      hour, at most in about a day. The status turns *Connected*.
 5. **Search Console** – [search.google.com/search-console](https://search.google.com/search-console)
-   → *Add property → Domain* → `teoriakoefi.fi` → add the TXT record it shows at the registrar →
-   *Verify*. Then *Sitemaps* → `https://teoriakoefi.fi/sitemap.xml`.
+   → *Add property* → *Domain* → `teoria-koe.fi` → copy the TXT record
+   (`google-site-verification=…`) → add it in Domainhotelli's DNS settings → *Verify* (DNS may
+   take a while; retry later if it fails). Then *Sitemaps* → `https://teoria-koe.fi/sitemap.xml`
+   → *Submit*. Bing Webmaster Tools can import the verified property from Search Console.
 
 The default `teoriakoe-web.web.app` address serves the same pages; every page has a canonical URL
-on `teoriakoefi.fi`, so search engines index the domain.
+on `teoria-koe.fi`, so search engines index the domain.
 
 Local check of the Firebase config: `npx firebase-tools serve --only hosting` after a build.
 
@@ -141,17 +212,26 @@ Google-certified CMP only come with AdSense.
   these Finnish sign drawings as public domain under section 9 of the Finnish Copyright Act)
   and Väylävirasto's published sign images. Every sign page, the hub and the footer credit
   "Liikennemerkkien lähde: Väylävirasto".
-  **TODO before launch:** vayla.fi blocks automated access (bot check), so the terms of use of
-  Väylävirasto's traffic sign images could not be read here. Open the sign image page on
-  vayla.fi in a browser, copy the licence/terms sentence into this section and adjust the
-  credit line in `templates/components.js` (`SIGN_CREDIT`) if the terms ask for a specific form.
+  The publisher read Väylävirasto's road sign pages on 8.12.2026 ("Road Signs" and
+  [All road signs](https://vayla.fi/en/transport-network/road-signs/all-road-signs); vayla.fi
+  shows automated browsers a Cloudflare human check). The pages show every sign with its image
+  and set no licence or conditions for using the images, so the credit line stays as it is.
+  The sign pages' `ImageObject` data has no `license` field because there is no licence page to
+  point to; the Rich Results test lists `license`, `acquireLicensePage` and `copyrightNotice`
+  as optional fields that are missing. If Väylävirasto publishes terms for the images later,
+  follow them: adjust `SIGN_CREDIT` and `SIGN_CREDIT_URL` in `templates/components.js` and add
+  the licence URL as `license` in `templates/signs.js`.
 - **Sign texts** – written for this site from Tieliikennelaki 729/2018 (sections 75–83 and
   annex 3, Finlex). Finnish legislation is not protected by copyright (Copyright Act, section 9).
 - **Font** – Manrope, SIL Open Font License 1.1; subset to Latin and served from this site.
-- **Store badges** – **TODO:** add the official badges unmodified as
-  `static/badges/app-store-fi.svg` (Apple Marketing Tools, Finnish "Lataa App Storesta") and
-  `static/badges/google-play-fi.svg` (Google Play badge generator, Finnish). The build uses
-  them automatically; until then plain text buttons are shown.
+- **Store badges** – the official badges, unmodified:
+  `static/badges/app-store-fi.svg` (Apple Marketing Tools, Finnish black badge:
+  `https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/fi-fi?size=250x83`)
+  and `static/badges/google-play-fi.png` (Google Play, Finnish:
+  `https://play.google.com/intl/en_us/badges/static/images/badges/fi_badge_web_generic.png`).
+  Both are shown at the same visible height (52 px). Apple and Google allow these badges only
+  unmodified and only as links to the app's store pages. Without the files the build falls
+  back to plain text buttons.
 
 ## AdSense stage (only when the owner says traffic is enough)
 

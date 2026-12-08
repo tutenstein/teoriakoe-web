@@ -6,6 +6,7 @@ export function notFoundRoute(ctx) {
     ['/liikennemerkit/', 'Liikennemerkit'],
     ['/liikennemerkkitesti/', 'Liikennemerkkitesti'],
     ['/teoriakoe/', 'Teoriakoe'],
+    ['/teoriakoe/varaaminen/', 'Koepaikat ja varaaminen 2027'],
     ['/ajokortti/b-ajokortti/', 'B-ajokortti']
   ]
     .filter(([url]) => ctx.routes.has(url))

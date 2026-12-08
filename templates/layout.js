@@ -1,6 +1,6 @@
 // Page shell: head, header, footer and the mobile download bar.
 import { esc } from '../scripts/lib/text.js';
-import { DISCLAIMER, SIGN_CREDIT, SIGN_CREDIT_URL, ld, breadcrumbLd, playUrl } from './components.js';
+import { DISCLAIMER, SIGN_CREDIT, SIGN_CREDIT_URL, ld, breadcrumbLd, appStoreUrl, playUrl } from './components.js';
 
 const NAV = [
   ['/liikennemerkit/', 'Liikennemerkit'],
@@ -20,6 +20,7 @@ const FOOTER = [
   ]],
   ['Ajokortti', [
     ['/teoriakoe/', 'Teoriakoe'],
+    ['/teoriakoe/varaaminen/', 'Koepaikat ja varaaminen 2027'],
     ['/teoriakoe/kysymykset/', 'Teoriakokeen rakenne'],
     ['/teoriakoe/hinta/', 'Teoriakokeen hinta'],
     ['/teoriakoe/hylatty/', 'Teoriakoe hylätty'],
@@ -83,7 +84,7 @@ export function layout(route, ctx) {
     : `<div class="sticky-cta" data-shared>
 <img src="${urls.icon64}" width="36" height="36" alt="">
 <p><strong>Teoriakoe FI</strong><br>Harjoittele teoriakokeeseen</p>
-<a class="btn btn-primary" href="/#lataa" data-store-auto data-ios="${esc(config.appStore.url)}" data-android="${esc(playUrl(ctx, route.url))}" rel="noopener">Lataa</a>
+<a class="btn btn-primary" href="/#lataa" data-store-auto data-ios="${esc(appStoreUrl(ctx, route.url))}" data-android="${esc(playUrl(ctx, route.url))}" rel="noopener">Lataa</a>
 <button class="sticky-cta-close" type="button" aria-label="Sulje latauspalkki">×</button>
 </div>`;
 

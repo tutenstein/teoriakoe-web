@@ -1,11 +1,20 @@
 // Markdown-driven pages: articles, legal pages and the sign quiz page.
 import { esc } from '../scripts/lib/text.js';
 import { adSlot, breadcrumb, cta, notice, sources, DISCLAIMER } from './components.js';
+import { providerTable, servicePointTables } from './service-points.js';
 
 const DEFAULT_CTA = {
   title: 'Harjoittele Teoriakoe FI -sovelluksella',
   text: 'Sovelluksessa on harjoituskoe, 989 harjoitustehtävää ja kaikki 373 liikennemerkkiä suomeksi, ruotsiksi ja englanniksi. Lataaminen on ilmaista, Premium on vapaaehtoinen.'
 };
+
+// Google's Article data wants date-times with a time zone, not bare dates.
+// Front matter only has the day, so the page is dated at noon, Helsinki time.
+const HELSINKI = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Helsinki', timeZoneName: 'longOffset' });
+function articleDateTime(day) {
+  const zone = HELSINKI.formatToParts(new Date(`${day}T10:00:00Z`)).find((p) => p.type === 'timeZoneName').value;
+  return `${day}T12:00:00${zone.replace('GMT', '')}`;
+}
 
 // Puts the in-article ad slot before the second h2, if the page has one.
 function withInlineAd(html) {
@@ -34,7 +43,9 @@ export function pageRoute(page, ctx) {
         'GROUP_OPTIONS',
         ctx.signData.groups.map((g) => `<option value="${g.id}">${esc(g.id)} ${esc(g.fi)} (${g.signs.length})</option>`).join('')
       ),
-    disclaimer: () => notice(DISCLAIMER)
+    disclaimer: () => notice(DISCLAIMER),
+    koepaikat: () => servicePointTables(ctx.servicePoints),
+    palveluntuottajat: () => providerTable(ctx.servicePoints)
   };
   const rendered = ctx.markdown(page.body, shortcodes);
   const isArticle = (data.layout || 'article') === 'article';
@@ -62,8 +73,8 @@ ${sources(data.sources, data.updated)}
       headline: data.h1,
       description: data.description,
       inLanguage: 'fi',
-      datePublished: data.published || data.updated,
-      dateModified: data.updated,
+      datePublished: articleDateTime(data.published || data.updated),
+      dateModified: articleDateTime(data.updated),
       mainEntityOfPage: ctx.config.origin + url,
       image: ctx.config.origin + ctx.urls.og,
       author: { '@id': `${ctx.config.origin}/#organisaatio` },
@@ -82,7 +93,7 @@ ${sources(data.sources, data.updated)}
     updated: data.updated,
     faq: rendered.faq,
     ogType: isArticle ? 'article' : 'website',
-    scripts: data.layout === 'quiz' ? ['quiz'] : [],
+    scripts: [...(data.layout === 'quiz' ? ['quiz'] : []), ...(html.includes('data-calc') ? ['calculator'] : [])],
     jsonld
   };
 }

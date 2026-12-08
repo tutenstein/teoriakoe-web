@@ -1,0 +1,487 @@
+{
+ "checked": "2026-12-08",
+ "source": "https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat",
+ "providers": [
+  {
+   "name": "Ajovarma Oy",
+   "phone": "075 323 9999",
+   "booking": "https://a.idealinspect.fi/lupa/chain/132",
+   "web": "https://www.a-katsastus.fi/ajokortit-ja-luvat/"
+  },
+  {
+   "name": "CityKuljettajat Oy",
+   "phone": "040 688 8846",
+   "booking": "https://ajanvaraus.idealinspect.fi/lupa/chain/148/",
+   "web": "https://citykuljettajat.fi/"
+  },
+  {
+   "name": "DEKRA Ajolupa",
+   "phone": "044 474 4704",
+   "booking": "https://ajanvaraus.idealinspect.fi/lupa/chain/70",
+   "web": "https://www.dekra.fi/fi/ajolupa/"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Uusimaa",
+   "places": [
+    {
+     "name": "Espoo",
+     "theory": {
+      "provider": "DEKRA Ajolupa",
+      "addresses": [
+       "Lars Sonckin kaari 14, 02600 Espoo"
+      ]
+     },
+     "driving": {
+      "provider": "Ajovarma Oy",
+      "addresses": [
+       "Marsbyntie 12 a, 02270 Espoo"
+      ]
+     }
+    },
+    {
+     "name": "Helsinki",
+     "theory": {
+      "provider": "DEKRA Ajolupa",
+      "addresses": [
+       "Valimotie 10, 00380 Helsinki"
+      ]
+     },
+     "driving": {
+      "provider": "Ajovarma Oy",
+      "addresses": [
+       "Nuijamiestentie 3, 00400 Helsinki"
+      ]
+     }
+    },
+    {
+     "name": "Hyvinkää",
+     "theory": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Kauppakeskus Willa, Hämeenkatu 9, 05800 Hyvinkää"
+      ]
+     },
+     "driving": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Kehäkuja 5, 05460 Hyvinkää"
+      ]
+     }
+    },
+    {
+     "name": "Järvenpää",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Wärtsilänkatu 65, 04440 Järvenpää"
+      ]
+     }
+    },
+    {
+     "name": "Lohja",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Ratakatu 26, 08150 Lohja"
+      ]
+     }
+    },
+    {
+     "name": "Porvoo",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Taidetehtaankatu 1, 06100 Porvoo"
+      ]
+     }
+    },
+    {
+     "name": "Raasepori (Tammisaari)",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Raaseporintie 11, 10600 Tammisaari"
+      ]
+     }
+    },
+    {
+     "name": "Vantaa",
+     "theory": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Koivuvaarankuja 2, 01640 Vantaa"
+      ]
+     },
+     "driving": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Koivuvaarankuja 2, 01640 Vantaa",
+       "Tikkurilantie 98, 01510 Vantaa"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Etelä- ja Kaakkois-Suomi",
+   "places": [
+    {
+     "name": "Forssa",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Keitaankatu 1, 30100 Forssa"
+      ]
+     }
+    },
+    {
+     "name": "Hämeenlinna",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Eteläkatu 14, 13100 Hämeenlinna"
+      ]
+     }
+    },
+    {
+     "name": "Kotka",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Mussalontie 428 b, 48310 Kotka"
+      ]
+     }
+    },
+    {
+     "name": "Kouvola",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Hovioikeudenkatu 6, 45100 Kouvola"
+      ]
+     }
+    },
+    {
+     "name": "Lahti",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Ahjokatu 4, 15800 Lahti"
+      ]
+     }
+    },
+    {
+     "name": "Lappeenranta",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Harapaisentie 1, 53500 Lappeenranta"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Länsi-Suomi",
+   "places": [
+    {
+     "name": "Ikaalinen",
+     "theory": {
+      "provider": "DEKRA Ajolupa",
+      "addresses": [
+       "Kolmen Airon katu 4, 39500 Ikaalinen"
+      ]
+     },
+     "driving": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Karhoistentie 3, 39500 Ikaalinen"
+      ]
+     }
+    },
+    {
+     "name": "Kokkola",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Tervahovintie 2, 67100 Kokkola"
+      ]
+     }
+    },
+    {
+     "name": "Pori",
+     "theory": {
+      "provider": "DEKRA Ajolupa",
+      "addresses": [
+       "Isolinnankatu 22, 28100 Pori"
+      ]
+     },
+     "driving": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Metsämiehenkatu 6, 28500 Pori"
+      ]
+     }
+    },
+    {
+     "name": "Rauma",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Kauppakeskus Wänni, Nortamonkatu 10, 26100 Rauma"
+      ]
+     }
+    },
+    {
+     "name": "Salo",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Pursimiehenkatu 8, 24100 Salo"
+      ]
+     }
+    },
+    {
+     "name": "Seinäjoki",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Kauppaneliö 12, 60120 Seinäjoki"
+      ]
+     }
+    },
+    {
+     "name": "Tampere",
+     "theory": {
+      "provider": "DEKRA Ajolupa",
+      "addresses": [
+       "Lumpeenkatu 1, 33900 Tampere"
+      ]
+     },
+     "driving": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Lempääläntie 21, 33820 Tampere"
+      ]
+     }
+    },
+    {
+     "name": "Turku",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Pitkämäenkatu 6, 20250 Turku"
+      ]
+     }
+    },
+    {
+     "name": "Vaasa",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Kalastajankatu 14, 65100 Vaasa"
+      ]
+     }
+    },
+    {
+     "name": "Ylivieska",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Torikatu 3, 84100 Ylivieska"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Keski- ja Itä-Suomi",
+   "places": [
+    {
+     "name": "Iisalmi",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Kilpivirrantie 7, 74120 Iisalmi"
+      ]
+     }
+    },
+    {
+     "name": "Joensuu",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Länsikatu 15, 80110 Joensuu"
+      ]
+     }
+    },
+    {
+     "name": "Jyväskylä",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Keskussairaalantie 21, 40620 Jyväskylä"
+      ]
+     }
+    },
+    {
+     "name": "Jämsä",
+     "theory": {
+      "provider": "DEKRA Ajolupa",
+      "addresses": [
+       "Koskentie 11, 42100 Jämsä"
+      ]
+     },
+     "driving": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Kauhkialantie 116, 42100 Jämsä"
+      ]
+     }
+    },
+    {
+     "name": "Kuopio",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Mestarinkatu 5, 70700 Kuopio"
+      ]
+     }
+    },
+    {
+     "name": "Mikkeli",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Jääkärinkatu 33, 50130 Mikkeli"
+      ]
+     }
+    },
+    {
+     "name": "Nurmes",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Pitkänmäentie 38, 75530 Nurmes"
+      ]
+     }
+    },
+    {
+     "name": "Savonlinna",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Kirkkokatu 7, 57100 Savonlinna"
+      ]
+     }
+    },
+    {
+     "name": "Varkaus",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Wredenkatu 2, 78250 Varkaus"
+      ]
+     }
+    },
+    {
+     "name": "Äänekoski",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Kauppakatu 11, 44100 Äänekoski"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Pohjois-Suomi",
+   "places": [
+    {
+     "name": "Ivalo",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Petsamontie 1, 99800 Ivalo"
+      ]
+     }
+    },
+    {
+     "name": "Kajaani",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Ketunpolku 1, 87100 Kajaani"
+      ]
+     }
+    },
+    {
+     "name": "Kemi",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Tietokatu 3, 94600 Kemi"
+      ]
+     }
+    },
+    {
+     "name": "Kittilä (Sirkka)",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Rakkavaarantie 3, 99130 Sirkka"
+      ]
+     }
+    },
+    {
+     "name": "Kuusamo",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Kaiterantie 16, 93600 Kuusamo"
+      ]
+     }
+    },
+    {
+     "name": "Oulu",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Alasintie 10, 90400 Oulu"
+      ]
+     }
+    },
+    {
+     "name": "Raahe",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Rantakatu 58, 92100 Raahe"
+      ]
+     }
+    },
+    {
+     "name": "Rovaniemi",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Teollisuustie 16, 96320 Rovaniemi"
+      ]
+     }
+    },
+    {
+     "name": "Sodankylä",
+     "all": {
+      "provider": "CityKuljettajat Oy",
+      "addresses": [
+       "Karistamontie 3, 99600 Sodankylä"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

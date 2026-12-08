@@ -17,6 +17,9 @@ const MIN_SIGN_WORDS = 200;
 // that this file passes its own scan.
 const BANNED = new RegExp(['YXV0b2xpaXQ=', 'YWpva291bHU='].map((b) => Buffer.from(b, 'base64').toString()).join('|'), 'i');
 const BANNED_TEXT = /\btekoäly|\bchatgpt\b|\bclaude\b|\bAI\b|\bgpt-\d/i;
+// Premium plan types stay out of page text: they are set in the stores and may
+// change. The one Premium sentence lives in site.config.js (premiumNote).
+const PLAN_TYPES = /(viikko|kuukausi|vuosi)tilau|viikko- tai kuukausi|kuukausi- tai vuosi/i;
 
 const errors = [];
 const warnings = [];
@@ -53,6 +56,8 @@ function uniqueText(html) {
     main
       .replace(/<aside[^>]*data-shared[^>]*>[\s\S]*?<\/aside>/g, ' ')
       .replace(/<div[^>]*data-shared[^>]*>[\s\S]*?<\/div>/g, ' ')
+      .replace(/<p[^>]*data-shared[^>]*>[\s\S]*?<\/p>/g, ' ')
+      .replace(/<table class="compare"[\s\S]*?<\/table>/g, ' ')
       .replace(/<nav[\s\S]*?<\/nav>/g, ' ')
       .replace(/<h[1-6][^>]*>[\s\S]*?<\/h[1-6]>/g, ' ')
       .replace(/<section class="sources"[\s\S]*?<\/section>/g, ' ')
@@ -144,6 +149,7 @@ async function main() {
     const text = stripTags(html.replace(/<head>[\s\S]*?<\/head>/, ''));
     if (BANNED.test(html)) err(where, 'contains a banned name');
     if (BANNED_TEXT.test(text)) err(where, `mentions AI tooling: "${text.match(BANNED_TEXT)[0]}"`);
+    if (PLAN_TYPES.test(text)) err(where, `names a Premium plan type: "${text.match(PLAN_TYPES)[0]}"`);
   }
 
   // Asset URLs referenced from HTML must exist.

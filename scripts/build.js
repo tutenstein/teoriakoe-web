@@ -7,7 +7,8 @@ import config from '../site.config.js';
 import { Assets } from './lib/assets.js';
 import { parseFrontmatter } from './lib/frontmatter.js';
 import { createMarkdown } from './lib/markdown.js';
-import { adSlot } from '../templates/components.js';
+import { adSlot, campaignSlug, compareTable, MAX_CAMPAIGN, passCalculator, screenshots } from '../templates/components.js';
+import { signCodeSlug } from './lib/text.js';
 import { layout } from '../templates/layout.js';
 import { prepareSigns, signRoute, groupRoute, hubRoute, HUB_URL } from '../templates/signs.js';
 import { pageRoute } from '../templates/page.js';
@@ -75,20 +76,23 @@ async function buildAssets(assets) {
   for (const weight of [400, 600, 800]) fonts[weight] = await assets.file(`fonts/manrope-${weight}.woff2`);
   const css = await assets.css('css/site.css', { FONT_400: fonts[400], FONT_600: fonts[600], FONT_800: fonts[800] });
   const js = {};
-  for (const [name, file] of Object.entries({ site: 'site.js', search: 'search.js', quiz: 'quiz.js', signCheck: 'sign-check.js' })) {
+  const scripts = { site: 'site.js', search: 'search.js', quiz: 'quiz.js', signCheck: 'sign-check.js', calculator: 'calculator.js' };
+  for (const [name, file] of Object.entries(scripts)) {
     js[name] = await assets.js(`js/${file}`);
   }
   const screens = {};
   for (const file of await fs.readdir(path.join(root, 'static/img/screens'))) {
     screens[file.replace('.webp', '')] = await assets.file(`img/screens/${file}`);
   }
-  // Official store badges, once added to static/badges/ (see README).
+  // Official store badges, once added to static/badges/ (see README). The
+  // Google Play PNG carries transparent padding above and below the badge, so
+  // it is drawn taller and that edge is trimmed with CSS (.store-badge.play).
   const badges = {};
-  for (const [key, file] of [['appStore', 'badges/app-store-fi.svg'], ['googlePlay', 'badges/google-play-fi.svg']]) {
+  for (const [key, file, height] of [['appStore', 'badges/app-store-fi.svg', 52], ['googlePlay', 'badges/google-play-fi.png', 68]]) {
     const full = path.join(root, 'static', file);
     if (!(await exists(full))) continue;
-    const size = svgSize(await fs.readFile(full, 'utf8'));
-    const height = 52;
+    const data = await fs.readFile(full);
+    const size = file.endsWith('.png') ? { width: data.readUInt32BE(16), height: data.readUInt32BE(20) } : svgSize(data.toString('utf8'));
     badges[key] = { src: await assets.file(file), height, width: Math.round((size.width / size.height) * height) };
   }
   return {
@@ -198,6 +202,20 @@ async function main() {
   // Every URL is known before any page renders, so templates link only to pages that exist.
   const known = new Set(['/404.html', HUB_URL, ...pages.map((p) => p.url), ...signData.groups.map((g) => g.url), ...signData.signs.map((s) => s.url)]);
   const pageByUrl = new Map(pages.map((p) => [p.url, p]));
+
+  // Campaign names for store links (see campaignSlug in templates/components.js).
+  const campaigns = new Map([['/404.html', 'sivua-ei-loytynyt']]);
+  for (const g of signData.groups) campaigns.set(g.url, `ryhma-${g.id.toLowerCase()}`);
+  for (const s of signData.signs) campaigns.set(s.url, `merkki-${signCodeSlug(s.code)}`);
+  for (const p of pages) if (p.data.campaign) campaigns.set(p.url, String(p.data.campaign));
+  const campaignFor = (url) => campaigns.get(url) ?? campaignSlug(url);
+  for (const url of known) {
+    const name = campaignFor(url);
+    if (name.length > MAX_CAMPAIGN || !/^[a-z0-9-]+$/.test(name)) {
+      throw new Error(`Campaign name "${name}" for ${url}: use a-z, 0-9 and "-", at most ${MAX_CAMPAIGN} characters (frontmatter "campaign")`);
+    }
+  }
+
   const render = createMarkdown({
     resolveHref(href) {
       if (href.startsWith('merkki:')) {
@@ -214,8 +232,17 @@ async function main() {
     badges: urls.badges,
     routes: known,
     signData,
+    servicePoints: await readJson('data/service-points-2027.json'),
+    campaignFor,
     year: new Date().getFullYear(),
-    markdown: (body, shortcodes = {}) => render(body, { ad: () => adSlot('inline'), ...shortcodes }),
+    markdown: (body, shortcodes = {}) =>
+      render(body, {
+        ad: () => adSlot('inline'),
+        compare: () => compareTable(ctx),
+        screens: () => screenshots(ctx),
+        laskuri: () => passCalculator(),
+        ...shortcodes
+      }),
     crumbsFor(url, name) {
       const crumbs = [{ name: 'Etusivu', url: '/' }];
       const parts = url.split('/').filter(Boolean);
