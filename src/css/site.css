@@ -218,7 +218,8 @@ strong { font-weight: 800; }
   box-shadow: var(--shadow);
 }
 
-@media (min-width: 900px) {
+/* The full menu from 1024 px: below that, menu button and language links. */
+@media (min-width: 1024px) {
   .menu-toggle { display: none; }
   .site-nav { display: block; }
   .site-nav ul { display: flex; gap: 2px; }
@@ -623,9 +624,6 @@ main { display: block; padding-bottom: 48px; }
 
 .lang-links { display: flex; gap: 6px; }
 .brand, .site-nav a { white-space: nowrap; }
-@media (min-width: 900px) and (max-width: 1023px) {
-  .site-nav a { padding: 0 8px; }
-}
 @media (max-width: 479px) {
   .menu-toggle { width: 44px; padding: 0; justify-content: center; gap: 0; }
   .menu-label {

@@ -9,7 +9,7 @@ const NAV = {
     ['/liikennemerkit/', 'Liikennemerkit'],
     ['/liikennemerkkitesti/', 'Merkkitesti'],
     ['/teoriakoe/', 'Teoriakoe'],
-    ['/ajokortti/b-ajokortti/', 'B-ajokortti'],
+    ['/liikennesaannot/', 'Liikennesäännöt'],
     ['/sovellus/', 'Sovellus']
   ],
   sv: [
@@ -40,6 +40,12 @@ const FOOTER = {
       ['/teoriakoe/hinta/', 'Teoriakokeen hinta'],
       ['/teoriakoe/hylatty/', 'Teoriakoe hylätty'],
       ['/ajokortti/b-ajokortti/', 'B-ajokortti vaihe vaiheelta']
+    ]],
+    ['Liikennesäännöt', [
+      ['/liikennesaannot/', 'Liikennesäännöt aiheittain'],
+      ['/liikennesaannot/vaistamissaannot-ja-risteykset/', 'Väistämissäännöt ja risteykset'],
+      ['/liikennesaannot/pysayttaminen-ja-pysakointi/', 'Pysäyttäminen ja pysäköinti'],
+      ['/liikennesaannot/pihakatu-pyorakatu-ja-kavelykatu/', 'Pihakatu, pyöräkatu ja kävelykatu']
     ]],
     ['Sovellus', [
       ['/sovellus/', 'Teoriakoe FI -sovellus'],

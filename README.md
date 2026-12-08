@@ -103,6 +103,8 @@ Frontmatter (between `---` lines):
 | `published`, `updated` | `YYYY-MM-DD`; `updated` is shown as "Päivitetty" and used as sitemap `lastmod` |
 | `sources` | list of `Title \| https://url` lines, shown as "Lähteet" |
 | `layout` | `article` (default), `plain`, `quiz`, `home`, `sign-list` (the English sign list) |
+| `topic` | Traffic rule articles: the id of the app's theory topic the article explains (`data/theory-topics.json`, e.g. `parking`); the topic card on `/liikennesaannot/` links to it |
+| `signs` | Traffic rule articles: sign codes the article explains, e.g. `[C37, C38]`; those sign pages link back to the article |
 | `fi` | Swedish and English pages only: the URL of the Finnish version, e.g. `fi: /teoriakoe/`; all versions then name each other in hreflang |
 | `disclaimer: true` | shows the independence notice at the top (all pages about the theory test) |
 | `ctaTitle`, `ctaText`, `cta: false` | the app box at the end of the page |
@@ -118,7 +120,8 @@ In Markdown, `[C38](merkki:C38)` links to a sign page. A paragraph that holds on
 places an ad slot. Other paragraph-only components: `{{quiz}}`, `{{search}}`, `{{groups}}` and
 `{{signs}}` (sign pages), `{{screens}}` and `{{compare}}` (app screenshots, free vs Premium),
 `{{disclaimer}}` (independence notice), `{{laskuri}}` (pass calculator), `{{koepaikat}}` and
-`{{palveluntuottajat}}` (2027 service points and providers' bookings). A section titled
+`{{palveluntuottajat}}` (2027 service points and providers' bookings), `{{aiheet}}` (the 14
+theory topics on `/liikennesaannot/`). A section titled
 `## Usein kysytyt kysymykset` (Swedish pages: `## Vanliga frågor`, English pages:
 `## Frequently asked questions`) with `###`
 questions becomes an accordion and `FAQPage` JSON-LD.
@@ -128,6 +131,28 @@ traficom.fi and Finlex, and every article lists its sources; the providers' own 
 for booking only. Prices always carry their year. The site never names the source of the app's
 practice questions, never claims to be official or approved, and never shows prices of the app
 ("hinta näkyy sovelluksessa").
+
+### Traffic rule articles (`/liikennesaannot/`)
+
+`/liikennesaannot/` lists the app's 14 theory topics. Their names come from
+`data/theory-topics.json`; the line under each name (`TOPIC_SCOPE` in `templates/components.js`)
+says what the topic covers and states no rules. The app's own topic summaries are not shown,
+because a few of their sentences do not match the Road Traffic Act word for word (for example
+"ajovalot aina päällä", where section 49 allows headlights or daytime running lights).
+
+Every rule in an article names its section of Tieliikennelaki 729/2018 (Finlex), and the
+sources list the sections. The first articles, all checked on 8.12.2026:
+
+| Article | Topic | Sections | Signs that link to it |
+|---|---|---|---|
+| `/liikennesaannot/vaistamissaannot-ja-risteykset/` | `priority` | 8, 10–11, 21, 24–28, 30, 48 § and annex 3 | B1–B7 |
+| `/liikennesaannot/pysayttaminen-ja-pysakointi/` | `parking` | 2, 36–39, 42 § and annex 3 | C37–C40, E2, H18, H19.1, H19.2, H20 |
+| `/liikennesaannot/pihakatu-pyorakatu-ja-kavelykatu/` | `vulnerable` | 2, 14, 24, 43–45, 64 § and annex 3 | E24–E29 |
+
+The article paths are longer than 36 characters, so each sets `campaign` (`saannot-vaistaminen`,
+`saannot-pysakointi`, `saannot-pihakatu`). The Finnish header menu shows Liikennesäännöt in place
+of B-ajokortti (still in the footer and linked from the theory test pages), and the full menu
+appears from 1024 px; narrower screens use the menu button.
 
 ### Swedish and English pages
 
