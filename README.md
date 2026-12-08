@@ -62,10 +62,11 @@ npm run sync -- images   # refresh only icons, share images and screenshots (FI,
 - indexed pages missing from the sitemaps, or `noindex` pages listed in them
 - an indexed sign page with fewer than 200 words, CSS over 30 KB
 - banned names anywhere in the repo or output, or mentions of AI tooling in page text
-- Premium plan types in page text, in Finnish or English
+- Premium plan types in page text, in Finnish, Swedish or English
 - an `<html lang>` that does not match the page's language (`/sv/` is Swedish, `/en/` English, the rest Finnish),
   or hreflang links that point to a missing page or one in another language, lack the link
-  back, leave out the page itself or send `x-default` anywhere but a Finnish page
+  back, leave out the page itself or send `x-default` anywhere but the Finnish version (or the
+  page itself when it has no Finnish version)
 - two indexed pages sharing more than 30 % of their sentences (headings, CTA boxes and notices excluded)
 
 ## Layout
@@ -156,14 +157,25 @@ appears from 1024 px; narrower screens use the menu button.
 
 ### Swedish and English pages
 
-Three pages in Swedish (proposal Ö8) and three in English (proposal Ö3), each a version of a
-Finnish page:
+Three pages in Swedish (proposal Ö8) and four in English (proposal Ö3 and stage 2) are versions
+of a Finnish page:
 
 | Finnish | Swedish | English | Content |
 |---|---|---|---|
 | `/` | `/sv/` | `/en/` | the app; `layout: home` |
 | `/teoriakoe/` | `/sv/teoriprov/` | `/en/finnish-theory-test/` | the theory test: format, languages, oral test and interpreter, booking from 2027, prices |
 | `/liikennemerkit/` | `/sv/vagmarken/` | `/en/finnish-road-signs/` | all 373 signs with Swedish, Finnish and English names from `data/signs.json` (`layout: sign-list`); every card links to the Finnish sign page |
+| `/ajokortti/b-ajokortti/` | – | `/en/driving-licence-in-finland/` | the steps to a category B licence, from the permit to the driving test, with a pointer to the exchange page for readers who already hold a licence |
+
+Two pages have no version in another language:
+
+- `/teoriakoe/englanniksi/` (Finnish): the test languages, the oral test, the interpreter rules
+  and the oral test prices, for readers whose strongest language is not Finnish. It links to the
+  English and Swedish theory test pages.
+- `/en/exchange-foreign-driving-licence-finland/` (English): driving on a foreign licence and
+  exchanging it, by Traficom's three groups (EU and EEA, Contracting States, other recognised
+  countries). It names a few countries as examples and links to Traficom's list for the rest; it
+  says it is not legal advice.
 
 - The words of the shared page parts (menu, footer, download bar, notices, breadcrumbs,
   "Källor / Sources", "Uppdaterad / Updated") are in `templates/i18n.js`; the free vs Premium
@@ -172,7 +184,7 @@ Finnish page:
   `premiumNoteEn` in `site.config.js` are the one sentence about Premium per language.
 - The `fi:` key of a Swedish or English page names its Finnish version. All versions of a page
   then list each other in hreflang, and `x-default` is the Finnish page. Pages without a
-  translation list only themselves.
+  translation list only themselves, with `x-default` pointing to the page itself.
 - The header links to the two other languages (on a Finnish page "SV" and "EN"): to this page's
   version in that language, or to that language's home page. On phones the menu button shows
   only its icon so that both links fit at 360 px. The footer lists all three languages.
@@ -180,18 +192,19 @@ Finnish page:
   its own `og:locale` (`sv_SE`, `en_GB`), share image (`static/img/og-sv.jpg`,
   `static/img/og-en.jpg`), screenshots (`static/img/screens/sv/`, `static/img/screens/en/`) and
   store badges. Campaign names follow the path rule: `sv`, `sv-teoriprov`, `sv-vagmarken`, `en`,
-  `en-finnish-theory-test`, `en-finnish-road-signs`.
+  `en-finnish-theory-test`, `en-finnish-road-signs`, `en-driving-licence-in-finland`; the
+  exchange page's path is too long, so it sets `campaign: en-licence-exchange`.
 - Swedish follows the terms of Traficom's Swedish pages and the app's Swedish store texts
   (förarexamen, teoriprov, körkortstillstånd, provtest, Spela och lär) and writes dates the
   Finland-Swedish way (8.12.2026). English uses British spelling, as in the app's English store
   texts ("licence", "practise").
 - Facts come from Traficom's Swedish and English pages (förarexamen / driving examination,
-  B licence, prices, service points, the 4.12.2026 tips), checked on 8.12.2026. The legal pages
+  B licence, driving licence permit, exchanging a foreign licence, driving with a foreign
+  licence, prices, service points, the 4.12.2026 tips), checked on 8.12.2026. The legal pages
   exist only in Finnish; the footers link them under "Om webbplatsen (på finska)" and
   "About (in Finnish)". Have a native Finland-Swedish speaker read new Swedish text before it
   is published.
-- Not yet written: `/en/driving-licence-in-finland/`, `/en/exchange-foreign-driving-licence-finland/`
-  and sign pages in Swedish or English.
+- Not yet written: sign pages in Swedish or English.
 
 ### Driving test providers from 2027
 
@@ -210,10 +223,14 @@ Review in January 2027:
 
 - [ ] Traficom's [customer price list](https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat):
       the site shows the 2026 amounts; update `/teoriakoe/hinta/`, `/teoriakoe/varaaminen/`,
-      `/teoriakoe/`, `/ajokortti/b-ajokortti/`, `/sv/teoriprov/` and `/en/finnish-theory-test/`
-      if they change
-- [ ] Sentences about "the end of 2026" on the same pages and `/teoriakoe/hylatty/`; on the
-      Swedish and English pages, the interpreter exemptions that end on 31.12.2026
+      `/teoriakoe/`, `/teoriakoe/englanniksi/`, `/ajokortti/b-ajokortti/`, `/sv/teoriprov/`,
+      `/en/finnish-theory-test/`, `/en/driving-licence-in-finland/` and
+      `/en/exchange-foreign-driving-licence-finland/` if they change
+- [ ] Sentences about "the end of 2026" on the same pages and `/teoriakoe/hylatty/`; on
+      `/teoriakoe/englanniksi/` and the Swedish and English theory test pages, the interpreter
+      exemptions that end on 31.12.2026
+- [ ] The country lists on Traficom's page about exchanging a foreign licence, against the
+      examples on `/en/exchange-foreign-driving-licence-finland/`
 - [ ] `data/service-points-2027.json` against Traficom's list
 
 ## Store links and campaign names

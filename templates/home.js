@@ -78,6 +78,8 @@ const TEXT = {
       ['Three languages', 'English, Finnish and Swedish, and you can switch at any time. A translated question can also show its original Finnish text, so you learn the Finnish terms too.']
     ],
     links: [
+      ['/en/driving-licence-in-finland/', 'Driving licence in Finland', 'The steps to a category B licence, from the permit to the driving test.'],
+      ['/en/exchange-foreign-driving-licence-finland/', 'Exchanging a foreign licence', 'When your licence is valid in Finland and how to exchange it.'],
       ['/en/finnish-theory-test/', 'The Finnish theory test in English', 'Format, pass marks, test languages, booking from 2027 and prices.'],
       ['/en/finnish-road-signs/', 'Finnish road signs in English', 'All 373 signs with their codes and names in three languages.'],
       ['/teoriakoe/varaaminen/', 'Test locations from 2027 (in Finnish)', 'Which company runs the theory test in each municipality from 4 January 2027.']

@@ -51,7 +51,7 @@ Kokonaisuuden, ajokorttiluvasta ajokokeeseen, löydät sivulta [B-ajokortti vaih
 
 ### Millä kielillä teoriakokeen voi tehdä?
 
-Suomeksi, ruotsiksi tai englanniksi. Suullisessa kokeessa tutkinnon vastaanottaja voi lukea kysymykset ääneen jollakin näistä kielistä. Tietyissä tilanteissa kokeessa voi käyttää tulkkia; ehdot ovat Traficomin kuljettajantutkintosivulla.
+Suomeksi, ruotsiksi tai englanniksi. Suullisessa kokeessa tutkinnon vastaanottaja voi lukea kysymykset ääneen jollakin näistä kielistä. Tietyissä tilanteissa kokeessa voi käyttää tulkkia. Kielistä, suullisesta kokeesta ja tulkin käytöstä kerrotaan tarkemmin sivulla [Teoriakoe englanniksi ja ruotsiksi](/teoriakoe/englanniksi/).
 
 ### Saako puhelimen viedä koetilaan?
 

@@ -159,15 +159,18 @@ async function main() {
   }
 
   // hreflang: every language version exists, is in that language, lists the
-  // page back, and the set includes the page itself.
+  // page back, and the set includes the page itself. x-default is the Finnish
+  // version, or the page itself when it has no Finnish version.
   for (const [url, { html }] of pages) {
     const links = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)].map((m) => [m[1], m[2].replace(config.origin, '')]);
     if (!links.length) continue;
     const own = langOf(url);
     if (!links.some(([lang, target]) => lang === own && target === url)) err(url, `hreflang set does not list the page itself as "${own}"`);
+    const finnish = links.find(([lang]) => lang === 'fi')?.[1];
     for (const [lang, target] of links) {
       if (lang === 'x-default') {
-        if (langOf(target) !== 'fi') err(url, `hreflang x-default points to ${target}, not a Finnish page`);
+        const expected = finnish || url;
+        if (target !== expected) err(url, `hreflang x-default points to ${target}, expected ${expected}`);
         continue;
       }
       const other = pages.get(target);

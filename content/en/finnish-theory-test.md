@@ -58,6 +58,8 @@ You need a valid driving licence permit before you can take the theory test, and
 
 For your first driving licence you also need the training for candidates for first driving licences (EAS), which is four theory lessons, and you bring a paper certificate of it to the test. You can take the theory test one month before you turn 18, or one month before you turn 17 if you have an age exception permit. If you are banned from driving, you cannot take the test.
 
+All the steps from the permit to the driving test are on the page [Driving licence in Finland](/en/driving-licence-in-finland/). If you already have a licence from another country, read [Exchanging a foreign driving licence](/en/exchange-foreign-driving-licence-finland/) first: you may not need to take the test at all.
+
 ## Booking from January 2027
 
 The service points for driving tests change at the turn of the year. The new ones open on Monday 4 January 2027 at 12 noon, and three service providers run them: Ajovarma Oy, CityKuljettajat Oy and DEKRA Ajolupa. Each provider has its own booking system and phone number, so first check which company runs the theory test where you want to take it. Appointments for early 2027 have been bookable since 1 December 2026, and Traficom's customer service cannot book them for you.
