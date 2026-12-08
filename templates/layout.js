@@ -19,6 +19,7 @@ const NAV = {
   ],
   en: [
     ['/en/', 'App'],
+    ['/en/driving-licence-in-finland/', 'Driving licence'],
     ['/en/finnish-theory-test/', 'Theory test'],
     ['/en/finnish-road-signs/', 'Road signs']
   ]
@@ -39,6 +40,7 @@ const FOOTER = {
       ['/teoriakoe/kysymykset/', 'Teoriakokeen rakenne'],
       ['/teoriakoe/hinta/', 'Teoriakokeen hinta'],
       ['/teoriakoe/hylatty/', 'Teoriakoe hylätty'],
+      ['/teoriakoe/englanniksi/', 'Teoriakoe englanniksi ja ruotsiksi'],
       ['/ajokortti/b-ajokortti/', 'B-ajokortti vaihe vaiheelta']
     ]],
     ['Liikennesäännöt', [
@@ -80,6 +82,8 @@ const FOOTER = {
   en: [
     ['In English', [
       ['/en/', 'Teoriakoe FI app'],
+      ['/en/driving-licence-in-finland/', 'Driving licence in Finland'],
+      ['/en/exchange-foreign-driving-licence-finland/', 'Exchanging a foreign licence'],
       ['/en/finnish-theory-test/', 'Finnish theory test'],
       ['/en/finnish-road-signs/', 'Finnish road signs']
     ]],
