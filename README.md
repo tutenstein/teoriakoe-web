@@ -62,10 +62,11 @@ npm run sync -- images   # refresh only icons, share images and screenshots (FI,
 - indexed pages missing from the sitemaps, or `noindex` pages listed in them
 - an indexed sign page with fewer than 200 words, CSS over 30 KB
 - banned names anywhere in the repo or output, or mentions of AI tooling in page text
-- Premium plan types in page text, in Finnish or English
+- Premium plan types in page text, in Finnish, Swedish or English
 - an `<html lang>` that does not match the page's language (`/sv/` is Swedish, `/en/` English, the rest Finnish),
   or hreflang links that point to a missing page or one in another language, lack the link
-  back, leave out the page itself or send `x-default` anywhere but a Finnish page
+  back, leave out the page itself or send `x-default` anywhere but the Finnish version (or the
+  page itself when it has no Finnish version)
 - two indexed pages sharing more than 30 % of their sentences (headings, CTA boxes and notices excluded)
 
 ## Layout
@@ -172,7 +173,7 @@ Finnish page:
   `premiumNoteEn` in `site.config.js` are the one sentence about Premium per language.
 - The `fi:` key of a Swedish or English page names its Finnish version. All versions of a page
   then list each other in hreflang, and `x-default` is the Finnish page. Pages without a
-  translation list only themselves.
+  translation list only themselves, with `x-default` pointing to the page itself.
 - The header links to the two other languages (on a Finnish page "SV" and "EN"): to this page's
   version in that language, or to that language's home page. On phones the menu button shows
   only its icon so that both links fit at 360 px. The footer lists all three languages.
