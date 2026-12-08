@@ -26,6 +26,7 @@ export default {
   // The one sentence that describes Premium. Plan types and prices are set in
   // the stores and may change, so the site names neither.
   premiumNote: 'Premium on vapaaehtoinen tilaus. Vaihtoehdot ja hinta näkyvät sovelluksessa.',
+  premiumNoteSv: 'Premium är en frivillig prenumeration. Alternativen och priset ser du i appen.',
   premiumNoteEn: 'Premium is an optional subscription. You can see the options and the price in the app.',
   // TODO: unlisted YouTube video id for the home page; null hides the video block.
   youtubeId: null,

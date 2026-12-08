@@ -1,6 +1,6 @@
 // Road sign hub, group pages and the 373 sign pages.
 import { esc, slugify, signCodeSlug, stripTags, wordCount } from '../scripts/lib/text.js';
-import { adSlot, breadcrumb, cta, signCard, signImage, sources, SIGN_CREDIT } from './components.js';
+import { adSlot, breadcrumb, cta, ogImage, signCard, signImage, sources, SIGN_CREDIT } from './components.js';
 
 export const HUB_URL = '/liikennemerkit/';
 export const MIN_SIGN_WORDS = 200;
@@ -272,14 +272,55 @@ function collectionPage(ctx, url, name, description, lang = 'fi') {
   };
 }
 
-// English list of all signs (/en/finnish-road-signs/). Every card links to the
+// Sign lists in Swedish (/sv/vagmarken/) and English (/en/finnish-road-signs/):
+// all signs with the page language's name first. Every card links to the
 // sign's Finnish page; the names come from data/signs.json.
-function signCardEn(sign, lazy) {
-  return `<a class="sign-card" href="${sign.url}" hreflang="fi"><span class="tile">${signImage(sign, { lazy, alt: sign.nameEn })}</span><span class="code">${esc(sign.code)}</span><span class="name">${esc(sign.nameEn)}</span><span class="desc"><span lang="fi">${esc(sign.nameFi)}</span> · <span lang="sv">${esc(sign.nameSv)}</span></span></a>`;
+const LIST_TEXT = {
+  sv: {
+    name: 'nameSv',
+    others: ['nameFi', 'nameEn'],
+    group: 'sv',
+    groupText: 'dsv',
+    idPrefix: 'grupp',
+    headingPrefix: 'rubrik',
+    inFinnish: 'På finska:',
+    jump: 'Märkesgrupper',
+    label: 'Sök ett märke på namn eller kod',
+    placeholder: 't.ex. C37 eller parkering',
+    found: '%n märken hittades',
+    none: 'Inga träffar. Pröva märkets kod, till exempel C37.',
+    ctaTitle: 'Alla märken i telefonen',
+    ctaText: 'Appen Teoriakoe FI har alla 373 märken med sökning och flashkort, och den fungerar också utan nätanslutning. Det är gratis att ladda ned appen.'
+  },
+  en: {
+    name: 'nameEn',
+    others: ['nameFi', 'nameSv'],
+    group: 'en',
+    groupText: 'den',
+    idPrefix: 'group',
+    headingPrefix: 'heading',
+    inFinnish: 'In Finnish:',
+    jump: 'Sign groups',
+    label: 'Search for a sign by name or code',
+    placeholder: 'e.g. C37 or parking',
+    found: '%n signs found',
+    none: 'No matches. Try a sign code, for example C37.',
+    ctaTitle: 'Every sign on your phone',
+    ctaText: 'The Teoriakoe FI app has all 373 signs with search and flashcards, and it works offline. Downloading it is free.'
+  }
+};
+const NAME_LANG = { nameFi: 'fi', nameSv: 'sv', nameEn: 'en' };
+
+function listCard(sign, t, lazy) {
+  const others = t.others.map((key) => `<span lang="${NAME_LANG[key]}">${esc(sign[key])}</span>`).join(' · ');
+  return `<a class="sign-card" href="${sign.url}" hreflang="fi"><span class="tile">${signImage(sign, { lazy, alt: sign[t.name] })}</span><span class="code">${esc(sign.code)}</span><span class="name">${esc(sign[t.name])}</span><span class="desc">${others}</span></a>`;
 }
 
-export function enHubRoute(page, ctx) {
+export function signListRoute(page, ctx) {
   const { data, url } = page;
+  const lang = ctx.lang;
+  const t = LIST_TEXT[lang];
+  if (!t) throw new Error(`${page.file}: no sign list texts for "${lang}"`);
   const { groups } = ctx.signData;
   const crumbs = ctx.crumbsFor(url, data.crumb || data.h1);
   let eager = 8;
@@ -288,42 +329,39 @@ export function enHubRoute(page, ctx) {
       const id = g.id.toLowerCase();
       const cards = g.signs
         .map((s) => {
-          const terms = [s.code, s.nameEn, s.nameFi, s.nameSv].join(' ');
-          return `<li data-search="${esc(terms.toLowerCase())}">${signCardEn(s, eager-- <= 0)}</li>`;
+          const terms = [s.code, s[t.name], ...t.others.map((key) => s[key])].join(' ');
+          return `<li data-search="${esc(terms.toLowerCase())}">${listCard(s, t, eager-- <= 0)}</li>`;
         })
         .join('');
-      return `<section data-group-section id="group-${id}" aria-labelledby="heading-${id}">
-<div class="group-head"><h2 id="heading-${id}">${esc(g.id)} ${esc(g.en)} <span class="meta">(${g.signs.length})</span></h2></div>
-<p>${esc(g.den)} In Finnish: <a href="${g.url}" hreflang="fi" lang="fi">${esc(g.fi)}</a>.</p>
+      return `<section data-group-section id="${t.idPrefix}-${id}" aria-labelledby="${t.headingPrefix}-${id}">
+<div class="group-head"><h2 id="${t.headingPrefix}-${id}">${esc(g.id)} ${esc(g[t.group])} <span class="meta">(${g.signs.length})</span></h2></div>
+<p>${esc(g[t.groupText])} ${t.inFinnish} <a href="${g.url}" hreflang="fi" lang="fi">${esc(g.fi)}</a>.</p>
 <ul class="sign-grid">${cards}</ul>
 </section>`;
     })
     .join('');
   const search = `<div class="search" role="search">
-<label for="sign-search">Search for a sign by name or code</label>
-<input id="sign-search" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. C37 or parking" data-msg-found="%n signs found" data-msg-none="No matches. Try a sign code, for example C37.">
+<label for="sign-search">${t.label}</label>
+<input id="sign-search" type="search" autocomplete="off" spellcheck="false" placeholder="${esc(t.placeholder)}" data-msg-found="${esc(t.found)}" data-msg-none="${esc(t.none)}">
 <p id="search-status" class="search-status" aria-live="polite"></p>
 </div>`;
-  const jump = `<nav aria-label="Sign groups"><ul class="chips">${groups
-    .map((g) => `<li><a href="#group-${g.id.toLowerCase()}">${esc(g.id)} ${esc(g.en)}</a></li>`)
+  const jump = `<nav aria-label="${t.jump}"><ul class="chips">${groups
+    .map((g) => `<li><a href="#${t.idPrefix}-${g.id.toLowerCase()}">${esc(g.id)} ${esc(g[t.group])}</a></li>`)
     .join('')}</ul></nav>`;
   const rendered = ctx.markdown(page.body, {
     search: () => search,
     groups: () => `${jump}<div class="hub-groups">${groupList}</div>`
   });
   const body = `<div class="wrap">
-${breadcrumb(crumbs, 'en')}
+${breadcrumb(crumbs, lang)}
 <header class="page-head">
 <h1>${esc(data.h1)}</h1>
 ${data.lead ? `<p class="lead">${esc(data.lead)}</p>` : ''}
 </header>
 ${adSlot('top')}
 <div class="hub">${rendered.html}</div>
-${cta(ctx, url, {
-  title: data.ctaTitle || 'Every sign on your phone',
-  text: data.ctaText || 'The Teoriakoe FI app has all 373 signs with search and flashcards, and it works offline. Downloading it is free.'
-})}
-${sources(data.sources, data.updated, 'en')}
+${cta(ctx, url, { title: data.ctaTitle || t.ctaTitle, text: data.ctaText || t.ctaText })}
+${sources(data.sources, data.updated, lang)}
 </div>`;
   return {
     url,
@@ -332,12 +370,12 @@ ${sources(data.sources, data.updated, 'en')}
     description: data.description,
     body,
     breadcrumbs: crumbs,
-    sitemap: 'en',
+    sitemap: lang,
     updated: data.updated,
     faq: rendered.faq,
     scripts: ['search'],
-    ogImage: ctx.urls.ogEn || ctx.urls.og,
-    jsonld: [collectionPage(ctx, url, data.h1, data.description, 'en')]
+    ogImage: ogImage(ctx),
+    jsonld: [collectionPage(ctx, url, data.h1, data.description, lang)]
   };
 }
 

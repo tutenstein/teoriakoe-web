@@ -617,7 +617,30 @@ main { display: block; padding-bottom: 48px; }
 .providers p { margin: 0; }
 .providers a { display: inline-flex; align-items: center; min-height: 44px; }
 
-/* Language switch (FI/EN) at the end of the header */
+/* Language switch at the end of the header: the two other languages. On
+   phones the menu button shows only its icon (the label stays for screen
+   readers) so that brand, menu and both language links fit at 360 px. */
+
+.lang-links { display: flex; gap: 6px; }
+.brand, .site-nav a { white-space: nowrap; }
+@media (min-width: 900px) and (max-width: 1023px) {
+  .site-nav a { padding: 0 8px; }
+}
+@media (max-width: 479px) {
+  .menu-toggle { width: 44px; padding: 0; justify-content: center; gap: 0; }
+  .menu-label {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+.footer-langs ul { list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-wrap: wrap; gap: 0 20px; }
+.footer-langs li { margin: 0; }
+.footer-langs a, .footer-langs span { display: inline-flex; align-items: center; min-height: 44px; }
+.footer-langs a { color: var(--ink-muted); }
+.footer-langs span { color: var(--ink); font-weight: 600; }
 
 .lang-switch {
   display: inline-flex;

@@ -1,7 +1,7 @@
-// Home pages: / in Finnish and /en/ in English. Numbers come from the store
-// listing and stay in sync with it.
+// Home pages: / in Finnish, /sv/ in Swedish and /en/ in English. Numbers come
+// from the store listing and stay in sync with it.
 import { esc } from '../scripts/lib/text.js';
-import { adSlot, compareTable, notice, screenshots, screenUrls, storeLinks, storePages } from './components.js';
+import { adSlot, compareTable, notice, ogImage, screenshots, screenUrls, storeLinks, storePages } from './components.js';
 import { langOf, ui } from './i18n.js';
 
 const TEXT = {
@@ -30,6 +30,31 @@ const TEXT = {
       ['/teoriakoe/', 'Teoriakoe', 'Miten koe etenee, mitä se maksaa ja mitä tehdä, jos se hylätään.'],
       ['/teoriakoe/varaaminen/', 'Koepaikat ja varaaminen 2027', 'Kuka järjestää teoriakokeen kunnassasi 4.1.2027 alkaen.'],
       ['/ajokortti/b-ajokortti/', 'B-ajokortti vaihe vaiheelta', 'Ajokorttiluvasta ajokokeeseen.']
+    ]
+  },
+  sv: {
+    eyebrow: 'Appen Teoriakoe FI för iPhone och Android',
+    meta: 'Gratis att ladda ned · Premium frivilligt · svenska, finska, engelska',
+    anchor: 'ladda-ned',
+    heroAlt: 'Startsidan i appen Teoriakoe FI med provtest, snabbtest och Spela och lär',
+    featuresTitle: 'Det här finns i appen',
+    screensTitle: 'Bilder från appen',
+    premiumTitle: 'Gratis och Premium',
+    premiumId: 'gratis-och-premium',
+    premiumText: 'Det är gratis att ladda ned appen, och med gratisversionen kan du börja öva direkt. Premium låser upp provtestet och alla övningsuppgifter.',
+    linksTitle: 'Mer på svenska',
+    features: [
+      ['Provtest', '70 uppgifter i tre delar med en gemensam tid på 30 minuter, enligt den officiella provstrukturen. Varje del godkänns eller underkänns för sig, och efteråt kan du gå igenom alla svar.'],
+      ['989 övningsuppgifter', '289 regelfrågor, 126 riskidentifieringsuppgifter och 574 bilduppgifter, med 1 247 bilder av trafiksituationer från en körsimulator och fotografier.'],
+      ['Alla 373 vägmärken', 'Alla märken enligt vägtrafiklagen 729/2018 i grupperna A–I, vart och ett med sin officiella kod och sitt namn på svenska, finska och engelska, plus sökning och flashkort.'],
+      ['Spela och lär', 'Du styr en bil genom en tecknad stad sedd ovanifrån: 140 trafiksituationer i åtta stadsdelar. Varje beslut får en förklaring och regeln bakom det, och det finns ingen tidsgräns.'],
+      ['Svaga punkter', 'Frågor som du har svarat fel på samlas för repetition. Du kan också öva per uppgiftstyp, teoriavsnitt eller märkesgrupp, eller göra ett snabbtest med 10 frågor.'],
+      ['Tre språk', 'Svenska, finska och engelska, och du kan byta språk när du vill. I en översatt fråga kan du också se den finska originaltexten.']
+    ],
+    links: [
+      ['/sv/teoriprov/', 'Teoriprovet på svenska', 'Provets upplägg, gränserna för godkänt, provspråk, tidsbokning från 2027 och priser.'],
+      ['/sv/vagmarken/', 'Vägmärken i Finland', 'Alla 373 märken med koder och namn på tre språk.'],
+      ['/teoriakoe/varaaminen/', 'Provställen från 2027 (på finska)', 'Vilket företag som ordnar teoriprovet på varje ort från och med 4.1.2027.']
     ]
   },
   en: {
@@ -127,7 +152,7 @@ ${notice(T.disclaimer)}
       description: data.description,
       applicationCategory: 'EducationalApplication',
       operatingSystem: 'iOS, Android',
-      inLanguage: T.lang === 'en' ? ['en', 'fi', 'sv'] : ['fi', 'sv', 'en'],
+      inLanguage: { fi: ['fi', 'sv', 'en'], sv: ['sv', 'fi', 'en'], en: ['en', 'fi', 'sv'] }[T.lang],
       url: origin + url,
       image: origin + ctx.urls.icon512,
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
@@ -154,12 +179,12 @@ ${notice(T.disclaimer)}
     description: data.description,
     body,
     breadcrumbs: [],
-    sitemap: T.lang === 'en' ? 'en' : 'core',
+    sitemap: T.lang === 'fi' ? 'core' : T.lang,
     updated: data.updated,
     faq: rendered.faq,
     stickyCta: false,
     scripts: [],
-    ogImage: T.lang === 'en' && ctx.urls.ogEn ? ctx.urls.ogEn : ctx.urls.og,
+    ogImage: ogImage(ctx),
     jsonld
   };
 }

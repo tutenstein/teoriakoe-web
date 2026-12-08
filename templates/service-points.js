@@ -10,6 +10,7 @@ function phoneHref(phone) {
 
 const PROVIDER_TEXT = {
   fi: { book: 'Ajanvaraus verkossa', phone: 'Puhelin', label: 'Palveluntuottajien ajanvaraus' },
+  sv: { book: 'Boka tid på nätet', phone: 'Telefon', label: 'Tidsbokning hos tjänsteleverantörerna' },
   en: { book: 'Book online', phone: 'Phone', label: 'Booking with the service providers' }
 };
 

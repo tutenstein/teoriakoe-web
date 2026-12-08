@@ -110,6 +110,7 @@ async function syncImages() {
   // [iOS creative assets folder, Play listing folder, share image, screenshot folder].
   for (const [iosDir, playDir, ogFile, shotsDir] of [
     ['fi', 'fi-FI', 'og-default.jpg', 'screens'],
+    ['sv', 'sv-SE', 'og-sv.jpg', 'screens/sv'],
     ['en-US', 'en-US', 'og-en.jpg', 'screens/en']
   ]) {
     await sharp(path.join(app, `store/ios/creative_assets/${iosDir}/header_3840x1646.png`))
