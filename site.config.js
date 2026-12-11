@@ -21,6 +21,9 @@ export default {
   play: {
     package: 'fi.roadsigns.finnish_road_signs'
   },
+  // The site's own name, shown in the header and to search engines. The app and
+  // the publisher keep `name` (Teoriakoe FI).
+  siteName: 'teoria-koe.fi',
   // utm_source of the Play referrer; campaign names are described in README.
   campaignSource: 'teoria-koe-fi',
   // The one sentence that describes Premium. Plan types and prices are set in

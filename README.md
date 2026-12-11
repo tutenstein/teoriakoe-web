@@ -34,8 +34,9 @@ changes to the site brief. The owner approved them as follows:
 | Ö4 | Merge same-name sign variants (131 instead of 164 indexed pages) | Not now: all 164 A–E texts are written and unique; revisit with Search Console data |
 | Ö5 | No separate "Kuinka monta virhettä" post | Yes: `/teoriakoe/kysymykset/` covers it |
 | Ö6 | Pass calculator, pihakatu article, `/teoriakoe/tilastot/` | Calculator in stage 1 (`/teoriakoe/kysymykset/`); the other two in stage 2 |
-| Ö7 | Home page targets "teoriakoe harjoittelu" | Yes for title and description; the H1 stays the slogan |
+| Ö7 | Home page targets "teoriakoe harjoittelu" | Yes in stages 1–2; replaced by Ö9 |
 | Ö8 | `/sv/` first in stage 2 | Yes |
+| Ö9 | The site as a guide to the theory test and traffic rules, the app promoted where it fits (design "A · Opas", 11.12.2026) | Yes, stage 3: new header and footer, the home pages lead with the test and the rules, the app has its own band and `/sovellus/` |
 
 ## Requirements
 
@@ -111,6 +112,8 @@ Frontmatter (between `---` lines):
 | `ctaTitle`, `ctaText`, `cta: false` | the app box at the end of the page |
 | `campaign` | campaign name for the page's store links, when its path is longer than 36 characters |
 | `noindex: true`, `draft: true` | keep a page out of search / out of the build |
+| `app: true` | the app's own page (`/sovellus/`): adds the `SoftwareApplication` JSON-LD |
+| `eyebrow`, `quick`, `facts`, `noticeTitle`, `notice`, `noticeLink`, `steps`, `stepsLink`, `news` | home pages only, see "Home pages" below |
 
 Sign texts (`content/liikennemerkit/merkit/C37.md`) also take `summary`, `confused: [C38]`
 (drives the "Testaa itsesi" question) and `related: [C38, C39]`. A sign page is indexed only when
@@ -122,7 +125,7 @@ places an ad slot. Other paragraph-only components: `{{quiz}}`, `{{search}}`, `{
 `{{signs}}` (sign pages), `{{screens}}` and `{{compare}}` (app screenshots, free vs Premium),
 `{{disclaimer}}` (independence notice), `{{laskuri}}` (pass calculator), `{{koepaikat}}` and
 `{{palveluntuottajat}}` (2027 service points and providers' bookings), `{{aiheet}}` (the 14
-theory topics on `/liikennesaannot/`). A section titled
+theory topics on `/liikennesaannot/`), `{{haku}}` (site search, on the search pages). A section titled
 `## Usein kysytyt kysymykset` (Swedish pages: `## Vanliga frågor`, English pages:
 `## Frequently asked questions`) with `###`
 questions becomes an accordion and `FAQPage` JSON-LD.
@@ -151,9 +154,8 @@ sources list the sections. The first articles, all checked on 8.12.2026:
 | `/liikennesaannot/pihakatu-pyorakatu-ja-kavelykatu/` | `vulnerable` | 2, 14, 24, 43–45, 64 § and annex 3 | E24–E29 |
 
 The article paths are longer than 36 characters, so each sets `campaign` (`saannot-vaistaminen`,
-`saannot-pysakointi`, `saannot-pihakatu`). The Finnish header menu shows Liikennesäännöt in place
-of B-ajokortti (still in the footer and linked from the theory test pages), and the full menu
-appears from 1024 px; narrower screens use the menu button.
+`saannot-pysakointi`, `saannot-pihakatu`). Each topic on `/liikennesaannot/` has the id
+`aihe-<topic>`, so the home page can link to a topic that has no article yet.
 
 ### Swedish and English pages
 
@@ -162,7 +164,7 @@ of a Finnish page:
 
 | Finnish | Swedish | English | Content |
 |---|---|---|---|
-| `/` | `/sv/` | `/en/` | the app; `layout: home` |
+| `/` | `/sv/` | `/en/` | the home page of the guide (`layout: home`, see "Home pages") |
 | `/teoriakoe/` | `/sv/teoriprov/` | `/en/finnish-theory-test/` | the theory test: format, languages, oral test and interpreter, booking from 2027, prices |
 | `/liikennemerkit/` | `/sv/vagmarken/` | `/en/finnish-road-signs/` | all 373 signs with Swedish, Finnish and English names from `data/signs.json` (`layout: sign-list`); every card links to the Finnish sign page |
 | `/ajokortti/b-ajokortti/` | – | `/en/driving-licence-in-finland/` | the steps to a category B licence, from the permit to the driving test, with a pointer to the exchange page for readers who already hold a licence |
@@ -186,8 +188,8 @@ Two pages have no version in another language:
   then list each other in hreflang, and `x-default` is the Finnish page. Pages without a
   translation list only themselves, with `x-default` pointing to the page itself.
 - The header links to the two other languages (on a Finnish page "SV" and "EN"): to this page's
-  version in that language, or to that language's home page. On phones the menu button shows
-  only its icon so that both links fit at 360 px. The footer lists all three languages.
+  version in that language, or to that language's home page. The footer lists all three
+  languages.
 - Swedish pages go to `sitemap-sv.xml` and English pages to `sitemap-en.xml`. Each language has
   its own `og:locale` (`sv_SE`, `en_GB`), share image (`static/img/og-sv.jpg`,
   `static/img/og-en.jpg`), screenshots (`static/img/screens/sv/`, `static/img/screens/en/`) and
@@ -205,6 +207,47 @@ Two pages have no version in another language:
   "About (in Finnish)". Have a native Finland-Swedish speaker read new Swedish text before it
   is published.
 - Not yet written: sign pages in Swedish or English.
+
+### Header, footer and search
+
+- The header bar shows the site name (`siteName` in `site.config.js`, "teoria-koe.fi"; the app
+  and the publisher keep `name`, "Teoriakoe FI"), a search button, the two other languages and,
+  from 480 px, the app link. At 360 px the name, search and both language links fit. Under the
+  bar, the menu strip lists the sections of the page's language and scrolls sideways when they
+  do not fit. The header does not stick to the top of the screen.
+- The footer is dark in both themes. Finnish pages have six columns: Teoriakoe,
+  Liikennesäännöt, Liikennemerkit, Ajokortti, Sovellus and Tietoa.
+- The mobile download bar (below 760 px) starts hidden and appears when the reader is half way
+  down the page. After it is closed it stays away for the rest of the session. Home pages have
+  no bar, because they show the app in their own band.
+- Search pages: `/haku/`, `/sv/sok/` and `/en/search/` (`noindex`). The search index is built
+  with the pages: every indexed page's title and description and every sign's code and its
+  Finnish, Swedish and English names. `src/js/search.js` lists the matches as the reader types.
+  The site's CSP (`form-action 'none'`) blocks form submission, so on the home page the script
+  opens the search page with `?q=` when the reader presses Enter; without JavaScript the
+  search does nothing. The 404 page uses the same index.
+
+### Home pages
+
+`/`, `/sv/` and `/en/` open with the theory test, not the app: search, quick links and "the test
+at a glance", a notice about the 2027 service points, the four steps to a B licence, the 14 rule
+topics (Swedish and English pages: their guides), the sign groups A–I, two browser tools
+(Finnish only), the app band, the news and the FAQ. The facts live in the front matter, so they
+are updated like any other page text:
+
+| Key | Content |
+|---|---|
+| `eyebrow` | small line above the H1 |
+| `quick` | `Label \| /url/` lines: quick links under the search |
+| `facts` | `Value \| label` lines: the four boxes of "the test at a glance" (the pass marks come from `EXAM_PARTS`) |
+| `noticeTitle`, `notice`, `noticeLink` | the notice under the hero; `noticeLink` is `Label \| /url/` |
+| `steps`, `stepsLink` | `Title \| text` lines: the steps to a B licence, and the link to the full guide |
+| `news` | `YYYY-MM-DD \| text \| /url/` lines, newest first |
+
+The section headings, the app band and its numbers are in `templates/home.js`. The app band
+repeats on the three home pages (`data-shared`). The app's structured data
+(`SoftwareApplication`) is on `/sovellus/`, and the Finnish home page carries the `WebSite` node.
+The site's CSP allows no inline `style` attributes, so the pass-mark bars are SVG.
 
 ### Driving test providers from 2027
 
@@ -232,6 +275,9 @@ Review in January 2027:
 - [ ] The country lists on Traficom's page about exchanging a foreign licence, against the
       examples on `/en/exchange-foreign-driving-licence-finland/`
 - [ ] `data/service-points-2027.json` against Traficom's list
+- [ ] The home pages' front matter (`content/pages/index.md`, `content/sv/index.md`,
+      `content/en/index.md`): the test fee in `facts`, the 4.1.2027 notice (once the service
+      points are open) and the `news` entries
 
 ## Store links and campaign names
 

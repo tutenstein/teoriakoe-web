@@ -1,34 +1,51 @@
 ---
-title: 'Finnish driving theory test app: practise in English'
-description: Practise for the Finnish driving theory test in English with a mock exam in the official format, 989 practice tasks and all 373 Finnish road signs.
-h1: Practise for the Finnish theory test in English
-lead: Teoriakoe FI has a mock exam in the official three-part format, 989 practice tasks with traffic images and all 373 Finnish road signs. Switch between English, Finnish and Swedish whenever you like.
 layout: home
+title: 'Finnish driving theory test and licence, in English'
+description: 'The Finnish category B theory test in English: format, pass marks, languages and booking from 2027, plus licence steps, licence exchange and road signs.'
+h1: The Finnish theory test and driving licence, explained in English
+eyebrow: Guide in English · checked in December 2026
+lead: How the category B theory test works, how booking changes in 2027, and how to get a Finnish licence or exchange a foreign one, all checked against Traficom's instructions.
 fi: /
 updated: 2026-12-11
+quick:
+  - Pass marks | /en/finnish-theory-test/#the-test-at-a-glance
+  - Test languages | /en/finnish-theory-test/#which-language-you-can-take-it-in
+  - Booking in 2027 | /en/finnish-theory-test/#booking-from-january-2027
+  - Licence exchange | /en/exchange-foreign-driving-licence-finland/
+  - Road signs | /en/finnish-road-signs/
+facts:
+  - 70 | questions in three parts
+  - 30 min | to answer
+  - 46 € | test fee (2026)
+  - 1 year | a pass stays valid
+noticeTitle: New service points from 4 January 2027.
+notice: Three companies run them in 43 municipalities, and you book directly with them.
+noticeLink: Test locations (in Finnish) | /teoriakoe/varaaminen/
+steps:
+  - Driving licence permit | Apply from the age of 16. A permit for a first licence is valid for three years.
+  - Driving instruction | EAS training for first-licence candidates, at least ten driving lessons and risk recognition training.
+  - Theory test | 70 questions in 30 minutes. A pass stays valid for one year.
+  - Driving test | 60 minutes in three parts. The licence arrives by post in about two weeks.
+stepsLink: Full guide | /en/driving-licence-in-finland/
+news:
+  - 2027-01-04 | The new service points open at 12 noon, and the theory test becomes a supervised group session. | /en/finnish-theory-test/#booking-from-january-2027
+  - 2026-12-31 | Exemptions granted earlier for interpreting in the test are valid until this date at the latest. | /en/finnish-theory-test/#which-language-you-can-take-it-in
+  - 2026-12-01 | Appointments for early 2027 became bookable directly with the service providers. | /en/finnish-theory-test/#booking-from-january-2027
 ---
 
-## Who the app is for
-
-Teoriakoe FI is for anyone preparing for the category B theory test in Finland: learners at a driving school or practising with a driving instruction permit holder, people getting ready for a retake, and newcomers who would rather study in English than in Finnish.
-
-According to Traficom, the theory test can be taken in Finnish, Swedish or English, so practising in English makes sense if that is the language you will choose on the test day. If you plan to take the test in Finnish, open the original Finnish text of a translated question and learn the terms as you go.
-
-## How the practice matches the real test
-
-The category B theory test has 70 questions in three parts and lasts 30 minutes. Each part has its own pass mark, so a strong result in one part cannot make up for a weak one in another. The mock exam in the app uses the same structure under one clock: 15 multiple-choice questions, 50 questions about traffic situation images and 5 risk identification questions. The test itself, the test languages and booking from 2027 are explained on the page [The Finnish theory test in English](/en/finnish-theory-test/).
-
-The app works offline and needs no account, and your progress stays on your phone.
-
 ## Frequently asked questions
-
-### Is Teoriakoe FI free?
-
-Downloading the app is free. The free version has all road signs, the theory summaries, practice on the basic traffic rules, one quick quiz a day (up to three more with short ads), a 10-card flashcard deck and five Play & Learn situations a day. From version 1.10.0 the first mock exam is free too. Premium is optional, and you can see the options and the price in the app.
 
 ### Can I take the Finnish theory test in English?
 
 Yes. Traficom names Finnish, Swedish and English as the languages of the test. If your first language is another one and you do not have good skills in any of these three, you may take an oral test, where the examiner can read the questions aloud and a qualified interpreter can help you.
+
+### Is there an app for practising in English?
+
+Yes. Teoriakoe FI has a mock exam in the official three-part format, 989 practice tasks with traffic images and all 373 Finnish road signs. You can switch between English, Finnish and Swedish at any time, and a translated question can also show its original Finnish text.
+
+### Is Teoriakoe FI free?
+
+Downloading the app is free. The free version has all road signs, the theory summaries, practice on the basic traffic rules, one quick quiz a day (up to three more with short ads), a 10-card flashcard deck and five Play & Learn situations a day. From version 1.10.0 the first mock exam is free too. Premium is optional, and you can see the options and the price in the app.
 
 ### Are the practice questions the same as in the real test?
 

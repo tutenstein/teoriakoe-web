@@ -268,9 +268,10 @@ export function topicList(ctx) {
   const items = ctx.theoryTopics
     .map((t) => {
       // A topic with an article links to it; the whole card is the link (CSS).
+      // The id lets the home page link to a topic that has no article yet.
       const article = ctx.topicArticles.get(t.id);
       const title = article ? `<a href="${article.url}">${esc(t.fi)}</a>` : esc(t.fi);
-      return `<li class="card"><h3>${title}</h3><p>${esc(TOPIC_SCOPE[t.id] || '')}</p></li>`;
+      return `<li class="card" id="aihe-${t.id}"><h3>${title}</h3><p>${esc(TOPIC_SCOPE[t.id] || '')}</p></li>`;
     })
     .join('');
   return `<ul class="features topics">${items}</ul>`;
@@ -299,4 +300,51 @@ ${rows}
 <p class="calc-total" data-calc-total aria-live="polite">Kirjoita jokaiseen osioon, montako oikeaa vastausta sait.</p>
 <noscript><p>Laskuri toimii selaimessa ja tarvitsee JavaScriptin. Osioiden rajat näet yllä olevasta taulukosta.</p></noscript>
 </div>`;
+}
+
+// Stroke icons (24 × 24, currentColor), inline so they need no requests.
+const svgIcon = (d, size = 22) =>
+  `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+export const ICON_SEARCH = svgIcon('M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-3.5-3.5', 22);
+export const ICON_CHECK = svgIcon('M5 12.5l4.5 4.5L19 7.5', 20);
+export const ICON_CALENDAR = svgIcon('M6 5h12a2.5 2.5 0 0 1 2.5 2.5v10A2.5 2.5 0 0 1 18 20H6a2.5 2.5 0 0 1-2.5-2.5v-10A2.5 2.5 0 0 1 6 5zM3.5 10h17M8 3v4M16 3v4', 24);
+export const ICON_QUIZ = svgIcon('M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2', 24);
+export const ICON_CALC = svgIcon('M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01', 24);
+
+// One icon per theory topic (data/theory-topics.json ids).
+const TOPIC_ICONS = {
+  rules: 'M5 4.5h11a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11M9 8.5h6',
+  priority: 'M4 5h16l-8 14z',
+  speed: 'M4 17a8 8 0 1 1 16 0M12 17l4-5',
+  markings: 'M6 3v18M18 3v18M12 4v3M12 10.5v3M12 17v3',
+  signals: 'M9 2.5h6a1.5 1.5 0 0 1 1.5 1.5v16a1.5 1.5 0 0 1-1.5 1.5H9A1.5 1.5 0 0 1 7.5 20V4A1.5 1.5 0 0 1 9 2.5zM12 7h.01M12 12h.01M12 17h.01',
+  overtaking: 'M8 21V9M5 12l3-3 3 3M16 3v12M13 12l3 3 3-3',
+  parking: 'M5 4h14v16H5zM10 16V8h3a2.5 2.5 0 0 1 0 5h-3',
+  motorway: 'M4 21L9 3M20 21L15 3M12 5v2.5M12 10.5v3M12 16.5v3',
+  vulnerable: 'M12 5.5a1.75 1.75 0 1 0 0-3.5 1.75 1.75 0 0 0 0 3.5zM12 8v6M12 14l-3 7M12 14l3 7M7.5 11h9',
+  winter: 'M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5L12 6l2.5-1.5M9.5 19.5L12 18l2.5 1.5',
+  fitness: 'M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z',
+  vehicle: 'M3.5 16.5v-4l2.2-5.5h12.6l2.2 5.5v4zM3.5 16.5V19H7v-2.5M17 16.5V19h3.5v-2.5M7.5 13h.01M16.5 13h.01',
+  accident: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8v8M8 12h8',
+  eco: 'M5 19C5 10.5 10.5 5 19 5c0 8.5-5.5 14-14 14zM5 19l8.5-8.5'
+};
+
+export function topicIcon(id) {
+  return svgIcon(TOPIC_ICONS[id] || TOPIC_ICONS.rules, 22);
+}
+
+// Site search: a GET form to the search page, so it works without JavaScript;
+// with it, src/js/search.js lists matches while the reader types. `id` keeps
+// the field ids unique when a page has more than one form.
+export function searchForm(ctx, id, { hero = false } = {}) {
+  const T = ui(ctx.lang);
+  return `<form class="site-search${hero ? ' site-search-hero' : ''}" role="search" action="${T.search.href}" method="get">
+<label for="${id}"${hero ? ' class="visually-hidden"' : ''}>${T.search.label}</label>
+<div class="site-search-row">
+<input id="${id}" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="${esc(T.search.placeholder)}" data-site-search data-msg-found="${esc(T.search.found)}" data-msg-one="${esc(T.search.one)}" data-msg-none="${esc(T.search.none)}" aria-describedby="${id}-tila" aria-controls="${id}-tulokset">
+<button class="btn btn-primary" type="submit">${ICON_SEARCH}<span>${T.search.button}</span></button>
+</div>
+<p class="search-status" id="${id}-tila" aria-live="polite"></p>
+<ul class="search-results" id="${id}-tulokset"></ul>
+</form>`;
 }

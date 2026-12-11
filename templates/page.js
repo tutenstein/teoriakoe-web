@@ -1,7 +1,7 @@
 // Markdown-driven pages: articles, legal pages and the sign quiz page, in
 // Finnish (content/pages/), Swedish (content/sv/) and English (content/en/).
 import { esc } from '../scripts/lib/text.js';
-import { adSlot, breadcrumb, cta, notice, ogImage as ogImageFor, sources } from './components.js';
+import { adSlot, breadcrumb, cta, notice, ogImage as ogImageFor, searchForm, sources, storePages } from './components.js';
 import { ui } from './i18n.js';
 import { providerTable, servicePointTables } from './service-points.js';
 
@@ -57,6 +57,7 @@ export function pageRoute(page, ctx) {
         ctx.signData.groups.map((g) => `<option value="${g.id}">${esc(g.id)} ${esc(g.fi)} (${g.signs.length})</option>`).join('')
       ),
     disclaimer: () => notice(T.disclaimer),
+    haku: () => searchForm(ctx, 'haku-sivu'),
     koepaikat: () => servicePointTables(ctx.servicePoints),
     palveluntuottajat: () => providerTable(ctx.servicePoints, T.lang)
   };
@@ -96,6 +97,22 @@ ${sources(data.sources, data.updated, T.lang)}
       publisher: { '@id': `${ctx.config.origin}/#organisaatio` }
     });
   }
+  // The app's own page (front matter `app: true`) describes the app itself.
+  if (data.app === true) {
+    jsonld.push({
+      '@type': 'SoftwareApplication',
+      name: ctx.config.name,
+      description: data.description,
+      applicationCategory: 'EducationalApplication',
+      operatingSystem: 'iOS, Android',
+      inLanguage: ['fi', 'sv', 'en'],
+      url: ctx.config.origin + url,
+      image: ctx.config.origin + ctx.urls.icon512,
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+      sameAs: storePages(ctx.config),
+      publisher: { '@id': `${ctx.config.origin}/#organisaatio` }
+    });
+  }
   return {
     url,
     kind: data.layout || 'article',
@@ -109,7 +126,11 @@ ${sources(data.sources, data.updated, T.lang)}
     updated: data.updated,
     faq: rendered.faq,
     ogType: isArticle ? 'article' : 'website',
-    scripts: [...(data.layout === 'quiz' ? ['quiz'] : []), ...(html.includes('data-calc') ? ['calculator'] : [])],
+    scripts: [
+      ...(data.layout === 'quiz' ? ['quiz'] : []),
+      ...(html.includes('data-calc') ? ['calculator'] : []),
+      ...(html.includes('data-site-search') ? ['search'] : [])
+    ],
     jsonld
   };
 }

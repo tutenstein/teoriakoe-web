@@ -1,32 +1,54 @@
 // Page shell: head, header, footer and the mobile download bar, in the page's
 // language (route.lang; templates/i18n.js).
 import { esc } from '../scripts/lib/text.js';
-import { SIGN_CREDIT_URL, ld, breadcrumbLd, appStoreUrl, playUrl } from './components.js';
+import { SIGN_CREDIT_URL, ld, breadcrumbLd, appStoreUrl, playUrl, ICON_SEARCH } from './components.js';
 import { LANGS, langOf, ui } from './i18n.js';
 
+// Sections in the menu strip under the header bar. Each language lists only
+// pages written in it. On narrow screens the strip scrolls sideways.
 const NAV = {
   fi: [
-    ['/liikennemerkit/', 'Liikennemerkit'],
-    ['/liikennemerkkitesti/', 'Merkkitesti'],
     ['/teoriakoe/', 'Teoriakoe'],
     ['/liikennesaannot/', 'Liikennesäännöt'],
-    ['/sovellus/', 'Sovellus']
+    ['/liikennemerkit/', 'Liikennemerkit'],
+    ['/ajokortti/b-ajokortti/', 'Ajokortti'],
+    ['/liikennemerkkitesti/', 'Merkkitesti']
   ],
   sv: [
-    ['/sv/', 'Appen'],
     ['/sv/teoriprov/', 'Teoriprov'],
     ['/sv/vagmarken/', 'Vägmärken']
   ],
   en: [
-    ['/en/', 'App'],
-    ['/en/driving-licence-in-finland/', 'Driving licence'],
     ['/en/finnish-theory-test/', 'Theory test'],
+    ['/en/driving-licence-in-finland/', 'Driving licence'],
+    ['/en/exchange-foreign-driving-licence-finland/', 'Licence exchange'],
     ['/en/finnish-road-signs/', 'Road signs']
   ]
 };
 
+// Footer columns: [heading, [[url, label, label language if not the page's]]].
+const ABOUT_FI = [
+  ['/tietoa/', 'Tietoa sivustosta'],
+  ['/yhteystiedot/', 'Yhteystiedot'],
+  ['/tietosuoja/', 'Tietosuoja'],
+  ['/kayttoehdot/', 'Käyttöehdot']
+];
 const FOOTER = {
   fi: [
+    ['Teoriakoe', [
+      ['/teoriakoe/', 'Teoriakoe'],
+      ['/teoriakoe/kysymykset/', 'Kysymykset ja pisterajat'],
+      ['/teoriakoe/varaaminen/', 'Koepaikat ja varaaminen 2027'],
+      ['/teoriakoe/hinta/', 'Teoriakokeen hinta'],
+      ['/teoriakoe/hylatty/', 'Teoriakoe hylätty'],
+      ['/teoriakoe/englanniksi/', 'Englanniksi ja ruotsiksi']
+    ]],
+    ['Liikennesäännöt', [
+      ['/liikennesaannot/', 'Kaikki 14 aihetta'],
+      ['/liikennesaannot/vaistamissaannot-ja-risteykset/', 'Väistämissäännöt ja risteykset'],
+      ['/liikennesaannot/pysayttaminen-ja-pysakointi/', 'Pysäyttäminen ja pysäköinti'],
+      ['/liikennesaannot/pihakatu-pyorakatu-ja-kavelykatu/', 'Pihakatu, pyöräkatu ja kävelykatu']
+    ]],
     ['Liikennemerkit', [
       ['/liikennemerkit/', 'Kaikki liikennemerkit'],
       ['/liikennemerkkitesti/', 'Liikennemerkkitesti'],
@@ -35,40 +57,26 @@ const FOOTER = {
       ['/liikennemerkit/maaraysmerkit/', 'Määräysmerkit']
     ]],
     ['Ajokortti', [
-      ['/teoriakoe/', 'Teoriakoe'],
-      ['/teoriakoe/varaaminen/', 'Koepaikat ja varaaminen 2027'],
-      ['/teoriakoe/kysymykset/', 'Teoriakokeen rakenne'],
-      ['/teoriakoe/hinta/', 'Teoriakokeen hinta'],
-      ['/teoriakoe/hylatty/', 'Teoriakoe hylätty'],
-      ['/teoriakoe/englanniksi/', 'Teoriakoe englanniksi ja ruotsiksi'],
-      ['/ajokortti/b-ajokortti/', 'B-ajokortti vaihe vaiheelta']
-    ]],
-    ['Liikennesäännöt', [
-      ['/liikennesaannot/', 'Liikennesäännöt aiheittain'],
-      ['/liikennesaannot/vaistamissaannot-ja-risteykset/', 'Väistämissäännöt ja risteykset'],
-      ['/liikennesaannot/pysayttaminen-ja-pysakointi/', 'Pysäyttäminen ja pysäköinti'],
-      ['/liikennesaannot/pihakatu-pyorakatu-ja-kavelykatu/', 'Pihakatu, pyöräkatu ja kävelykatu']
+      ['/ajokortti/b-ajokortti/', 'B-ajokortti vaihe vaiheelta'],
+      ['/en/driving-licence-in-finland/', 'Driving licence in Finland', 'en'],
+      ['/en/exchange-foreign-driving-licence-finland/', 'Exchanging a foreign licence', 'en']
     ]],
     ['Sovellus', [
       ['/sovellus/', 'Teoriakoe FI -sovellus'],
       ['/sovellus/premium/', 'Premium'],
       ['/tuki/', 'Tuki ja UKK']
     ]],
-    ['Tietoa', [
-      ['/tietoa/', 'Tietoa sivustosta'],
-      ['/yhteystiedot/', 'Yhteystiedot'],
-      ['/tietosuoja/', 'Tietosuoja'],
-      ['/kayttoehdot/', 'Käyttöehdot']
-    ]]
+    ['Tietoa', ABOUT_FI]
   ],
   sv: [
     ['På svenska', [
-      ['/sv/', 'Appen Teoriakoe FI'],
+      ['/sv/', 'Startsida'],
       ['/sv/teoriprov/', 'Teoriprovet'],
-      ['/sv/vagmarken/', 'Vägmärken i Finland']
+      ['/sv/vagmarken/', 'Vägmärken i Finland'],
+      ['/sv/#appen', 'Appen Teoriakoe FI']
     ]],
     ['På finska', [
-      ['/', 'Teoriakoe FI suomeksi', 'fi'],
+      ['/', 'Startsidan på finska'],
       ['/teoriakoe/varaaminen/', 'Provställen från 2027'],
       ['/liikennemerkkitesti/', 'Vägmärkestest']
     ]],
@@ -81,14 +89,15 @@ const FOOTER = {
   ],
   en: [
     ['In English', [
-      ['/en/', 'Teoriakoe FI app'],
+      ['/en/', 'Home'],
+      ['/en/finnish-theory-test/', 'Finnish theory test'],
       ['/en/driving-licence-in-finland/', 'Driving licence in Finland'],
       ['/en/exchange-foreign-driving-licence-finland/', 'Exchanging a foreign licence'],
-      ['/en/finnish-theory-test/', 'Finnish theory test'],
-      ['/en/finnish-road-signs/', 'Finnish road signs']
+      ['/en/finnish-road-signs/', 'Finnish road signs'],
+      ['/en/#app', 'Teoriakoe FI app']
     ]],
     ['In Finnish', [
-      ['/', 'Teoriakoe FI suomeksi', 'fi'],
+      ['/', 'Home page in Finnish'],
       ['/teoriakoe/varaaminen/', 'Test locations from 2027'],
       ['/liikennemerkkitesti/', 'Road sign quiz']
     ]],
@@ -100,6 +109,11 @@ const FOOTER = {
     ]]
   ]
 };
+
+// The site's mark: a road seen from the driver's seat. Colours come from CSS
+// (.brand-mark), so it follows the light and dark themes.
+const BRAND_MARK =
+  '<svg class="brand-mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9"/><path class="road" d="M10.5 25.5L14.6 6.5M21.5 25.5L17.4 6.5"/><path class="lane" d="M16 9.5v3M16 16v4"/></svg>';
 
 // A link to a page in the other language carries hreflang; a label written in
 // the other language carries lang, so screen readers pronounce it right.
@@ -125,7 +139,8 @@ export function layout(route, ctx) {
   const { config, urls } = ctx;
   const T = ui(route.lang);
   const canonical = config.origin + route.url;
-  const exists = (url) => ctx.routes.has(url);
+  // Links may carry an anchor (/sv/#appen); the page itself must exist.
+  const exists = (url) => ctx.routes.has(url.split('#')[0]);
   const navItems = NAV[T.lang]
     .filter(([url]) => exists(url))
     .map(([url, label]) => {
@@ -152,6 +167,10 @@ export function layout(route, ctx) {
           : `<li><a href="${url}" hreflang="${lang}" lang="${lang}">${ui(lang).name}</a></li>`))
         .join('')}</ul></nav>`
     : '';
+  const searchLink = exists(T.search.href)
+    ? `<a class="icon-btn" href="${T.search.href}" aria-label="${T.search.label}">${ICON_SEARCH}</a>`
+    : '';
+  const appLink = exists(T.app.href) ? `<a class="header-app" href="${T.app.href}">${T.app.label}</a>` : '';
 
   const graph = [organization(ctx), ...(route.jsonld || [])];
   if (route.breadcrumbs?.length > 1) graph.push(breadcrumbLd(ctx, route.breadcrumbs));
@@ -166,9 +185,11 @@ export function layout(route, ctx) {
   const scripts = [urls.js.site, ...(route.scripts || []).map((name) => urls.js[name])]
     .map((src) => `<script src="${src}" defer></script>`)
     .join('');
+  // The download bar starts hidden; site.js shows it once the reader is half
+  // way down the page, unless it was closed earlier in the session.
   const sticky = route.stickyCta === false
     ? ''
-    : `<div class="sticky-cta" data-shared>
+    : `<div class="sticky-cta" data-shared hidden>
 <img src="${urls.icon64}" width="36" height="36" alt="">
 <p><strong>Teoriakoe FI</strong><br>${T.sticky.text}</p>
 <a class="btn btn-primary" href="${T.sticky.href}" data-store-auto data-ios="${esc(appStoreUrl(ctx, route.url))}" data-android="${esc(playUrl(ctx, route.url))}" rel="noopener">${T.sticky.button}</a>
@@ -185,15 +206,15 @@ export function layout(route, ctx) {
 ${route.kind === 'notfound' ? '' : `<link rel="canonical" href="${canonical}">`}
 ${robots}${alternates}
 <meta name="apple-itunes-app" content="app-id=${config.appStore.id}">
-<meta name="theme-color" content="#f5f6fb" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151c31" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="${urls.fonts[400]}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${urls.fonts[800]}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${urls.css}">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="${route.ogType || 'website'}">
-<meta property="og:site_name" content="${config.name}">
+<meta property="og:site_name" content="${config.siteName}">
 <meta property="og:locale" content="${T.locale}">
 <meta property="og:title" content="${esc(route.ogTitle || route.title)}">
 <meta property="og:description" content="${esc(route.description)}">
@@ -205,20 +226,19 @@ ${robots}${alternates}
 ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 ${scripts}
 </head>
-<body>
+<body data-search-index="${urls.searchIndex || ''}">
 <a class="skip-link" href="#sisalto">${T.skip}</a>
 <header class="site-header">
-<div class="wrap">
-<a class="brand" href="${T.homeUrl}"><img src="${urls.icon64}" width="32" height="32" alt="">${config.name}</a>
-<a class="menu-toggle" href="#valikko" aria-controls="site-nav" aria-expanded="false"><span class="menu-label">${T.menu}</span></a>
-<nav class="site-nav" id="site-nav" aria-label="${T.mainNav}"><ul>${navItems}</ul></nav>
-${langSwitch ? `<div class="lang-links">${langSwitch}</div>` : ''}
+<div class="wrap header-bar">
+<a class="brand" href="${T.homeUrl}">${BRAND_MARK}<span>${config.siteName}</span></a>
+<div class="header-tools">${searchLink}${langSwitch}${appLink}</div>
 </div>
+<nav class="nav-strip" aria-label="${T.mainNav}"><div class="wrap"><ul>${navItems}</ul></div></nav>
 </header>
 <main id="sisalto" tabindex="-1">
 ${route.body}
 </main>
-<footer class="site-footer" id="valikko">
+<footer class="site-footer">
 <div class="wrap">
 <nav class="footer-nav" aria-label="${T.footerNav}">${footerCols}</nav>
 ${footerLangs}

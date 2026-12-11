@@ -1,40 +1,57 @@
 ---
 layout: home
-title: 'Teoriakoe-harjoittelu: harjoituskoe ja liikennemerkit'
-description: Harjoituskoe virallisen koerakenteen mukaan, 989 tehtävää liikennekuvineen ja kaikki 373 liikennemerkkiä suomeksi, ruotsiksi tai englanniksi.
-h1: Harjoittele ajokortin teoriakokeeseen
-lead: Teoriakoe FI kokoaa liikennemerkit, liikennesäännöt, harjoitustehtävät liikennekuvineen ja täyden harjoituskokeen samaan sovellukseen. Opiskele suomeksi, ruotsiksi tai englanniksi, myös ilman verkkoyhteyttä.
+title: 'Teoriakoe ja liikennesäännöt – ajokortin teoriaopas'
+description: Teoriakokeen rakenne, pisterajat, koepaikat 2027 ja hinnat sekä liikennesäännöt ja kaikki 373 liikennemerkkiä selkeästi ja lähteineen.
+h1: Ajokortin teoria ja liikennesäännöt selkeästi
+eyebrow: Ajokortin teoriaopas · tiedot tarkistettu joulukuussa 2026
+lead: Teoriakokeen rakenne, koepaikat ja hinnat sekä liikennesäännöt pykälineen. Tiedot tarkistetaan Traficomin ja Finlexin lähteistä.
 updated: 2026-12-11
+quick:
+  - Pisterajat | /teoriakoe/kysymykset/#montako-virhetta-teoriakokeessa-saa-olla
+  - Koepaikat 2027 | /teoriakoe/varaaminen/
+  - Väistämissäännöt | /liikennesaannot/vaistamissaannot-ja-risteykset/
+  - Pysäköinti | /liikennesaannot/pysayttaminen-ja-pysakointi/
+  - Liikennemerkit | /liikennemerkit/
+  - Teoriakoe englanniksi | /teoriakoe/englanniksi/
+facts:
+  - 70 | kysymystä kolmessa osiossa
+  - 30 min | vastausaikaa
+  - 46 € | kokeen hinta (2026)
+  - 1 vuosi | hyväksytty koe voimassa
+noticeTitle: Uudet koepaikat 4.1.2027 alkaen.
+notice: Palvelupisteitä ylläpitää kolme yritystä 43 paikkakunnalla, ja aika varataan suoraan niiltä.
+noticeLink: Katso oman kuntasi koepaikka | /teoriakoe/varaaminen/
+steps:
+  - Ajokorttilupa | Hae lupaa aikaisintaan 16-vuotiaana. Ensimmäisen ajokortin lupa on voimassa kolme vuotta.
+  - Kuljettajaopetus | Ensimmäisen ajokortin suorittajan koulutus, vähintään kymmenen ajotuntia ja riskientunnistamiskoulutus.
+  - Teoriakoe | 70 kysymystä ja 30 minuuttia. Hyväksytty koe on voimassa vuoden.
+  - Ajokoe | 60 minuuttia ja kolme osaa. Ajokortti tulee postissa noin kahdessa viikossa.
+stepsLink: Koko opas | /ajokortti/b-ajokortti/
+news:
+  - 2027-01-04 | Uudet palvelupisteet avautuvat klo 12, ja kokeet järjestää kolme palveluntuottajaa. | /teoriakoe/varaaminen/
+  - 2026-12-31 | Aiemmin myönnetyt tulkkauksen poikkeusluvat ovat voimassa enintään tähän päivään. | /teoriakoe/englanniksi/
+  - 2026-12-01 | Alkuvuoden 2027 koeajat tulivat varattaviksi suoraan palveluntuottajilta. | /teoriakoe/varaaminen/
+  - 2026-10-01 | Riskientunnistamiskoulutus laajeni kahdeksasta tunnista kahteentoista. | /ajokortti/b-ajokortti/
 ---
-
-## Kenelle sovellus sopii
-
-Teoriakoe FI on tehty kaikille, jotka suorittavat B-ajokorttia Suomessa. Siitä on erityistä hyötyä, jos opettelet suomalaisia liikennesääntöjä toisella kielellä: voit lukea tehtävän englanniksi tai ruotsiksi ja verrata sitä samalla alkuperäiseen suomenkieliseen tekstiin.
-
-Sovellus ei korvaa autokoulun tai opetusluvan opetusta. Sillä kerrataan teoriaa ja harjoitellaan tehtävätyyppejä omaan tahtiin, vaikka bussissa tai kahvitauolla. Käyttäjätiliä ei tarvita, ja edistymisesi pysyy omassa puhelimessasi.
 
 ## Usein kysytyt kysymykset
 
-### Onko Teoriakoe FI ilmainen?
+### Montako virhettä teoriakokeessa saa tehdä?
 
-Sovelluksen lataaminen on ilmaista. Ilmaisversiossa ovat kaikki liikennemerkit, teorian tiivistelmät, perussääntöjen harjoittelu, yksi pikatesti päivässä (lyhyillä mainoksilla jopa kolme lisää), 10 kortin harjoituspakka ja viisi Pelaa ja opi -tilannetta päivässä. Versiosta 1.10.0 alkaen myös ensimmäinen harjoituskoe on ilmainen. Premium on vapaaehtoinen, ja sen vaihtoehdot ja hinnan näet sovelluksessa.
+Monivalintakysymyksissä saa olla enintään neljä virhettä, kuvakysymyksissä seitsemän ja riskientunnistamisen kysymyksissä yksi. Osiot arvioidaan erikseen, joten jo yhden osion jääminen alle rajan hylkää koko kokeen. Tarkemmin asiasta kerrotaan sivulla [teoriakokeen kysymykset ja rakenne](/teoriakoe/kysymykset/).
 
-### Mitä Premium sisältää?
+### Millä kielillä teoriakokeen voi tehdä?
 
-Premium avaa kaikki harjoituskokeet ja harjoitustehtävät, harjoittelun aiheittain ja merkkiryhmittäin, heikot kohdat, koko Pelaa ja opi -kaupungin ja tarkan edistymisen seurannan, eikä siinä ole mainoksia. Sovelluksen versiosta riippuen Premiumin saa tilauksena tai kertamaksulla. Tilaus uusiutuu automaattisesti, kunnes perut sen App Storen tai Google Playn tililläsi. Kertamaksu ei uusiudu.
+Koekielet ovat suomi, ruotsi ja englanti. Jos mikään niistä ei ole vahva kielesi, sivulta [Teoriakoe englanniksi ja ruotsiksi](/teoriakoe/englanniksi/) näet, milloin kokeen voi tehdä suullisena ja tulkin avulla.
 
-### Ovatko harjoituskysymykset samoja kuin oikeassa teoriakokeessa?
+### Mistä teoriakokeen voi varata vuonna 2027?
 
-Eivät. Sovelluksen tehtävät ovat teoriakokeen tyylisiä harjoituskysymyksiä, mutta ne eivät ole varsinaisen kokeen kysymyksiä. Harjoituskoe noudattaa koerakennetta, jossa on kolme osiota, 70 tehtävää ja yhteinen 30 minuutin aika. Kokeen ajantasaiset tiedot kannattaa aina tarkistaa [Traficomin kuljettajantutkintosivulta](https://traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto).
+Aika varataan suoraan siltä yritykseltä, joka järjestää kokeen valitsemallasi paikkakunnalla, joko verkossa tai puhelimitse. Traficomin asiakaspalvelu ei varaa aikoja. Paikkakunnat ja yritykset on koottu sivulle [koepaikat ja varaaminen 2027](/teoriakoe/varaaminen/).
 
-### Toimiiko sovellus ilman verkkoyhteyttä?
+### Kuinka kauan hyväksytty teoriakoe on voimassa?
 
-Toimii. Liikennemerkit, tehtävät ja kuvat on tallennettu sovellukseen. Verkkoyhteyttä tarvitaan vain Premiumin ostamiseen ja mainosten lataamiseen.
+Hyväksytty teoriakoe on voimassa vuoden, ja ajokoe on suoritettava sinä aikana. Muuten teoriakoe tehdään uudelleen.
 
-### Millä kielillä sovellusta voi käyttää?
+### Onko teoria-koe.fi viranomaisen sivusto?
 
-Suomeksi, ruotsiksi ja englanniksi. Kielen voi vaihtaa milloin tahansa, ja käännetyissä tehtävissä näkyy myös alkuperäinen suomenkielinen teksti.
-
-### Kerääkö sovellus tietoja minusta?
-
-Sovelluksessa ei ole käyttäjätiliä eikä analytiikkaa, ja edistymisesi pysyy laitteessa. Ilmaisversion mainokset tarjoaa Google AdMob, ja niitä kohdennetaan vain, jos annat siihen suostumuksen.
+Ei ole. teoria-koe.fi on itsenäinen sivusto, jonka tiedot on koottu Traficomin ja Finlexin julkisista lähteistä. Sivujen lopussa näet lähteet ja päivityspäivän, ja ajantasaiset tiedot kannattaa aina tarkistaa lähteestä.

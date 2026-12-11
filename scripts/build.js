@@ -335,10 +335,12 @@ async function main() {
   }
   for (const route of routes) route.lang = langOf(route.url);
 
+  // Search index: [shown title, URL, more words to match]. Pages match on their
+  // description too, signs on their Swedish and English names.
   const searchIndex = routes
     .filter((r) => !r.noindex && r.kind !== 'sign')
-    .map((r) => [r.title.replace(/ \| Teoriakoe FI$/, ''), r.url])
-    .concat(signData.signs.map((s) => [`${s.code} ${s.nameFi}`, s.url]));
+    .map((r) => [r.title.replace(/ [|–] (Teoriakoe FI|teoria-koe\.fi)$/, ''), r.url, r.description || ''])
+    .concat(signData.signs.map((s) => [`${s.code} ${s.nameFi}`, s.url, `${s.nameSv || ''} ${s.nameEn || ''}`]));
   urls.searchIndex = await assets.json('search-index', searchIndex);
   // The 404 page needs the index URL, which only exists now.
   routes[routes.length - 1] = notFoundRoute(ctx);
