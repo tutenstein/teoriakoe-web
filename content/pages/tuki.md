@@ -1,10 +1,10 @@
 ---
 title: Tuki ja usein kysytyt kysymykset | Teoriakoe FI
-description: Teoriakoe FI -sovelluksen tuki: kielen vaihto, edistymisen nollaus, tilauksen hallinta, virheiden ilmoittaminen ja yhteystiedot.
+description: Teoriakoe FI -sovelluksen tuki: kielen vaihto, edistymisen nollaus, Premium ja tilauksen hallinta, virheiden ilmoittaminen ja yhteystiedot.
 h1: Tuki
 crumb: Tuki
 lead: Ohjeita Teoriakoe FI -sovelluksen käyttöön. Jos et löydä vastausta, lähetä sähköpostia – vastaamme suomeksi, ruotsiksi tai englanniksi.
-updated: 2026-12-08
+updated: 2026-12-11
 layout: plain
 cta: false
 ---
@@ -39,9 +39,9 @@ Avaa Asetukset ja valitse Nollaa edistyminen. Toiminto poistaa pysyvästi opitut
 
 Sovelluksessa ei ole käyttäjätiliä eikä pilvisynkronointia. Edistyminen voi siirtyä mukana, jos palautat puhelimen laitteen varmuuskopiosta, mutta sen hoitaa puhelimen käyttöjärjestelmä, eikä sitä voida taata.
 
-### Miten hallitsen Premium-tilausta?
+### Miten hallitsen Premiumia?
 
-Asetusten Premium-kohdassa ovat Hallitse tilausta ja Palauta ostokset. Tilauksen voi perua myös suoraan App Storen tai Google Playn tililläsi. Tarkemmat ohjeet ovat [Premium-sivulla](/sovellus/premium/).
+Asetusten Premium-kohdassa on Palauta ostokset ja tilaajille myös Hallitse tilausta. Tilauksen voi perua myös suoraan App Storen tai Google Playn tililläsi. Kertamaksulla ostettu Premium ei uusiudu, joten sitä ei tarvitse perua. Tarkemmat ohjeet ovat [Premium-sivulla](/sovellus/premium/).
 
 ### Ovatko sovelluksen kysymykset oikean teoriakokeen kysymyksiä?
 

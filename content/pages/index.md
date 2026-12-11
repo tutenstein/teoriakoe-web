@@ -4,7 +4,7 @@ title: 'Teoriakoe-harjoittelu: harjoituskoe ja liikennemerkit'
 description: Harjoituskoe virallisen koerakenteen mukaan, 989 tehtävää liikennekuvineen ja kaikki 373 liikennemerkkiä suomeksi, ruotsiksi tai englanniksi.
 h1: Harjoittele ajokortin teoriakokeeseen
 lead: Teoriakoe FI kokoaa liikennemerkit, liikennesäännöt, harjoitustehtävät liikennekuvineen ja täyden harjoituskokeen samaan sovellukseen. Opiskele suomeksi, ruotsiksi tai englanniksi, myös ilman verkkoyhteyttä.
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 
 ## Kenelle sovellus sopii
@@ -17,11 +17,11 @@ Sovellus ei korvaa autokoulun tai opetusluvan opetusta. Sillä kerrataan teoriaa
 
 ### Onko Teoriakoe FI ilmainen?
 
-Sovelluksen lataaminen on ilmaista. Ilmaisversiossa ovat kaikki liikennemerkit, teorian tiivistelmät, perussääntöjen harjoittelu, yksi pikatesti päivässä (lyhyillä mainoksilla jopa kolme lisää), 10 kortin harjoituspakka ja viisi Pelaa ja opi -tilannetta päivässä. Premium on vapaaehtoinen tilaus, jonka vaihtoehdot ja hinnan näet sovelluksessa.
+Sovelluksen lataaminen on ilmaista. Ilmaisversiossa ovat kaikki liikennemerkit, teorian tiivistelmät, perussääntöjen harjoittelu, yksi pikatesti päivässä (lyhyillä mainoksilla jopa kolme lisää), 10 kortin harjoituspakka ja viisi Pelaa ja opi -tilannetta päivässä. Versiosta 1.10.0 alkaen myös ensimmäinen harjoituskoe on ilmainen. Premium on vapaaehtoinen, ja sen vaihtoehdot ja hinnan näet sovelluksessa.
 
 ### Mitä Premium sisältää?
 
-Premium avaa harjoituskokeen, kaikki harjoitustehtävät, harjoittelun aiheittain ja merkkiryhmittäin, heikot kohdat, koko Pelaa ja opi -kaupungin ja tarkan edistymisen seurannan. Premiumissa ei ole mainoksia. Tilaus uusiutuu automaattisesti, kunnes perut sen App Storen tai Google Playn tililläsi.
+Premium avaa kaikki harjoituskokeet ja harjoitustehtävät, harjoittelun aiheittain ja merkkiryhmittäin, heikot kohdat, koko Pelaa ja opi -kaupungin ja tarkan edistymisen seurannan, eikä siinä ole mainoksia. Sovelluksen versiosta riippuen Premiumin saa tilauksena tai kertamaksulla. Tilaus uusiutuu automaattisesti, kunnes perut sen App Storen tai Google Playn tililläsi. Kertamaksu ei uusiudu.
 
 ### Ovatko harjoituskysymykset samoja kuin oikeassa teoriakokeessa?
 

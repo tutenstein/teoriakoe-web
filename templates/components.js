@@ -164,14 +164,15 @@ export function screenshots(ctx) {
 }
 
 // Free vs Premium, worded after the store listing. Prices and plan types are
-// never shown (README).
+// never shown (README). The first mock exam is free from app version 1.10.0;
+// earlier versions stay in use for a while, so the row names the version.
 const COMPARE = {
   fi: {
     caption: 'Ilmaisversion ja Premiumin sisältö',
     head: ['Ominaisuus', 'Ilmainen', 'Premium'],
     yes: 'sisältyy',
     no: 'ei sisälly',
-    renews: 'Tilaus uusiutuu automaattisesti, kunnes perut sen App Storen tai Google Playn tililläsi.',
+    renews: 'Tilaus uusiutuu automaattisesti, kunnes perut sen App Storen tai Google Playn tililläsi. Kertamaksulla ostettu Premium ei uusiudu.',
     rows: [
       ['Kaikki 373 liikennemerkkiä ja merkkihaku', 'yes', 'yes'],
       ['Teorian tiivistelmät, 14 aihetta', 'yes', 'yes'],
@@ -179,7 +180,7 @@ const COMPARE = {
       ['Pikatesti (10 kysymystä)', '1 päivässä, lyhyillä mainoksilla jopa 3 lisää', 'yes'],
       ['Harjoituspakka', '10 korttia', 'yes'],
       ['Pelaa ja opi', '5 tilannetta päivässä, mainoksella 5 lisää', 'Koko kaupunki, 140 tilannetta'],
-      ['Harjoituskoe (70 tehtävää, 30 min)', 'no', 'yes'],
+      ['Harjoituskoe (70 tehtävää, 30 min)', 'Ensimmäinen ilmaiseksi versiosta 1.10.0 alkaen', 'yes'],
       ['Kaikki 989 harjoitustehtävää', 'no', 'yes'],
       ['Harjoittelu aiheittain ja merkkiryhmittäin', 'no', 'yes'],
       ['Heikot kohdat', 'no', 'yes'],
@@ -192,7 +193,7 @@ const COMPARE = {
     head: ['Funktion', 'Gratis', 'Premium'],
     yes: 'ingår',
     no: 'ingår inte',
-    renews: 'Prenumerationen förnyas automatiskt tills du säger upp den i ditt konto i App Store eller Google Play.',
+    renews: 'En prenumeration förnyas automatiskt tills du säger upp den i ditt konto i App Store eller Google Play. Premium som köpts med en engångsbetalning förnyas inte.',
     rows: [
       ['Alla 373 vägmärken och märkessökning', 'yes', 'yes'],
       ['Teorisammanfattningar, 14 avsnitt', 'yes', 'yes'],
@@ -200,7 +201,7 @@ const COMPARE = {
       ['Snabbtest (10 frågor)', '1 om dagen, upp till 3 till med korta annonser', 'yes'],
       ['Kortlek', '10 kort', 'yes'],
       ['Spela och lär', '5 situationer om dagen, 5 till med en annons', 'Hela staden, 140 situationer'],
-      ['Provtest (70 uppgifter, 30 min)', 'no', 'yes'],
+      ['Provtest (70 uppgifter, 30 min)', 'Det första gratis från version 1.10.0', 'yes'],
       ['Alla 989 övningsuppgifter', 'no', 'yes'],
       ['Övning per ämne och märkesgrupp', 'no', 'yes'],
       ['Svaga punkter', 'no', 'yes'],
@@ -213,7 +214,7 @@ const COMPARE = {
     head: ['Feature', 'Free', 'Premium'],
     yes: 'included',
     no: 'not included',
-    renews: 'The subscription renews automatically until you cancel it in your App Store or Google Play account.',
+    renews: 'A subscription renews automatically until you cancel it in your App Store or Google Play account. Premium bought with a one-time payment does not renew.',
     rows: [
       ['All 373 road signs and sign search', 'yes', 'yes'],
       ['Theory summaries, 14 topics', 'yes', 'yes'],
@@ -221,7 +222,7 @@ const COMPARE = {
       ['Quick quiz (10 questions)', '1 a day, up to 3 more with short ads', 'yes'],
       ['Flashcard deck', '10 cards', 'yes'],
       ['Play & Learn', '5 situations a day, 5 more with an ad', 'The whole city, 140 situations'],
-      ['Mock exam (70 tasks, 30 min)', 'no', 'yes'],
+      ['Mock exam (70 tasks, 30 min)', 'The first one free from version 1.10.0', 'yes'],
       ['All 989 practice tasks', 'no', 'yes'],
       ['Practice by topic and sign group', 'no', 'yes'],
       ['Weak spots', 'no', 'yes'],

@@ -14,7 +14,7 @@ const TEXT = {
     screensTitle: 'Kuvia sovelluksesta',
     premiumTitle: 'Ilmainen ja Premium',
     premiumId: 'ilmainen-ja-premium',
-    premiumText: 'Sovelluksen lataaminen on ilmaista, ja ilmaisversiossa pääset harjoittelemaan heti. Premium avaa harjoituskokeen ja kaikki tehtävät.',
+    premiumText: 'Sovelluksen lataaminen on ilmaista, ja ilmaisversiossa pääset harjoittelemaan heti. Premium avaa kaikki harjoituskokeet ja tehtävät.',
     linksTitle: 'Opiskele myös täällä',
     features: [
       ['Harjoituskoe', '70 tehtävää kolmessa osiossa ja yhteinen 30 minuutin aika koerakenteen mukaisesti. Jokainen osio hyväksytään tai hylätään erikseen, ja lopuksi käyt vastaukset läpi.'],
@@ -42,7 +42,7 @@ const TEXT = {
     screensTitle: 'Bilder från appen',
     premiumTitle: 'Gratis och Premium',
     premiumId: 'gratis-och-premium',
-    premiumText: 'Det är gratis att ladda ned appen, och med gratisversionen kan du börja öva direkt. Premium låser upp provtestet och alla övningsuppgifter.',
+    premiumText: 'Det är gratis att ladda ned appen, och med gratisversionen kan du börja öva direkt. Premium låser upp alla provtest och övningsuppgifter.',
     linksTitle: 'Mer på svenska',
     features: [
       ['Provtest', '70 uppgifter i tre delar med en gemensam tid på 30 minuter, enligt den officiella provstrukturen. Varje del godkänns eller underkänns för sig, och efteråt kan du gå igenom alla svar.'],
@@ -67,7 +67,7 @@ const TEXT = {
     screensTitle: 'Screenshots',
     premiumTitle: 'Free and Premium',
     premiumId: 'free-and-premium',
-    premiumText: 'Downloading the app is free, and the free version lets you start practising straight away. Premium unlocks the mock exam and every practice task.',
+    premiumText: 'Downloading the app is free, and the free version lets you start practising straight away. Premium unlocks every mock exam and practice task.',
     linksTitle: 'More in English',
     features: [
       ['Mock exam', '70 tasks in three parts under one 30-minute clock, following the official test structure. Each part is passed or failed on its own, and you can go through every answer afterwards.'],

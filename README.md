@@ -16,7 +16,7 @@ The site is in Finnish, with Swedish pages under `/sv/` and English pages under 
 | Publisher / data controller | Salih Enes Metin, as already named in the app's published privacy policy (`publisher` in `site.config.js`) |
 | App Store link | Plain store link. **TODO** – once the owner creates a campaign link in App Store Connect, put its `pt` value into `appStore.providerToken`; every App Store link then carries `ct=web-<campaign>` (see "Store links and campaign names"). |
 | Video | None yet (8.12.2026). The unlisted YouTube id goes to `youtubeId`; `null` hides the video block. |
-| Premium wording | No plan types and no prices: plans may change and prices differ by store and currency. The one Premium sentence is `premiumNote`; `npm run check` fails when page text names a plan type. |
+| Premium wording | No plan types and no prices: plans may change and prices differ by store and currency. The one Premium sentence is `premiumNote`; `npm run check` fails when page text names a plan type. Pages may say that a subscription renews and a one-time payment does not, and that the first mock exam is free from app version 1.10.0 (earlier versions stay in use for a while). |
 | Swedish | Stage 2, as its first job |
 
 All of these live in [`site.config.js`](site.config.js).

@@ -9,7 +9,7 @@ published: 2026-12-08
 updated: 2026-12-08
 disclaimer: true
 ctaTitle: Öva på provets upplägg på svenska
-ctaText: Appen Teoriakoe FI har ett provtest med samma tre delar och samma tid på 30 minuter, plus 989 övningsuppgifter. Det är gratis att ladda ned appen, och provtestet ingår i Premium.
+ctaText: Appen Teoriakoe FI har ett provtest med samma tre delar och samma tid på 30 minuter, plus 989 övningsuppgifter. Det är gratis att ladda ned appen. Premium låser upp alla provtest, och från version 1.10.0 är det första gratis.
 sources:
   - 'Traficom: Förarexamen (kontrollerad 8.12.2026) | https://www.traficom.fi/sv/bilister/korkort/forarexamen'
   - 'Traficom: Att skaffa körkort för personbil | https://www.traficom.fi/sv/bilister/korkort/att-skaffa-korkort-personbil'

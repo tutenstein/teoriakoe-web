@@ -8,7 +8,7 @@ published: 2026-12-08
 updated: 2026-12-08
 disclaimer: true
 ctaTitle: Harjoittele ennen koeaikaa
-ctaText: Teoriakoe FI -sovelluksessa on harjoituskoe koerakenteen mukaan (Premium) ja ilmainen pikatesti joka päivä. Lataaminen on ilmaista.
+ctaText: Teoriakoe FI -sovelluksessa on harjoituskoe koerakenteen mukaan ja ilmainen pikatesti joka päivä. Lataaminen on ilmaista, ja Premium avaa kaikki harjoituskokeet.
 sources:
   - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiointipaikat (tarkistettu 8.12.2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat'
   - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelut uudistuvat – vinkkejä asiointiin (4.12.2026) | https://www.traficom.fi/fi/uutiset/tieliikenteen-tutkinto-ja-lupapalvelut-uudistuvat-vinkkeja-asiointiin'

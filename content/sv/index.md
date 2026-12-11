@@ -5,7 +5,7 @@ h1: Öva inför teoriprovet på svenska
 lead: Teoriakoe FI har ett provtest i den officiella tredelade strukturen, 989 övningsuppgifter med trafikbilder och alla 373 vägmärken i Finland. Du kan byta mellan svenska, finska och engelska när du vill.
 layout: home
 fi: /
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 
 ## För vem appen är gjord
@@ -24,7 +24,7 @@ Appen fungerar också utan nätanslutning och kräver inget konto, och dina fram
 
 ### Är Teoriakoe FI gratis?
 
-Det är gratis att ladda ned appen. Gratisversionen har alla vägmärken, teorisammanfattningarna, övning på de grundläggande trafikreglerna, ett snabbtest om dagen (upp till tre till med korta annonser), en kortlek med 10 kort och fem situationer i Spela och lär om dagen. Premium är en frivillig prenumeration, och alternativen och priset ser du i appen.
+Det är gratis att ladda ned appen. Gratisversionen har alla vägmärken, teorisammanfattningarna, övning på de grundläggande trafikreglerna, ett snabbtest om dagen (upp till tre till med korta annonser), en kortlek med 10 kort och fem situationer i Spela och lär om dagen. Från version 1.10.0 är också det första provtestet gratis. Premium är frivilligt, och alternativen och priset ser du i appen.
 
 ### Kan jag avlägga teoriprovet på svenska?
 

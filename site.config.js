@@ -24,10 +24,12 @@ export default {
   // utm_source of the Play referrer; campaign names are described in README.
   campaignSource: 'teoria-koe-fi',
   // The one sentence that describes Premium. Plan types and prices are set in
-  // the stores and may change, so the site names neither.
-  premiumNote: 'Premium on vapaaehtoinen tilaus. Vaihtoehdot ja hinta näkyvät sovelluksessa.',
-  premiumNoteSv: 'Premium är en frivillig prenumeration. Alternativen och priset ser du i appen.',
-  premiumNoteEn: 'Premium is an optional subscription. You can see the options and the price in the app.',
+  // the stores and may change, so the site names neither. Premium is sold as a
+  // subscription or, from app version 1.10.0, also with a one-time payment, so
+  // the note does not call it a subscription.
+  premiumNote: 'Premium on vapaaehtoinen. Vaihtoehdot ja hinta näkyvät sovelluksessa.',
+  premiumNoteSv: 'Premium är frivilligt. Alternativen och priset ser du i appen.',
+  premiumNoteEn: 'Premium is optional. You can see the options and the price in the app.',
   // TODO: unlisted YouTube video id for the home page; null hides the video block.
   youtubeId: null,
   // Read-only source for `npm run sync`. Never written to.

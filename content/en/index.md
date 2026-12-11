@@ -5,7 +5,7 @@ h1: Practise for the Finnish theory test in English
 lead: Teoriakoe FI has a mock exam in the official three-part format, 989 practice tasks with traffic images and all 373 Finnish road signs. Switch between English, Finnish and Swedish whenever you like.
 layout: home
 fi: /
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 
 ## Who the app is for
@@ -24,7 +24,7 @@ The app works offline and needs no account, and your progress stays on your phon
 
 ### Is Teoriakoe FI free?
 
-Downloading the app is free. The free version has all road signs, the theory summaries, practice on the basic traffic rules, one quick quiz a day (up to three more with short ads), a 10-card flashcard deck and five Play & Learn situations a day. Premium is an optional subscription, and you can see the options and the price in the app.
+Downloading the app is free. The free version has all road signs, the theory summaries, practice on the basic traffic rules, one quick quiz a day (up to three more with short ads), a 10-card flashcard deck and five Play & Learn situations a day. From version 1.10.0 the first mock exam is free too. Premium is optional, and you can see the options and the price in the app.
 
 ### Can I take the Finnish theory test in English?
 
