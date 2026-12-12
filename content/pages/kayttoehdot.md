@@ -4,7 +4,7 @@ description: Sivuston teoria-koe.fi käyttöehdot: sivuston tarkoitus, tietojen 
 h1: Käyttöehdot
 crumb: Käyttöehdot
 lead: Nämä ehdot koskevat teoria-koe.fi-sivuston käyttöä. Teoriakoe FI -sovelluksen ostoihin sovelletaan lisäksi App Storen ja Google Playn ehtoja.
-updated: 2026-12-08
+updated: 2026-12-11
 layout: plain
 cta: false
 ---
@@ -31,9 +31,9 @@ Liikennemerkkien kuvat ovat peräisin Väyläviraston aineistosta ja niihin peru
 
 Sivustolla on linkkejä muiden palveluiden sivuille. Emme vastaa niiden sisällöstä tai saatavuudesta.
 
-## Sovellus ja tilaukset
+## Sovellus ja Premium
 
-Teoriakoe FI -sovellus ladataan App Storesta tai Google Playsta. Premium-tilauksen ostoon, uusimiseen, peruuttamiseen ja hyvityksiin sovelletaan sovelluskaupan ehtoja. App Storesta ladattuun sovellukseen sovelletaan Applen [vakiolisenssisopimusta (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
+Teoriakoe FI -sovellus ladataan App Storesta tai Google Playsta. Premiumin ostoon, tilauksen uusimiseen ja peruuttamiseen sekä hyvityksiin sovelletaan sovelluskaupan ehtoja. App Storesta ladattuun sovellukseen sovelletaan Applen [vakiolisenssisopimusta (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
 ## Muutokset
 

@@ -28,7 +28,17 @@ export const UI = {
     appStoreAlt: 'Lataa App Storesta',
     playAlt: 'Hanki se Google Playsta',
     appLabel: 'Teoriakoe FI -sovellus',
-    sticky: { text: 'Harjoittele teoriakokeeseen', button: 'Lataa', href: '/#lataa', close: 'Sulje latauspalkki' },
+    sticky: { text: 'Harjoittele teoriakokeeseen', button: 'Lataa', href: '/sovellus/', close: 'Sulje latauspalkki' },
+    app: { label: 'Sovellus', href: '/sovellus/' },
+    search: {
+      href: '/haku/',
+      label: 'Hae sivustolta',
+      placeholder: 'Esim. kärkikolmio, pysäköinti tai C38',
+      button: 'Hae',
+      found: '%n osumaa',
+      one: '1 osuma',
+      none: 'Ei osumia. Kokeile toista sanaa tai merkin tunnusta, esimerkiksi C38.'
+    },
     screensLabel: 'Kuvia sovelluksesta',
     disclaimer:
       'Teoriakoe FI on itsenäinen sovellus. Se ei ole sidoksissa Traficomiin, muihin viranomaisiin eikä kuljettajantutkintoja järjestäviin yrityksiin, eivätkä ne ole hyväksyneet sitä. Harjoituskysymykset eivät ole varsinaisen teoriakokeen kysymyksiä.',
@@ -54,7 +64,17 @@ export const UI = {
     appStoreAlt: 'Hämta i App Store',
     playAlt: 'Ladda ned på Google Play',
     appLabel: 'Appen Teoriakoe FI',
-    sticky: { text: 'Öva inför teoriprovet', button: 'Ladda ned', href: '/sv/#ladda-ned', close: 'Stäng nedladdningsfältet' },
+    sticky: { text: 'Öva inför teoriprovet', button: 'Ladda ned', href: '/sv/#appen', close: 'Stäng nedladdningsfältet' },
+    app: { label: 'Appen', href: '/sv/#appen' },
+    search: {
+      href: '/sv/sok/',
+      label: 'Sök på webbplatsen',
+      placeholder: 't.ex. teoriprov, väjningsplikt eller C38',
+      button: 'Sök',
+      found: '%n träffar',
+      one: '1 träff',
+      none: 'Inga träffar. Pröva ett annat ord eller ett märkes kod, till exempel C38.'
+    },
     screensLabel: 'Bilder från appen',
     disclaimer:
       'Teoriakoe FI är en fristående app. Den är inte knuten till eller godkänd av Traficom, andra myndigheter eller de företag som ordnar förarexamina. Övningsfrågorna är inte frågor från det riktiga teoriprovet.',
@@ -80,7 +100,17 @@ export const UI = {
     appStoreAlt: 'Download on the App Store',
     playAlt: 'Get it on Google Play',
     appLabel: 'Teoriakoe FI app',
-    sticky: { text: 'Practise for the theory test', button: 'Get the app', href: '/en/#download', close: 'Close the download bar' },
+    sticky: { text: 'Practise for the theory test', button: 'Get the app', href: '/en/#app', close: 'Close the download bar' },
+    app: { label: 'App', href: '/en/#app' },
+    search: {
+      href: '/en/search/',
+      label: 'Search the site',
+      placeholder: 'e.g. pass marks, licence exchange or C38',
+      button: 'Search',
+      found: '%n results',
+      one: '1 result',
+      none: 'No results. Try another word or a sign code such as C38.'
+    },
     screensLabel: 'Screenshots of the app',
     disclaimer:
       'Teoriakoe FI is an independent app. It is not affiliated with or endorsed by Traficom, other authorities or the companies that run driving tests. The practice questions are not the actual theory test questions.',

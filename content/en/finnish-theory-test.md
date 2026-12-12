@@ -9,7 +9,7 @@ published: 2026-12-08
 updated: 2026-12-08
 disclaimer: true
 ctaTitle: Practise the test format in English
-ctaText: The Teoriakoe FI app has a mock exam with the same three parts and the same 30-minute limit, plus 989 practice tasks. Downloading it is free, and the mock exam is part of Premium.
+ctaText: The Teoriakoe FI app has a mock exam with the same three parts and the same 30-minute limit, plus 989 practice tasks. Downloading it is free. Premium unlocks every mock exam, and from version 1.10.0 the first one is free.
 sources:
   - 'Traficom: Driving examination (checked 8 December 2026) | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination'
   - 'Traficom: Obtaining a driving licence for a passenger car | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/obtaining-driving-licence-passenger-car'
