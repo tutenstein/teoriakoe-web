@@ -6,8 +6,8 @@ import { minify } from 'html-minifier-terser';
 import config from '../site.config.js';
 import { Assets } from './lib/assets.js';
 import { parseFrontmatter } from './lib/frontmatter.js';
-import { createMarkdown } from './lib/markdown.js';
-import { adSlot, campaignSlug, compareTable, MAX_CAMPAIGN, passCalculator, screenshots, topicList } from '../templates/components.js';
+import { countMinitest, createMarkdown } from './lib/markdown.js';
+import { adSlot, campaignSlug, compareTable, MAX_CAMPAIGN, minitestList, passCalculator, screenshots, signCards, topicList } from '../templates/components.js';
 import { signCodeSlug } from './lib/text.js';
 import { layout } from '../templates/layout.js';
 import { langOf, ui } from '../templates/i18n.js';
@@ -78,7 +78,7 @@ async function buildAssets(assets) {
   for (const weight of [400, 600, 800]) fonts[weight] = await assets.file(`fonts/manrope-${weight}.woff2`);
   const css = await assets.css('css/site.css', { FONT_400: fonts[400], FONT_600: fonts[600], FONT_800: fonts[800] });
   const js = {};
-  const scripts = { site: 'site.js', search: 'search.js', quiz: 'quiz.js', signCheck: 'sign-check.js', calculator: 'calculator.js' };
+  const scripts = { site: 'site.js', search: 'search.js', quiz: 'quiz.js', signCheck: 'sign-check.js', calculator: 'calculator.js', minitest: 'minitest.js' };
   for (const [name, file] of Object.entries(scripts)) {
     js[name] = await assets.js(`js/${file}`);
   }
@@ -245,6 +245,24 @@ async function main() {
     }
   }
 
+  // Pages with a minitest ("## Minitesti"), listed on /harjoittele/ in the
+  // order of the theory topics.
+  const minitests = [];
+  for (const page of pages) {
+    let count;
+    try {
+      count = countMinitest(page.body);
+    } catch (err) {
+      throw new Error(`${page.file}: ${err.message}`);
+    }
+    if (count) minitests.push({ url: page.url, title: page.data.crumb || page.data.h1, count, topic: String(page.data.topic || '') });
+  }
+  const topicOrder = (m) => {
+    const i = theoryTopics.findIndex((t) => t.id === m.topic);
+    return i === -1 ? theoryTopics.length : i;
+  };
+  minitests.sort((a, b) => topicOrder(a) - topicOrder(b));
+
   const campaigns = new Map([['/404.html', 'sivua-ei-loytynyt']]);
   for (const g of signData.groups) campaigns.set(g.url, `ryhma-${g.id.toLowerCase()}`);
   for (const s of signData.signs) campaigns.set(s.url, `merkki-${signCodeSlug(s.code)}`);
@@ -280,17 +298,24 @@ async function main() {
     theoryTopics,
     topicArticles,
     signArticles,
+    minitests,
     campaignFor,
     year: new Date().getFullYear(),
     markdown(body, shortcodes = {}) {
-      return render(body, {
-        ad: () => adSlot('inline'),
-        compare: () => compareTable(this),
-        screens: () => screenshots(this),
-        aiheet: () => topicList(this),
-        laskuri: () => passCalculator(),
-        ...shortcodes
-      });
+      return render(
+        body,
+        {
+          ad: () => adSlot('inline'),
+          compare: () => compareTable(this),
+          screens: () => screenshots(this),
+          aiheet: () => topicList(this),
+          laskuri: () => passCalculator(),
+          merkit: (codes) => signCards(this, codes),
+          minitestit: () => minitestList(this),
+          ...shortcodes
+        },
+        this.lang
+      );
     },
     crumbsFor(url, name) {
       const T = ui(langOf(url));
@@ -312,7 +337,11 @@ async function main() {
   for (const page of pages) {
     const c = ctxFor[langOf(page.url)];
     const layoutName = page.data.layout;
-    routes.push(layoutName === 'home' ? homeRoute(page, c) : layoutName === 'sign-list' ? signListRoute(page, c) : pageRoute(page, c));
+    try {
+      routes.push(layoutName === 'home' ? homeRoute(page, c) : layoutName === 'sign-list' ? signListRoute(page, c) : pageRoute(page, c));
+    } catch (err) {
+      throw new Error(`${page.file}: ${err.message}`);
+    }
   }
   routes.push(hubRoute(ctx, hub));
   for (const group of signData.groups) routes.push(groupRoute(group, ctx, groupContent[group.id]));

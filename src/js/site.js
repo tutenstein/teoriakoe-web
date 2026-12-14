@@ -1,4 +1,18 @@
-// Store links and the mobile download bar.
+// Store links, the table of contents and the mobile download bar.
+(() => {
+  // The table of contents has its own column on wide screens and is open
+  // there; on narrow screens it stays closed above the text.
+  const toc = document.querySelector('.toc details');
+  if (toc) {
+    const wide = matchMedia('(min-width: 1100px)');
+    const sync = () => {
+      toc.open = wide.matches;
+    };
+    sync();
+    wide.addEventListener('change', sync);
+  }
+})();
+
 (() => {
   // Generic download buttons go straight to the visitor's own store.
   const ua = navigator.userAgent;

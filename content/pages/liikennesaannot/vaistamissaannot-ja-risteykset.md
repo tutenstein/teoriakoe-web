@@ -4,26 +4,37 @@ description: Oikealta tulevan väistäminen, etuajo-oikeutettu tie, kärkikolmio
 h1: Väistämissäännöt ja risteykset
 crumb: Väistämissäännöt ja risteykset
 lead: Kuka ajaa ensin? Vastaus ratkeaa tässä järjestyksessä – liikenteenohjaaja, liikennevalot, liikennemerkit ja vasta viimeisenä yleiset väistämissäännöt.
+keyPoints:
+  - Ensin noudatetaan liikenteenohjaajaa, sitten liikennevaloja, liikennemerkkejä ja tiemerkintöjä (8 §).
+  - Kun valot, merkit tai liikenteenohjaaja eivät ratkaise, väistetään oikealta tulevaa (24 §).
+  - Pihasta, pysäköintipaikalta tai huoltoasemalta tielle tuleva väistää kaikkia muita (24 §).
+  - Stop-merkin kohdalla pysähdytään aina, vaikka risteys näyttäisi tyhjältä (liite 3).
 topic: priority
 signs: [B1, B2, B3, B4, B5, B6, B7]
 campaign: saannot-vaistaminen
 published: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-14
 ctaTitle: Harjoittele väistämissääntöjä tilanteissa
 ctaText: Teoriakoe FI -sovelluksen teoriaosiossa on aihe Väistämissäännöt ja risteykset, ja Pelaa ja opi -kaupungissa ratkaiset etuajo-oikeustilanteita risteyksissä. Lataaminen on ilmaista.
 sources:
-  - 'Tieliikennelaki 729/2018, 8 §, 10–11 §, 21 §, 24–28 §, 30 §, 48 § ja liite 3 (Finlex, tarkistettu 8.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Tieliikennelaki 729/2018, 8 §, 10–11 §, 21 §, 24–28 §, 30 §, 48 § ja liite 3 (Finlex, tarkistettu 14.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
 ---
 
 ## Mikä ratkaisee ensin
 
 Liikenteenvalvojan, esimerkiksi poliisin, ja muun liikenteenohjaajan antamaa merkkiä noudatetaan ennen kaikkea muuta. Seuraavaksi tulevat liikenteenohjauslaitteet eli liikennevalot, liikennemerkit ja tiemerkinnät: niiden osoittamaa velvollisuutta noudatetaan, vaikka se poikkeaisi yleisestä liikennesäännöstä. Jos risteyksessä on sekä toimivat liikennevalot että väistämismerkki, noudatetaan valoja (8 §).
 
+> [!SÄÄNTÖ] 8 §
+> Liikenteenohjauslaitteella osoitettua velvollisuutta on noudatettava, vaikka se edellyttäisi poikkeamista liikennesäännöstä. Liikennevalo-opaste on kuitenkin ensisijainen väistämisvelvollisuutta osoittavaan liikenteenohjauslaitteeseen nähden.
+
 Yleiset väistämissäännöt ratkaisevat siis vasta, kun ohjaajaa, valoja tai merkkejä ei ole.
 
 ## Oikean käden sääntö
 
 Kun mikään liikenteenohjauslaite ei osoita etuajo-oikeutta, ajoneuvon on väistettävä oikealta lähestyvää ajoneuvoa (24 §). Tätä kutsutaan oikean käden säännöksi, ja se koskee esimerkiksi tasa-arvoisia risteyksiä asuinalueilla.
+
+> [!SÄÄNTÖ] 24 §
+> Ajoneuvolla on väistettävä oikealta lähestyvää ajoneuvoa ellei 2–4 momentissa toisin säädetä.
 
 Oikean käden sääntöä ei sovelleta, kun tullaan tielle kiinteistön pihasta, pysäköintipaikalta, huoltoasemalta tai muulta vastaavalta alueelta, pihakadulta, kävelykadulta, polulta tai moottorikelkkailureitiltä. Silloin tulija väistää aina kaikkia muita tienkäyttäjiä. Sama koskee ajoradalle tuloa jalkakäytävän tai pyörätien ylityksen jälkeen (24 §).
 
@@ -38,6 +49,11 @@ Merkki [B4 Väistämisvelvollisuus kohdattaessa](merkki:B4) velvoittaa antamaan 
 [B5 Väistämisvelvollisuus risteyksessä](merkki:B5), arkikielessä kärkikolmio, tarkoittaa, että ajoneuvon ja raitiovaunun on väistettävä risteyksessä muita ajoneuvoja ja raitiovaunuja. Käännyttäessä on lisäksi noudatettava kääntyvän väistämisvelvollisuutta (liite 3).
 
 [B6 Pakollinen pysäyttäminen](merkki:B6) eli stop-merkki vaatii pysähtymään aina, vaikka risteys näyttäisi tyhjältä. Ajoneuvo pysäytetään pysäytysviivan kohdalle, ja jos viivaa ei ole, välittömästi ennen risteystä kohtaan, josta näkee hyvin risteävään suuntaan. Muuten merkki velvoittaa samoin kuin kärkikolmio. Tasoristeyksessä stop-merkki tarkoittaa pysähtymistä merkin kohdalle (liite 3).
+
+{{merkit:B5,B6}}
+
+> [!MUISTA]
+> kärkikolmio velvoittaa väistämään, ei pysähtymään. Jos risteävällä tiellä ei ole ketään väistettävää, kärkikolmion kohdalta saa jatkaa pysähtymättä. Stop-merkin kohdalla ajoneuvo pysäytetään joka kerta (liite 3).
 
 Väistämisvelvollisuus näytetään muille ajoissa: hidastamalla selvästi tai pysähtymällä (25 §).
 
@@ -73,6 +89,9 @@ Hälytysääni- ja valomerkkejä antavalle hälytysajoneuvolle on annettava este
 ## Raitiovaunu, juna ja linja-auto
 
 Junalle ja muulle rautatiekiskoilla kulkevalle laitteelle on aina annettava esteetön kulku. Raitiovaunulle on annettava esteetön kulku, ellei laissa toisin säädetä (11 §). Kärkikolmio ja stop-merkki velvoittavat kuitenkin myös raitiovaunua väistämään (liite 3).
+
+> [!MUISTA]
+> raitiovaunulle annetaan esteetön kulku myös silloin, kun se tulee vasemmalta. Toisin on vain, jos laki tai liikenteenohjaus määrää raitiovaunun väistämään, esimerkiksi kärkikolmiolla (11 § ja liite 3).
 
 Kun ajoneuvolla sivuutetaan pysäkillä oleva raitiovaunu tai linja-auto sen oikealta puolelta, siitä poistuville ja siihen nouseville matkustajille on annettava esteetön kulku (24 §).
 
@@ -113,3 +132,29 @@ Väistää. Vasemmalle kääntyvän on väistettävä vastaantulevaa liikennett�
 ### Kuka väistää, kun pyörätieltä tullaan ajoradalle?
 
 Pyörätieltä ajoradalle tuleva väistää muuta liikennettä, ellei toinen tienkäyttäjä ole itse väistämisvelvollinen esimerkiksi kääntymisen vuoksi.
+
+## Minitesti
+
+### Tasa-arvoisessa risteyksessä ei ole liikennevaloja eikä liikennemerkkejä. Oikealta lähestyy auto. Mitä teet?
+
+- [ ] Ajan ensin, koska olen jo lähellä risteystä
+- [x] Väistän oikealta lähestyvää autoa
+- [ ] Se ajaa ensin, joka ehtii risteykseen ensimmäisenä
+
+Kun valot, merkit tai liikenteenohjaaja eivät ratkaise tilannetta, ajoneuvon on väistettävä oikealta lähestyvää ajoneuvoa (24 §).
+
+### Lähdet pysäköintipaikalta tielle. Ketä sinun on väistettävä?
+
+- [x] Kaikkia muita tienkäyttäjiä
+- [ ] Vain oikealta tulevia ajoneuvoja
+- [ ] Vain jalankulkijoita ja pyöräilijöitä
+
+Pysäköintipaikalta, kiinteistön pihasta tai huoltoasemalta tielle tulevan on aina väistettävä muita tienkäyttäjiä (24 §).
+
+### Risteyksessä on stop-merkki, eikä risteävällä tiellä näy ketään. Saako jatkaa pysähtymättä?
+
+- [ ] Saa, jos näkyvyys risteävään suuntaan on hyvä
+- [ ] Saa, jos hidastaa selvästi ennen risteystä
+- [x] Ei saa, vaan ajoneuvo pysäytetään joka kerta
+
+Merkki B6 velvoittaa pysäyttämään ajoneuvon pysäytysviivan kohdalle tai, jos viivaa ei ole, välittömästi ennen risteystä. Velvollisuus on voimassa, vaikka risteys olisi tyhjä (liite 3).

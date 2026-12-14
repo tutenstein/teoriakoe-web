@@ -54,8 +54,9 @@ export function storeLinks(ctx, url) {
   return `<div class="stores">${link(apple, appStore, T.appStoreAlt, 'App Store', 'apple')}${link(play, googlePlay, T.playAlt, 'Google Play', 'play')}</div>`;
 }
 
-export function cta(ctx, url, { title, text }) {
-  return `<aside class="cta" data-shared aria-label="${ui(ctx.lang).appLabel}">
+// `cls` adds a class: "rail-app" is the card in a rule article's side column.
+export function cta(ctx, url, { title, text, cls }) {
+  return `<aside class="cta${cls ? ` ${cls}` : ''}" data-shared aria-label="${ui(ctx.lang).appLabel}">
 <img src="${ctx.urls.icon192}" width="56" height="56" alt="" loading="lazy">
 <div class="cta-body"><p class="cta-title">${title}</p><p>${text}</p>${storeLinks(ctx, url)}</div>
 </aside>`;
@@ -97,6 +98,28 @@ export function signImage(sign, { lazy = true, priority = false, alt } = {}) {
 export function signCard(sign, { desc = false, lazy = true } = {}) {
   const text = desc && sign.descFi ? `<span class="desc">${esc(sign.descFi)}</span>` : '';
   return `<a class="sign-card" href="${sign.url}"><span class="tile">${signImage(sign, { lazy })}</span><span class="code">${esc(sign.code)}</span><span class="name">${esc(sign.nameFi)}</span>${text}</a>`;
+}
+
+// {{merkit:B5,B6}} in an article: the signs as cards that link to their pages.
+export function signCards(ctx, arg) {
+  const codes = String(arg || '').split(/[\s,]+/).filter(Boolean);
+  if (!codes.length) throw new Error('{{merkit}} needs sign codes, e.g. {{merkit:B5,B6}}');
+  const items = codes.map((code) => {
+    const sign = ctx.signData.byCode.get(code);
+    if (!sign) throw new Error(`{{merkit}}: unknown sign code ${code}`);
+    return `<li>${signCard(sign)}</li>`;
+  });
+  return `<ul class="sign-grid">${items.join('')}</ul>`;
+}
+
+// {{minitestit}} on /harjoittele/: every article with a minitest, in the
+// order of the theory topics (ctx.minitests, built by scripts/build.js).
+export function minitestList(ctx) {
+  const T = ui(ctx.lang);
+  const items = ctx.minitests
+    .map((m) => `<li><a class="guide-card" href="${m.url}#minitesti"><strong>${esc(m.title)}</strong><span>${T.minitest.title(m.count)}</span></a></li>`)
+    .join('');
+  return `<ul class="guide-grid">${items}</ul>`;
 }
 
 export function sources(list, updated, lang) {

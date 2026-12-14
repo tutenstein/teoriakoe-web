@@ -4,20 +4,28 @@ description: Pysäyttämisen ja pysäköinnin ero, tieliikennelain pysäyttämis
 h1: 'Pysäyttäminen ja pysäköinti: kiellot ja merkit'
 crumb: Pysäyttäminen ja pysäköinti
 lead: Pysäyttämiskielto ja pysäköintikielto näyttävät melkein samalta, mutta ne kieltävät eri asioita. Tältä sivulta löydät eron, lain yleiset kiellot ja merkit lisäkilpineen.
+keyPoints:
+  - Lyhyt seisahdus matkustajan tai kuorman vuoksi on pysäyttämistä, ei pysäköintiä (2 §).
+  - Pysäköintikiellon C38 kohdalla saa pysäyttää, pysäyttämiskiellon C37 kohdalla ei (liite 3).
+  - Suojatielle ja viiden metrin matkalle ennen sitä ei saa pysäyttää eikä pysäköidä (37 §).
+  - Kiekolla aika lasketaan seuraavasta puoli- tai tasatunnista (liite 3).
 topic: parking
 signs: [C37, C38, C39, C40, E2, H18, H19.1, H19.2, H20]
 campaign: saannot-pysakointi
 published: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-14
 ctaTitle: Harjoittele pysäköinnin sääntöjä
 ctaText: Teoriakoe FI -sovelluksessa on teoria-aihe Pysäyttäminen ja pysäköinti, ja Pelaa ja opi -kaupungissa ratkaiset myös pysäköintitilanteita. Lataaminen on ilmaista.
 sources:
-  - 'Tieliikennelaki 729/2018, 2 §, 36–39 §, 42 § ja liite 3 (Finlex, tarkistettu 8.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Tieliikennelaki 729/2018, 2 §, 36–39 §, 42 § ja liite 3 (Finlex, tarkistettu 14.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
 ---
 
 ## Pysäyttäminen vai pysäköinti
 
 Tieliikennelaki määrittelee pysäköinnin ajoneuvon seisottamiseksi kuljettajineen tai ilman kuljettajaa. Pysäköintiä ei kuitenkaan ole lyhytaikainen seisottaminen, kun ajoneuvoon noustaan tai siitä poistutaan tai kun ajoneuvoa kuormataan tai kuormaa puretaan (2 §). Tällainen lyhyt seisahdus on pysäyttämistä.
+
+> [!SÄÄNTÖ] 2 §
+> Tässä laissa tarkoitetaan: […] pysäköinnillä ajoneuvon seisottamista kuljettajineen tai ilman kuljettajaa, ei kuitenkaan lyhytaikaista ajoneuvon seisottamista siihen nousemista tai siitä poistumista taikka ajoneuvon kuormaamista tai kuorman purkamista varten
 
 Ero ratkaisee, mitä merkin kohdalla saa tehdä:
 
@@ -25,6 +33,11 @@ Ero ratkaisee, mitä merkin kohdalla saa tehdä:
 - **[C37 Pysäyttäminen kielletty](merkki:C37)** kieltää pysäyttämisenkin. Merkin kohdalla ajoneuvon saa pysäyttää vain pakollisen liikenne-esteen takia, esimerkiksi jonossa.
 
 Kumpikin merkki koskee vain sitä tien puolta, jolle merkki on pystytetty (liite 3).
+
+{{merkit:C37,C38}}
+
+> [!MUISTA]
+> pysäköintikiellon kohdalla saa jättää matkustajan kyydistä ja purkaa kuorman. Pysäyttämiskiellon kohdalla ei saa kumpaakaan (2 § ja liite 3).
 
 ## Minne ja miten pysäköidään
 
@@ -43,7 +56,11 @@ Ajoneuvoa ei koskaan saa jättää niin, että se vaarantaa turvallisuutta tai h
 - maksulliselle pysäköintipaikalle maksamatta
 - moottoritiellä ja moottoriliikennetiellä muualla kuin merkityillä pysäköinti-, palvelu- ja levähdysalueilla tai linja-auton pysäkillä matkustajia otettaessa tai jätettäessä.
 
-Pysähtyä saa kuitenkin pakollisen liikenne-esteen, väistämisvelvollisuuden tai hätätilanteen vuoksi.
+> [!SÄÄNTÖ] 37 §
+> Pysäyttäminen on kuitenkin sallittua pakollisen liikenne-esteen, väistämisvelvollisuuden noudattamisen tai hätätilanteen vuoksi.
+
+> [!MUISTA]
+> maksulliselle pysäköintipaikalle ei saa maksamatta edes pysäyttää. Kielto koskee siis myös lyhyttä seisahdusta (37 §).
 
 Jalkakäytävää ja pyörätietä koskee kaksi poikkeusta. Polkupyörän ja mopon saa pysäyttää ja pysäköidä niille. Muunkin ajoneuvon saa erityistä varovaisuutta noudattaen pysäyttää lyhyeksi ajaksi jalkakäytävälle tai pyörätielle, kun siihen noustaan, siitä poistutaan tai sitä kuormataan, jos lähellä ei ole muuta sopivaa paikkaa ja syy on pakottava. Kuljettajan on silloin pysyttävä lähellä ja siirrettävä ajoneuvo tarvittaessa pois (37 §).
 
@@ -111,3 +128,29 @@ Ei. Jalkakäytävälle saa pysäköidä vain polkupyörän ja mopon. Muun ajoneu
 ### Saako auton jättää kadulle seisomaan pitkäksi aikaa?
 
 Ei, jos autoa ei tosiasiallisesti käytetä liikenteessä. Tielle ei saa jättää eikä tiellä saa säilyttää tai varastoida tällaista ajoneuvoa (42 §).
+
+## Minitesti
+
+### Kadun varressa on merkki C38 Pysäköinti kielletty. Saako merkin kohdalla jättää matkustajan kyydistä?
+
+- [x] Saa, koska lyhyt seisahdus matkustajan poistumista varten ei ole pysäköintiä
+- [ ] Ei saa, koska merkki kieltää kaiken pysähtymisen
+- [ ] Saa vain taajaman ulkopuolella
+
+Lyhytaikainen seisottaminen ajoneuvoon nousemista tai siitä poistumista varten ei ole laissa pysäköintiä (2 §). Pysäköintikielto ei siis estä sitä, mutta pysäyttämiskielto C37 estää (liite 3).
+
+### Haluat pysäyttää auton ennen suojatietä. Mikä on lähin sallittu kohta?
+
+- [ ] Heti suojatien edessä
+- [ ] Kahden metrin päässä suojatiestä
+- [x] Viiden metrin päässä suojatiestä tai kauempana
+
+Ajoneuvoa ei saa pysäyttää eikä pysäköidä suojatielle eikä viiden metrin matkalle ennen suojatietä (37 §).
+
+### Saavut kello 14.40 paikalle, jossa pysäköintikiekko on pakollinen ja aikarajoitus on yksi tunti. Mihin asti auto saa olla paikallaan?
+
+- [ ] Kello 15.40
+- [x] Kello 16.00
+- [ ] Kello 16.30
+
+Kun pysäköinnin alkamisaika on osoitettava, aikarajoitus lasketaan alkavaksi pysäköinnin alkamista seuraavasta puoli- tai tasatunnista. Kello 14.40 alkanut pysäköinti lasketaan siis kello 15.00:sta (liite 3, lisäkilpi H19).

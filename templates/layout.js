@@ -5,14 +5,15 @@ import { SIGN_CREDIT_URL, ld, breadcrumbLd, appStoreUrl, playUrl, ICON_SEARCH } 
 import { LANGS, langOf, ui } from './i18n.js';
 
 // Sections in the menu strip under the header bar. Each language lists only
-// pages written in it. On narrow screens the strip scrolls sideways.
+// pages written in it. On narrow screens the strip scrolls sideways. A third
+// item lists other pages that belong to the section.
 const NAV = {
   fi: [
     ['/teoriakoe/', 'Teoriakoe'],
     ['/liikennesaannot/', 'Liikennesäännöt'],
     ['/liikennemerkit/', 'Liikennemerkit'],
     ['/ajokortti/b-ajokortti/', 'Ajokortti'],
-    ['/liikennemerkkitesti/', 'Merkkitesti']
+    ['/harjoittele/', 'Harjoittele', ['/liikennemerkkitesti/']]
   ],
   sv: [
     ['/sv/teoriprov/', 'Teoriprov'],
@@ -37,6 +38,7 @@ const FOOTER = {
   fi: [
     ['Teoriakoe', [
       ['/teoriakoe/', 'Teoriakoe'],
+      ['/harjoittele/', 'Harjoittele teoriakokeeseen'],
       ['/teoriakoe/kysymykset/', 'Kysymykset ja pisterajat'],
       ['/teoriakoe/varaaminen/', 'Koepaikat ja varaaminen 2027'],
       ['/teoriakoe/hinta/', 'Teoriakokeen hinta'],
@@ -143,8 +145,8 @@ export function layout(route, ctx) {
   const exists = (url) => ctx.routes.has(url.split('#')[0]);
   const navItems = NAV[T.lang]
     .filter(([url]) => exists(url))
-    .map(([url, label]) => {
-      const current = route.url === url || (url !== T.homeUrl && route.url.startsWith(url));
+    .map(([url, label, also = []]) => {
+      const current = [url, ...also].some((u) => route.url === u || (u !== T.homeUrl && route.url.startsWith(u)));
       return `<li><a href="${url}"${current ? ' aria-current="page"' : ''}>${label}</a></li>`;
     })
     .join('');
