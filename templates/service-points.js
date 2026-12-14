@@ -1,5 +1,6 @@
-// Driving examination service points from 4.1.2027 (/teoriakoe/varaaminen/).
-// Data: data/service-points-2027.json, copied from Traficom's list of service
+// Driving examination service points from 4.1.2027: the full list on
+// /teoriakoe/varaaminen/ and the finder on /teoriakoe/. Data:
+// data/service-points-2027.json, copied from Traficom's list of service
 // points; README explains how to check and update it. Rendered as cards rather
 // than a table: long Finnish street names do not fit three columns at 360 px.
 import { esc, fiDate, slugify } from '../scripts/lib/text.js';
@@ -7,6 +8,13 @@ import { esc, fiDate, slugify } from '../scripts/lib/text.js';
 function phoneHref(phone) {
   return `tel:+358${phone.replace(/\s/g, '').replace(/^0/, '')}`;
 }
+
+// What each kind of service point offers, in Traficom's words.
+const SERVICES = {
+  all: 'Teoriakoe, ajokoe ja lupa-asiat',
+  theory: 'Teoriakoe ja lupa-asiat',
+  driving: 'Ajokoe'
+};
 
 const PROVIDER_TEXT = {
   fi: { book: 'Ajanvaraus verkossa', phone: 'Puhelin', label: 'Palveluntuottajien ajanvaraus' },
@@ -38,7 +46,7 @@ export function servicePointTables(data) {
       const cards = region.places
         .map(
           (p) => `<li><h4>${esc(p.name)}</h4>${
-            p.all ? line('Teoriakoe, ajokoe ja lupa-asiat', p.all) : line('Teoriakoe ja lupa-asiat', p.theory) + line('Ajokoe', p.driving)
+            p.all ? line(SERVICES.all, p.all) : line(SERVICES.theory, p.theory) + line(SERVICES.driving, p.driving)
           }</li>`
         )
         .join('');
@@ -47,4 +55,31 @@ export function servicePointTables(data) {
     .join('');
   const source = `<p class="meta">Lähde: <a href="${esc(data.source)}" rel="noopener">Traficomin asiointipaikkalista</a>, tarkistettu ${fiDate(data.checked)}.</p>`;
   return `${jump}${regions}${source}`;
+}
+
+// "Etsi koepaikka" on /teoriakoe/ (src/js/finder.js). The places and the
+// providers' contact details travel in a JSON block, which the script reads
+// when a place is chosen. The select stays disabled until the script runs;
+// without it, the link to the full list is the way on.
+export function serviceFinder(data) {
+  const places = data.regions.flatMap((r) => r.places);
+  const entries = (p) =>
+    p.all ? [['all', p.all.provider, p.all.addresses]] : [['theory', p.theory.provider, p.theory.addresses], ['driving', p.driving.provider, p.driving.addresses]];
+  const json = JSON.stringify({
+    services: SERVICES,
+    text: { book: PROVIDER_TEXT.fi.book, phone: PROVIDER_TEXT.fi.phone, or: ' tai ' },
+    providers: Object.fromEntries(data.providers.map((p) => [p.name, [p.booking, phoneHref(p.phone), p.phone]])),
+    places: Object.fromEntries(places.map((p) => [slugify(p.name), entries(p)]))
+  }).replace(/</g, '\\u003c');
+  const options = data.regions
+    .map((r) => `<optgroup label="${esc(r.name)}">${r.places.map((p) => `<option value="${slugify(p.name)}">${esc(p.name)}</option>`).join('')}</optgroup>`)
+    .join('');
+  return `<p class="meta">${places.length} paikkakuntaa 4.1.2027 alkaen. Aika varataan suoraan palveluntuottajalta.</p>
+<label for="paikkakunta">Paikkakunta</label>
+<select id="paikkakunta" disabled><option value="">Valitse paikkakunta</option>${options}</select>
+<div class="finder-result" data-finder-result aria-live="polite"></div>
+<noscript><p class="meta">Paikkakunnan valinta tarvitsee JavaScriptin. Kaikki paikat ovat koko listassa.</p></noscript>
+<p class="meta">Palvelupisteet ovat avoinna arkisin klo 8–16.15. Lähde: <a href="${esc(data.source)}" rel="noopener">Traficomin asiointipaikkalista</a>, tarkistettu ${fiDate(data.checked)}.</p>
+<a class="more" href="/teoriakoe/varaaminen/#koepaikat-paikkakunnittain">Kaikki koepaikat ja varauslinkit</a>
+<script type="application/json" data-finder-data>${json}</script>`;
 }

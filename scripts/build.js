@@ -14,6 +14,7 @@ import { langOf, ui } from '../templates/i18n.js';
 import { prepareSigns, signRoute, groupRoute, hubRoute, signListRoute, HUB_URL } from '../templates/signs.js';
 import { pageRoute } from '../templates/page.js';
 import { homeRoute } from '../templates/home.js';
+import { hubPageRoute } from '../templates/hub.js';
 import { notFoundRoute } from '../templates/notfound.js';
 
 const root = path.resolve(import.meta.dirname, '..');
@@ -78,7 +79,7 @@ async function buildAssets(assets) {
   for (const weight of [400, 600, 800]) fonts[weight] = await assets.file(`fonts/manrope-${weight}.woff2`);
   const css = await assets.css('css/site.css', { FONT_400: fonts[400], FONT_600: fonts[600], FONT_800: fonts[800] });
   const js = {};
-  const scripts = { site: 'site.js', search: 'search.js', quiz: 'quiz.js', signCheck: 'sign-check.js', calculator: 'calculator.js', minitest: 'minitest.js' };
+  const scripts = { site: 'site.js', search: 'search.js', quiz: 'quiz.js', signCheck: 'sign-check.js', calculator: 'calculator.js', minitest: 'minitest.js', finder: 'finder.js' };
   for (const [name, file] of Object.entries(scripts)) {
     js[name] = await assets.js(`js/${file}`);
   }
@@ -119,7 +120,7 @@ async function buildAssets(assets) {
     screens,
     badges,
     icon64: await assets.file('img/icon-64.png'),
-    icon192: await assets.file('img/icon-192.png'),
+    icon112: await assets.file('img/icon-112.png'),
     icon512: await assets.file('img/icon-512.png'),
     og: ogs.fi,
     ogs
@@ -338,7 +339,8 @@ async function main() {
     const c = ctxFor[langOf(page.url)];
     const layoutName = page.data.layout;
     try {
-      routes.push(layoutName === 'home' ? homeRoute(page, c) : layoutName === 'sign-list' ? signListRoute(page, c) : pageRoute(page, c));
+      const route = { home: homeRoute, hub: hubPageRoute, 'sign-list': signListRoute }[layoutName] || pageRoute;
+      routes.push(route(page, c));
     } catch (err) {
       throw new Error(`${page.file}: ${err.message}`);
     }

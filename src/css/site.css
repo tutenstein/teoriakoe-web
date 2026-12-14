@@ -555,12 +555,12 @@ main { display: block; padding-bottom: 48px; }
 .feedback p { margin: 0; }
 .feedback p + p { margin-top: 6px; }
 .quiz-actions { display: flex; flex-wrap: wrap; gap: 10px; }
-.quiz select {
+.quiz select, .finder select {
   min-height: 48px; width: 100%; max-width: 24rem; padding: 0 12px;
   border: 1px solid var(--border); border-radius: var(--radius-sm);
   background: var(--surface); color: var(--ink); font: 400 1rem var(--font);
 }
-.quiz label { display: block; font-weight: 600; margin-bottom: 6px; }
+.quiz label, .finder label { display: block; font-weight: 600; margin-bottom: 6px; }
 .score { font-size: 2.5rem; font-weight: 800; margin: 0; line-height: 1.1; }
 .mistakes { list-style: none; padding: 0; }
 .mistakes li { display: flex; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--border); margin: 0; }
@@ -785,6 +785,28 @@ main { display: block; padding-bottom: 48px; }
 .news p { margin: 0; }
 .news a { color: var(--ink); }
 .news a:hover { color: var(--primary); }
+
+/* Theory test hub (/teoriakoe/): the test in figures, then the tool boxes in
+   two columns from 900 px. */
+
+.hub-hero { background: var(--surface); border-bottom: 1px solid var(--border); padding-bottom: 28px; }
+.hub-hero .notice { max-width: var(--measure); margin: 20px 0 0; }
+.hub-facts { grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); margin: 16px 0 0; }
+.hub-facts div { background: var(--canvas); }
+.hub-tools { display: grid; gap: 24px; align-items: start; }
+@media (min-width: 900px) { .hub-tools { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }
+.hub-col { display: grid; gap: 24px; }
+.hub-box { padding: 20px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; }
+.hub-box h2 { margin: 0 0 4px; font-size: 1.3rem; }
+.hub-box .calc { margin: 0; padding: 0; border: 0; }
+.hub-box .news li::before { border-color: var(--surface); }
+.pass-bars .meta { grid-column: 1 / -1; font-size: 0.85rem; }
+.finder-result { display: grid; gap: 10px; margin: 12px 0; }
+.finder-card { padding: 12px 14px; background: var(--canvas); border-radius: var(--radius-sm); }
+.finder-card p { margin: 0; }
+.finder-kind { font-size: 0.85rem; font-weight: 800; color: var(--label); }
+.finder-links { display: flex; flex-wrap: wrap; gap: 0 18px; }
+.finder-links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 
 /* Feature blocks, FAQ, tables */
 
