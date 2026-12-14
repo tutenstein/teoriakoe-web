@@ -218,17 +218,25 @@ because a few of their sentences do not match the Road Traffic Act word for word
 "ajovalot aina päällä", where section 49 allows headlights or daytime running lights).
 
 Every rule in an article names its section of Tieliikennelaki 729/2018 (Finlex), and the
-sources list the sections. The first articles were written on 8.12.2026 and checked again on
-14.12.2026, when their key points, quoted sections and minitests were added:
+sources list the sections. The first three articles were written on 8.12.2026 and checked again
+on 14.12.2026, when their key points, quoted sections and minitests were added. Stage 4A added four
+more on 14.12.2026:
 
 | Article | Topic | Sections | Signs that link to it |
 |---|---|---|---|
 | `/liikennesaannot/vaistamissaannot-ja-risteykset/` | `priority` | 8, 10–11, 21, 24–28, 30, 48 § and annex 3 | B1–B7 |
 | `/liikennesaannot/pysayttaminen-ja-pysakointi/` | `parking` | 2, 36–39, 42 § and annex 3 | C37–C40, E2, H18, H19.1, H19.2, H20 |
 | `/liikennesaannot/pihakatu-pyorakatu-ja-kavelykatu/` | `vulnerable` | 2, 14, 24, 43–45, 64 § and annex 3 | E24–E29 |
+| `/liikennesaannot/liikenteen-perussaannot/` | `rules` | 2–5, 18–20, 35, 47–49, 90, 94–95, 98, 160, 166–167, 171 § and annex 3 | C47 |
+| `/liikennesaannot/nopeusrajoitukset/` | `speed` | 2, 5, 9, 20, 58, 99, 101–102, 160, 165 §, annex 3 and annexes 5.1–5.2 | C32–C35, D10, D11, E22, E23 |
+| `/liikennesaannot/ohittaminen-ja-kaistan-kaytto/` | `overtaking` | 19–21, 27, 31–33, 35, 47–48, 61 §, annex 3 and annex 4.1 | C28–C31, E30, F8.1, F8.2 |
+| `/liikennesaannot/moottoritie-ja-moottoriliikennetie/` | `motorway` | 2, 4, 9, 25, 35, 37, 48, 51, 57–62, 163 §, annex 3 and annex 5.1 | E15–E18, E21 |
 
 The article paths are longer than 36 characters, so each sets `campaign` (`saannot-vaistaminen`,
-`saannot-pysakointi`, `saannot-pihakatu`). Each topic on `/liikennesaannot/` has the id
+`saannot-pysakointi`, `saannot-pihakatu`, `saannot-perussaannot`, `saannot-nopeus`,
+`saannot-ohittaminen`, `saannot-moottoritie`). The app's overtaking summary says lanes always
+merge in turn ("vuorottelu"); the law says so only where sign E30 stands, and section 35 applies
+elsewhere. The article follows the law. Each topic on `/liikennesaannot/` has the id
 `aihe-<topic>`, so the home page can link to a topic that has no article yet.
 
 ### Swedish and English pages
