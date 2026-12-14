@@ -52,7 +52,7 @@ Vastaantulevien puolta käyttäen ei myöskään saa ohittaa, jos (32 §):
 
 Jos toinen ajoneuvo on pysähtynyt suojatien eteen, sen ohi ei saa ajaa pysäyttämättä, ellei välissä ole suojakoroketta tai vapaata ajokaistaa (27 §).
 
-Tiemerkinnät rajoittavat ohittamista samalla tavalla. Sulkuviivaa ei saa ylittää eikä ajaa sen päällä, kun viiva on tarkoitettu sinun ajosuunnallesi, eli kun sen vieressä omalla puolellasi ei ole katkoviivaa. Varoitusviiva ilmoittaa, että vastakkaiset suunnat erottava sulkuviiva on alkamassa (liite 4.1).
+Tiemerkinnät rajoittavat ohittamista samalla tavalla. Sulkuviivaa ei saa ylittää eikä ajaa sen päällä, kun viiva on tarkoitettu sinun ajosuunnallesi, eli kun sen vieressä omalla puolellasi ei ole katkoviivaa. Varoitusviiva ilmoittaa, että vastakkaiset suunnat erottava sulkuviiva on alkamassa (liite 4.1). Muut viivat ja merkinnät esitellään sivulla [Tiemerkinnät](/liikennesaannot/tiemerkinnat/).
 
 > [!MUISTA]
 > taajaman ulkopuolella risteyksen ohituskielto koskee vain risteystä, josta liikennemerkki varoittaa etukäteen. Taajamassa kielto koskee jokaista risteystä (32 §).

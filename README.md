@@ -219,8 +219,8 @@ because a few of their sentences do not match the Road Traffic Act word for word
 
 Every rule in an article names its section of Tieliikennelaki 729/2018 (Finlex), and the
 sources list the sections. The first three articles were written on 8.12.2026 and checked again
-on 14.12.2026, when their key points, quoted sections and minitests were added. Stage 4A added four
-more on 14.12.2026:
+on 14.12.2026, when their key points, quoted sections and minitests were added. Stages 4A and 4B
+added eight more on 14.12.2026:
 
 | Article | Topic | Sections | Signs that link to it |
 |---|---|---|---|
@@ -231,13 +231,42 @@ more on 14.12.2026:
 | `/liikennesaannot/nopeusrajoitukset/` | `speed` | 2, 5, 9, 20, 58, 99, 101–102, 160, 165 §, annex 3 and annexes 5.1–5.2 | C32–C35, D10, D11, E22, E23 |
 | `/liikennesaannot/ohittaminen-ja-kaistan-kaytto/` | `overtaking` | 19–21, 27, 31–33, 35, 47–48, 61 §, annex 3 and annex 4.1 | C28–C31, E30, F8.1, F8.2 |
 | `/liikennesaannot/moottoritie-ja-moottoriliikennetie/` | `motorway` | 2, 4, 9, 25, 35, 37, 48, 51, 57–62, 163 §, annex 3 and annex 5.1 | E15–E18, E21 |
+| `/liikennesaannot/liikennevalot-ja-liikenteenohjaus/` | `signals` | 2, 5, 8, 10–11, 24, 65, 69, 74 §, annexes 1–3 and annex 4.2 | A23 |
+| `/liikennesaannot/tiemerkinnat/` | `markings` | 2, 8, 35, 37, 84–87, 195 § and annexes 4.1–4.3 | none |
+| `/liikennesaannot/talviajo/` | `winter` | 5, 49, 104–106 § and annex 3, plus two Traficom pages on tyres | A13, C48 |
+| `/liikennesaannot/kuljettajan-kunto/` | `fitness` | 6 a, 17, 17 a, 37, 183, 183 a §, Criminal Code chapter 23 sections 3, 4, 8, 9 and 12, Driving Licence Act sections 4, 17, 20–21 and 64 | none |
 
-The article paths are longer than 36 characters, so each sets `campaign` (`saannot-vaistaminen`,
-`saannot-pysakointi`, `saannot-pihakatu`, `saannot-perussaannot`, `saannot-nopeus`,
-`saannot-ohittaminen`, `saannot-moottoritie`). The app's overtaking summary says lanes always
-merge in turn ("vuorottelu"); the law says so only where sign E30 stands, and section 35 applies
-elsewhere. The article follows the law. Each topic on `/liikennesaannot/` has the id
-`aihe-<topic>`, so the home page can link to a topic that has no article yet.
+Most article paths are longer than 36 characters, so those articles set `campaign`
+(`saannot-vaistaminen`, `saannot-pysakointi`, `saannot-pihakatu`, `saannot-perussaannot`,
+`saannot-nopeus`, `saannot-ohittaminen`, `saannot-moottoritie`, `saannot-liikennevalot`). The
+paths of `tiemerkinnat`, `talviajo` and `kuljettajan-kunto` would fit, but they set
+`saannot-tiemerkinnat`, `saannot-talviajo` and `saannot-kunto` too, so every rule article shares
+the `saannot-` prefix. The app's overtaking summary says lanes always merge in turn
+("vuorottelu"); the law says so only where sign E30 stands, and section 35 applies elsewhere. The
+article follows the law. Each topic on `/liikennesaannot/` has the id `aihe-<topic>`, so the home
+page can link to a topic that has no article yet.
+
+Stage 4B uses only Finlex and Traficom: the Road Traffic Act, the Criminal Code (rikoslaki
+39/1889, chapter 23), the Driving Licence Act (ajokorttilaki 386/2011), Traficom's page on summer
+and winter tyres (updated 9.1.2025) and its news item of 16.10.2024 on the snow grip marking.
+Where the app's summaries for these four topics state a rule differently, the articles follow
+the law:
+
+- **signals:** the summary ranks signs above road markings. Section 8 ranks the traffic
+  controller first and then the traffic control devices (lights, signs and markings), and puts
+  lights before give-way signs only; the article does not rank signs against markings.
+- **markings:** the summary says yellow lines remain only on older roads. Section 85 makes the
+  longitudinal markings of temporary arrangements yellow and puts them before white ones, and
+  M4, M5 and M18 are yellow too. Section 195 allows markings of the old decree for seven years
+  from 1.6.2020.
+- **fitness:** the summary makes 1.2 per mille aggravated drunk driving on its own. Chapter 23,
+  section 4 of the Criminal Code also requires circumstances likely to endanger someone else.
+
+The summaries also give advice that neither the law nor Traficom's HTML pages state (a
+three-second gap, where black ice forms, clearing snow from the roof, how fast alcohol leaves
+the body, medicine warning labels); the articles leave it out. Open item: Traficom's guidance on
+medicines and driving is only in a PDF, which was not downloaded, so the fitness article covers
+medicines from the law alone.
 
 ### Swedish and English pages
 
