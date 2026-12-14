@@ -40,6 +40,24 @@ function articleDateTime(day) {
   return `${day}T12:00:00${zone.replace('GMT', '')}`;
 }
 
+// Article data for the articles and the theory test hub.
+export function articleLd(page, ctx, ogImage) {
+  const { data, url } = page;
+  const { origin } = ctx.config;
+  return {
+    '@type': 'Article',
+    headline: data.h1,
+    description: data.description,
+    inLanguage: ui(ctx.lang).lang,
+    datePublished: articleDateTime(data.published || data.updated),
+    dateModified: articleDateTime(data.updated),
+    mainEntityOfPage: origin + url,
+    image: origin + ogImage,
+    author: { '@id': `${origin}/#organisaatio` },
+    publisher: { '@id': `${origin}/#organisaatio` }
+  };
+}
+
 // Puts the in-article ad slot before the second h2, if the page has one.
 function withInlineAd(html) {
   const first = html.indexOf('<h2');
@@ -66,7 +84,7 @@ function sourceName(entry) {
   return title.split(/[:,]/)[0].trim();
 }
 
-function metaLine(data, T) {
+export function metaLine(data, T) {
   const names = [...new Set((data.sources || []).map(sourceName))];
   const label = names.length > 1 ? T.article.sourceMany : T.article.source;
   const source = names.length ? `<span>${label}: <a href="#lahteet">${esc(names.join(', '))}</a></span>` : '';
@@ -194,21 +212,7 @@ ${rules ? rules.pager : ''}
 </article>
 </div>`;
 
-  const jsonld = [];
-  if (isArticle) {
-    jsonld.push({
-      '@type': 'Article',
-      headline: data.h1,
-      description: data.description,
-      inLanguage: T.lang,
-      datePublished: articleDateTime(data.published || data.updated),
-      dateModified: articleDateTime(data.updated),
-      mainEntityOfPage: ctx.config.origin + url,
-      image: ctx.config.origin + ogImage,
-      author: { '@id': `${ctx.config.origin}/#organisaatio` },
-      publisher: { '@id': `${ctx.config.origin}/#organisaatio` }
-    });
-  }
+  const jsonld = isArticle ? [articleLd(page, ctx, ogImage)] : [];
   // The app's own page (front matter `app: true`) describes the app itself.
   if (data.app === true) {
     jsonld.push({

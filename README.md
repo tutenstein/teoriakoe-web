@@ -92,6 +92,11 @@ scripts/                 build, dev server, check, sync, font subsetting
 The question banks of the app are never copied here. `sync.js` takes `signs.json`, `tips.json`
 and only the `topics` part of `theory.json`.
 
+The build minifies `src/css/site.css` and then gives every custom property a short name in the
+built file (`--border` becomes `--a`, and so on, the most used first; `scripts/lib/assets.js`).
+The source keeps the readable names, and the 30 KB limit applies to the built file. Set and read
+custom properties only in `site.css`: a script or template that used one by name would miss it.
+
 ## Writing content
 
 Frontmatter (between `---` lines):
@@ -104,7 +109,7 @@ Frontmatter (between `---` lines):
 | `crumb` | short name in breadcrumbs |
 | `published`, `updated` | `YYYY-MM-DD`; `updated` is shown as "Päivitetty" and used as sitemap `lastmod` |
 | `sources` | list of `Title \| https://url` lines, shown as "Lähteet" |
-| `layout` | `article` (default), `plain`, `quiz`, `home`, `sign-list` (the English sign list) |
+| `layout` | `article` (default), `plain`, `quiz`, `home`, `hub` (the theory test hub, `/teoriakoe/`), `sign-list` (the English sign list) |
 | `topic` | Traffic rule articles: the id of the app's theory topic the article explains (`data/theory-topics.json`, e.g. `parking`); the topic card on `/liikennesaannot/` links to it |
 | `signs` | Traffic rule articles: sign codes the article explains, e.g. `[C37, C38]`; those sign pages link back to the article, and the article's side column lists them |
 | `keyPoints` | Articles: a `- item` list shown as the "Pääkohdat" box above the text; each item names its section of the law |
@@ -115,6 +120,7 @@ Frontmatter (between `---` lines):
 | `noindex: true`, `draft: true` | keep a page out of search / out of the build |
 | `app: true` | the app's own page (`/sovellus/`): adds the `SoftwareApplication` JSON-LD |
 | `eyebrow`, `quick`, `facts`, `noticeTitle`, `notice`, `noticeLink`, `steps`, `stepsLink`, `news` | home pages only, see "Home pages" below |
+| `facts`, `guides`, `changes` | the theory test hub only, see "Theory test hub" below |
 
 Sign texts (`content/liikennemerkit/merkit/C37.md`) also take `summary`, `confused: [C38]`
 (drives the "Testaa itsesi" question) and `related: [C38, C39]`. A sign page is indexed only when
@@ -287,7 +293,8 @@ Two pages have no version in another language:
   Liikennesäännöt, Liikennemerkit, Ajokortti, Sovellus and Tietoa.
 - The mobile download bar (below 760 px) starts hidden and appears when the reader is half way
   down the page. After it is closed it stays away for the rest of the session. Home pages have
-  no bar, because they show the app in their own band.
+  no bar, because they show the app in their own band. Its first check runs after the first
+  paint, so reading the page height does not force an extra layout while the page loads.
 - Search pages: `/haku/`, `/sv/sok/` and `/en/search/` (`noindex`). The search index is built
   with the pages: every indexed page's title and description and every sign's code and its
   Finnish, Swedish and English names. `src/js/search.js` lists the matches as the reader types.
@@ -317,6 +324,31 @@ repeats on the three home pages (`data-shared`). The app's structured data
 (`SoftwareApplication`) is on `/sovellus/`, and the Finnish home page carries the `WebSite` node.
 The site's CSP allows no inline `style` attributes, so the pass-mark bars are SVG.
 
+### Theory test hub
+
+`/teoriakoe/` (`layout: hub`, `templates/hub.js`, Finnish only) gathers the theory test in one
+place: the test in five figures, cards for the guides under `/teoriakoe/` and the B licence
+guide, then two columns of tools from 900 px: the pass marks with the errors allowed per part,
+the "Pääsisinkö läpi?" calculator, the changes of 2027 and "Etsi koepaikka". The page's own
+text follows, then the app band (the home pages' band with the mock exam screenshot), the FAQ
+and the sources. The page has no app box at the end (`cta: false`); below 760 px the download
+bar still appears. Its JSON-LD is `Article`, `BreadcrumbList` and `FAQPage`, as on
+articles.
+
+| Key | Content |
+|---|---|
+| `facts` | `Value \| label` lines: the figures under the lead |
+| `guides` | `/url/ \| Title \| text` lines: the guide cards (a card whose page does not exist is left out) |
+| `changes` | `datetime \| label \| text \| /url/` lines, oldest first: the timeline; `datetime` is a date, a date and time (`2027-01-04T12:00`) or a month (`2027-01`), and the URL is optional |
+
+"Etsi koepaikka" (`serviceFinder` in `templates/service-points.js`, `src/js/finder.js`) lists
+the 43 places of `data/service-points-2027.json` by region. The places and the providers'
+bookings travel in a JSON block in the page, and the script shows the chosen place's theory
+and driving test providers, addresses, online booking and phone. The select stays disabled
+until the script runs; without it, the link to the full list on `/teoriakoe/varaaminen/` is the
+way on. The calculator is the same component as on `/teoriakoe/kysymykset/`. Both scripts load
+only on the pages that use them.
+
 ### Driving test providers from 2027
 
 Traficom's road transport examination and licensing services move to new service points that
@@ -324,10 +356,11 @@ open on Monday 4.1.2027 at 12. Three providers run them: Ajovarma Oy, CityKuljet
 DEKRA Ajolupa, each with its own booking. Until the end of 2026 Ajovarma runs them as before.
 Prices follow Traficom's customer price list at every service point.
 
-`/teoriakoe/varaaminen/` lists the 43 places and the providers' bookings from
-`data/service-points-2027.json`, copied from Traficom's
+`/teoriakoe/varaaminen/` lists the 43 places and the providers' bookings, and the finder on
+`/teoriakoe/` shows them one place at a time. Both read `data/service-points-2027.json`, copied
+from Traficom's
 [list of service points](https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat)
-and checked against it row by row on 8.12.2026. To update it, compare the page with the JSON,
+and checked against it row by row on 14.12.2026. To update it, compare the page with the JSON,
 change the rows that differ and set `checked` to the date of the check.
 
 Review in January 2027:
@@ -343,6 +376,8 @@ Review in January 2027:
 - [ ] The country lists on Traficom's page about exchanging a foreign licence, against the
       examples on `/en/exchange-foreign-driving-licence-finland/`
 - [ ] `data/service-points-2027.json` against Traficom's list
+- [ ] `/teoriakoe/` front matter: the fee in `facts` and in the price guide card, and the
+      `changes` timeline once its dates have passed
 - [ ] The home pages' front matter (`content/pages/index.md`, `content/sv/index.md`,
       `content/en/index.md`): the test fee in `facts`, the 4.1.2027 notice (once the service
       points are open) and the `news` entries

@@ -57,7 +57,7 @@ export function storeLinks(ctx, url) {
 // `cls` adds a class: "rail-app" is the card in a rule article's side column.
 export function cta(ctx, url, { title, text, cls }) {
   return `<aside class="cta${cls ? ` ${cls}` : ''}" data-shared aria-label="${ui(ctx.lang).appLabel}">
-<img src="${ctx.urls.icon192}" width="56" height="56" alt="" loading="lazy">
+<img src="${ctx.urls.icon112}" width="56" height="56" alt="" loading="lazy">
 <div class="cta-body"><p class="cta-title">${title}</p><p>${text}</p>${storeLinks(ctx, url)}</div>
 </aside>`;
 }
@@ -308,9 +308,10 @@ export const EXAM_PARTS = [
   { key: 'riski', name: 'Riskientunnistamisen kysymykset', total: 5, min: 4 }
 ];
 
-// "Pääsisinkö läpi?" calculator (src/js/calculator.js). There is no form:
-// nothing is submitted or stored.
-export function passCalculator() {
+// "Pääsisinkö läpi?" calculator (src/js/calculator.js) on /teoriakoe/kysymykset/
+// and /teoriakoe/. There is no form: nothing is submitted or stored.
+// `noScript` tells where on the page the pass marks are.
+export function passCalculator(noScript = 'Osioiden rajat näet yllä olevasta taulukosta.') {
   const rows = EXAM_PARTS.map(
     (p) => `<div class="calc-row">
 <label for="calc-${p.key}">${esc(p.name)} <span class="meta">${p.total} kysymystä, vähintään ${p.min} oikein</span></label>
@@ -321,7 +322,7 @@ export function passCalculator() {
   return `<div class="calc" data-calc>
 ${rows}
 <p class="calc-total" data-calc-total aria-live="polite">Kirjoita jokaiseen osioon, montako oikeaa vastausta sait.</p>
-<noscript><p>Laskuri toimii selaimessa ja tarvitsee JavaScriptin. Osioiden rajat näet yllä olevasta taulukosta.</p></noscript>
+<noscript><p>Laskuri toimii selaimessa ja tarvitsee JavaScriptin. ${noScript}</p></noscript>
 </div>`;
 }
 

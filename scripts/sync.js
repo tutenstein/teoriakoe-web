@@ -101,6 +101,9 @@ async function syncImages() {
   for (const size of [512, 192, 64]) {
     await sharp(icon).resize(size).png().toFile(path.join(img, `icon-${size}.png`));
   }
+  // The app box shows the icon at 56 px: 112 px is enough for 2x screens, and a
+  // 128-colour palette keeps the file near 2 KB.
+  await sharp(icon).resize(112).png({ palette: true, colors: 128 }).toFile(path.join(img, 'icon-112.png'));
   await sharp(icon).resize(180).png().toFile(path.join(img, 'apple-touch-icon.png'));
   const fav = await sharp(icon).resize(32).png().toBuffer();
   await fs.writeFile(path.join(img, 'favicon-32.png'), fav);

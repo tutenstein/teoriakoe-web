@@ -143,7 +143,7 @@ const TEXT = {
 
 // Front matter lists hold "a | b | c" entries.
 const parts = (entry) => String(entry).split(/\s+\|\s+/);
-const list = (value) => [].concat(value || []).map(parts);
+export const list = (value) => [].concat(value || []).map(parts);
 
 // A link to a page in another language says so with hreflang.
 function hrefLang(url, lang) {
@@ -157,9 +157,20 @@ function screenshot(ctx, name, alt) {
   return `<img src="${shots[`${name}-540`]}" srcset="${set}" sizes="(min-width: 900px) 220px, 42vw" width="540" height="960" alt="${esc(alt)}" loading="lazy" decoding="async">`;
 }
 
-function sectionHead(id, title, more, lang) {
+export function sectionHead(id, title, more, lang) {
   const link = more ? `<a class="more" href="${more[1]}"${hrefLang(more[1], lang)}>${more[0]}</a>` : '';
   return `<div class="section-head"><h2 id="${id}">${title}</h2>${link}</div>`;
+}
+
+// The pass mark of each part of the test as a bar. The bars are SVG: the
+// site's CSP allows no inline style attributes. `note` adds a line under a bar.
+export function passBars(names, need, note) {
+  const items = EXAM_PARTS.map((p, i) => {
+    const share = Math.round((p.min / p.total) * 100);
+    const extra = note ? `<span class="meta">${note(p)}</span>` : '';
+    return `<li><span class="pass-name">${names[i]}</span><strong>${need(p)}</strong><svg class="pass-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect class="track" width="100" height="8"/><rect class="fill" width="${share}" height="8"/></svg>${extra}</li>`;
+  }).join('');
+  return `<ul class="pass-bars">${items}</ul>`;
 }
 
 function hero(data, ctx, t, lang) {
@@ -170,11 +181,6 @@ function hero(data, ctx, t, lang) {
   const facts = list(data.facts)
     .map(([value, label]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`)
     .join('');
-  // The bars are SVG: the site's CSP allows no inline style attributes.
-  const bars = EXAM_PARTS.map((p, i) => {
-    const share = Math.round((p.min / p.total) * 100);
-    return `<li><span class="pass-name">${t.parts[i]}</span><strong>${t.need(p)}</strong><svg class="pass-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect class="track" width="100" height="8"/><rect class="fill" width="${share}" height="8"/></svg></li>`;
-  }).join('');
   return `<section class="home-hero">
 <div class="wrap hero-grid">
 <div class="hero-main">
@@ -189,7 +195,7 @@ ${quick ? `<div class="quick"><p class="quick-label" id="pikalinkit">${t.quickLa
 <p class="meta">${t.factsMeta}</p>
 <dl class="facts">${facts}</dl>
 <p class="pass-title">${t.passTitle}</p>
-<ul class="pass-bars">${bars}</ul>
+${passBars(t.parts, t.need)}
 <a class="more" href="${t.factsLink[1]}">${t.factsLink[0]}</a>
 </aside>
 </div>
@@ -274,8 +280,9 @@ ${sectionHead('testit', t.toolsTitle, null, 'fi')}
 </div></section>`;
 }
 
-// The app band repeats on the three home pages by design (data-shared).
-function appBand(ctx, url, t) {
+// The app band repeats on the three home pages and the theory test hub by
+// design (data-shared).
+export function appBand(ctx, url, t) {
   const T = ui(ctx.lang);
   const points = t.appPoints.map((p) => `<li>${ICON_CHECK}<span>${p}</span></li>`).join('');
   const more = t.appMore && ctx.routes.has(t.appMore[1]) ? `<a class="more" href="${t.appMore[1]}">${t.appMore[0]}</a>` : '';
@@ -295,13 +302,18 @@ ${more}
 </aside>`;
 }
 
-function newsBlock(data, t, T, lang) {
-  const items = list(data.news)
-    .map(([day, text, url]) => {
+// Dated entries for an <ol class="news">: [datetime, label, text, url?].
+export function timeline(entries, lang) {
+  return entries
+    .map(([datetime, label, text, url]) => {
       const body = url ? `<a href="${url}"${hrefLang(url, lang)}>${esc(text)}</a>` : esc(text);
-      return `<li><time datetime="${day}">${T.date(day)}</time><p>${body}</p></li>`;
+      return `<li><time datetime="${datetime}">${esc(label)}</time><p>${body}</p></li>`;
     })
     .join('');
+}
+
+function newsBlock(data, t, T, lang) {
+  const items = timeline(list(data.news).map(([day, text, url]) => [day, T.date(day), text, url]), lang);
   if (!items) return '';
   return `<div class="news-col"><h2 id="ajankohtaista">${t.newsTitle}</h2><ol class="news">${items}</ol></div>`;
 }

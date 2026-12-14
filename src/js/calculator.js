@@ -1,5 +1,6 @@
-// "Pääsisinkö läpi?" on /teoriakoe/kysymykset/: shows the result of each part
-// of the theory test while the visitor types. Nothing is stored or sent.
+// "Pääsisinkö läpi?" on /teoriakoe/kysymykset/ and /teoriakoe/: shows the
+// result of each part of the theory test while the visitor types. Nothing is
+// stored or sent.
 (() => {
   const root = document.querySelector('[data-calc]');
   if (!root) return;

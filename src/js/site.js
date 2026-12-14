@@ -44,7 +44,9 @@
     requestAnimationFrame(check);
   };
   window.addEventListener('scroll', onScroll, { passive: true });
-  check();
+  // The first check waits until the page has been laid out and painted, so
+  // reading its height does not force an extra layout while it loads.
+  requestAnimationFrame(() => setTimeout(check));
   bar.querySelector('.sticky-cta-close')?.addEventListener('click', () => {
     bar.hidden = true;
     window.removeEventListener('scroll', onScroll);

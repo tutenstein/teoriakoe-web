@@ -1,12 +1,32 @@
 ---
+layout: hub
 title: Teoriakoe 2027 – näin B-ajokortin teoriakoe toimii
-description: Teoriakoe on kuljettajantutkinnon ensimmäinen osa. Katso kokeen rakenne, kuka kokeeseen pääsee, mitä se maksaa ja mitä tehdä, jos koe hylätään.
+description: B-ajokortin teoriakoe on 70 kysymystä ja 30 minuuttia. Katso pisterajat, laske tuloksesi, etsi koepaikka vuodelle 2027 ja lue, mikä muuttuu.
 h1: Teoriakoe
 crumb: Teoriakoe
-lead: Teoriakoe on kuljettajantutkinnon ensimmäinen osa, ja se on suoritettava ennen ajokoetta. Tältä sivulta näet pääkohdat ja linkit tarkempiin ohjeisiin.
+lead: Teoriakoe on kuljettajantutkinnon ensimmäinen osa. Tältä sivulta löydät kokeen pisterajat, koepaikat vuodelle 2027 ja oppaat kokeen jokaiseen vaiheeseen.
 published: 2026-11-05
-updated: 2026-12-08
+updated: 2026-12-14
 disclaimer: true
+cta: false
+facts:
+  - 70 | kysymystä
+  - 30 min | vastausaikaa
+  - 3 | osiota, jokainen erikseen
+  - 46 € | kokeen hinta (2026)
+  - 1 vuosi | hyväksytty koe voimassa
+guides:
+  - /teoriakoe/kysymykset/ | Kysymykset ja rakenne | Kolme osiota, montako virhettä saa olla ja millaisia kysymykset ovat.
+  - /teoriakoe/varaaminen/ | Koepaikat ja varaaminen 2027 | Kuka järjestää kokeen paikkakunnallasi 4.1.2027 alkaen ja miten aika varataan.
+  - /teoriakoe/hinta/ | Teoriakokeen hinta | Koe 46 €, suullinen koe 119 € (2026) ja peruutusmaksu.
+  - /teoriakoe/hylatty/ | Teoriakoe hylätty | Näin luet palautteen, kertaat heikoimman osan ja varaat uuden kokeen.
+  - /teoriakoe/englanniksi/ | Teoriakoe englanniksi ja ruotsiksi | Koekielet, suullinen koe ja tulkin käyttö.
+  - /ajokortti/b-ajokortti/ | B-ajokortti vaihe vaiheelta | Koko polku ajokorttiluvasta ajokokeeseen.
+changes:
+  - 2026-12-01 | 1.12.2026 | Vuoden 2027 alun koeajat tulivat varattaviksi palveluntuottajien omissa ajanvarauksissa. | /teoriakoe/varaaminen/
+  - 2026-12-31 | 31.12.2026 | Viimeinen päivä, jona tulkkaukseen aiemmin myönnetyllä poikkeusluvalla saa tulkata. Uusia lupia ei enää myönnetä. | /teoriakoe/englanniksi/
+  - 2027-01-04T12:00 | 4.1.2027 klo 12 | Uudet palvelupisteet avautuvat 43 paikkakunnalla, ja niitä ylläpitää kolme palveluntuottajaa. | /teoriakoe/varaaminen/
+  - 2027-01 | Vuoden 2027 alusta | Teoriakoe tehdään valvotussa ryhmätilaisuudessa. Osallistujat aloittavat yhtä aikaa, ja koetilassa on tallentava kameravalvonta. | /teoriakoe/varaaminen/#teoriakoe-ryhmatilaisuutena
 sources:
   - Traficom: Kuljettajantutkinto | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto
   - Traficom: Henkilöauton ajokortin hankkiminen | https://www.traficom.fi/fi/autoilijat/ajokortit/henkiloauton-ajokortin-hankkiminen
@@ -31,21 +51,11 @@ Henkilöauton eli B-luokan teoriakokeeseen voit osallistua aikaisintaan kuukautt
 
 Ajokiellossa olevana et voi osallistua kokeeseen. Jos sinulla on ikäpoikkeuslupa, pääset teoriakokeeseen kuukautta ennen 17-vuotispäivääsi.
 
-## Kokeen rakenne lyhyesti
-
-B-luokan kokeessa on kolme osaa: 15 monivalintakysymystä, 50 kuvakysymystä liikennetilanteista ja 5 riskientunnistamisen kysymystä. Jokaisesta osasta tarvitaan oma vähimmäispistemääränsä, eikä hyvä tulos yhdessä osassa paikkaa heikkoa toisessa. Osien pisterajat ja kysymystyypit on selitetty sivulla [teoriakokeen kysymykset ja rakenne](/teoriakoe/kysymykset/).
-
-## Ajanvaraus ja koepaikat
-
-Teoriakoe tehdään Traficomin palveluntuottajan palvelupisteessä, ja aika varataan etukäteen suoraan palveluntuottajalta. Vuoden 2026 loppuun kokeet järjestää Ajovarma. Maanantaina 4.1.2027 avautuvia uusia palvelupisteitä ylläpitää kolme yritystä 43 paikkakunnalla, ja kullakin on oma ajanvarauksensa. Paikkakuntakohtainen lista ja ohjeet ovat sivulla [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).
-
-Traficomin hinnaston mukaan teoriakoe maksaa 46 euroa (2026), ja hinta on sama kaikissa palvelupisteissä. Suullisen kokeen hinta ja peruutusmaksut on koottu sivulle [teoriakokeen hinta](/teoriakoe/hinta/).
-
 ## Kun koe on tehty
 
 Näet tuloksen ja osakohtaisen palautteen tabletilta heti kokeen jälkeen, ja palaute lähetetään myös sähköpostiisi. Hyväksytyn kokeen jälkeen voit varata ajan ajokokeeseen. Jos koe hylätään, kertaa ne osat, joissa pisteet jäivät vajaiksi, ja varaa uusi koeaika. Lue lisää sivulta [teoriakoe hylätty – mitä seuraavaksi](/teoriakoe/hylatty/).
 
-Kokonaisuuden, ajokorttiluvasta ajokokeeseen, löydät sivulta [B-ajokortti vaihe vaiheelta](/ajokortti/b-ajokortti/). Liikennemerkit voit kerrata [liikennemerkkien sivulla](/liikennemerkit/) ja testata [liikennemerkkitestillä](/liikennemerkkitesti/).
+Teoriakokeeseen valmistaudut parhaiten kertaamalla [liikennesäännöt aiheittain](/liikennesaannot/) ja [liikennemerkit](/liikennemerkit/). [Harjoittele-sivulla](/harjoittele/) on selaimessa toimivat testit, joilla voit kokeilla, mitkä aiheet ovat jo hallussa.
 
 ## Usein kysytyt kysymykset
 
