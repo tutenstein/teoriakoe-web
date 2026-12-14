@@ -5,9 +5,9 @@ h1: Liikennesäännöt aiheittain
 crumb: Liikennesäännöt
 lead: Liikennesäännöt on tässä jaettu samoihin 14 aiheeseen kuin Teoriakoe FI -sovelluksen teoriaosio. Aiheista, joista on jo artikkeli, pääset suoraan sääntöihin pykälineen.
 layout: plain
-updated: 2026-12-08
+updated: 2026-12-14
 sources:
-  - 'Tieliikennelaki 729/2018 (Finlex, tarkistettu 8.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Tieliikennelaki 729/2018 (Finlex, tarkistettu 14.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
 ---
 
 Suomen liikennesäännöt ovat tieliikennelaissa 729/2018, joka tuli voimaan 1.6.2020. Laki koskee kaikkia tienkäyttäjiä: jalankulkijoita, pyöräilijöitä, ajoneuvojen kuljettajia ja raitiovaunuja. Teoriakokeen tarkoitus on varmistaa, että osaat toimia liikenteessä, joten sääntöjen sanamuodon lisäksi kannattaa ymmärtää, miten ne ratkaisevat oikeita tilanteita.
