@@ -1,7 +1,15 @@
 // Markdown-driven pages: articles, legal pages and the sign quiz page, in
 // Finnish (content/pages/), Swedish (content/sv/) and English (content/en/).
-import { esc } from '../scripts/lib/text.js';
-import { adSlot, breadcrumb, cta, notice, ogImage as ogImageFor, searchForm, sources, storePages } from './components.js';
+//
+// Article pages (layout "article", the default) get the article template
+// (README, "Article template"): a line with the update date and the source
+// under the title, a table of contents when the text has four or more h2
+// sections, the key points box, the minitest after the text and the app card
+// at the end. Traffic rule articles (front matter `topic:`) also get the topic
+// chip, a side column with the app and the topic's signs, and links to the
+// previous and next topic.
+import { esc, stripTags } from '../scripts/lib/text.js';
+import { adSlot, breadcrumb, cta, notice, ogImage as ogImageFor, searchForm, signImage, sources, storePages } from './components.js';
 import { ui } from './i18n.js';
 import { providerTable, servicePointTables } from './service-points.js';
 
@@ -19,6 +27,10 @@ const DEFAULT_CTA = {
     text: 'The app has a mock exam, 989 practice tasks and all 373 road signs in English, Finnish and Swedish. Downloading it is free, and Premium is optional.'
   }
 };
+
+// A table of contents from this many h2 sections up.
+const MIN_TOC = 4;
+const OPTION_KEYS = 'ABCD';
 
 // Google's Article data wants date-times with a time zone, not bare dates.
 // Front matter only has the day, so the page is dated at noon, Helsinki time.
@@ -46,6 +58,89 @@ const QUIZ = `<div class="quiz" id="merkkitesti" data-quiz data-src="QUIZ_SRC">
 </div>
 </div>`;
 
+// A source's short name for the line under the title: its title up to the
+// first ":" or ",", without notes in brackets ("Traficom",
+// "Tieliikennelaki 729/2018").
+function sourceName(entry) {
+  const title = String(entry).split(/\s+\|\s+/)[0].replace(/\s*\([^)]*\)/g, '');
+  return title.split(/[:,]/)[0].trim();
+}
+
+function metaLine(data, T) {
+  const names = [...new Set((data.sources || []).map(sourceName))];
+  const label = names.length > 1 ? T.article.sourceMany : T.article.source;
+  const source = names.length ? `<span>${label}: <a href="#lahteet">${esc(names.join(', '))}</a></span>` : '';
+  return `<p class="meta page-meta"><span>${T.updated} <time datetime="${data.updated}">${T.date(data.updated)}</time></span>${source}</p>`;
+}
+
+function keyPoints(points, T) {
+  const list = [].concat(points || []).filter(Boolean);
+  if (!list.length) return '';
+  return `<section class="key-points" aria-labelledby="paakohdat"><h2 id="paakohdat">${T.article.keyPoints}</h2><ul>${list.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></section>`;
+}
+
+// The minitest works without JavaScript: the answer and its reason are in a
+// <details> under each question. src/js/minitest.js enables the buttons.
+function minitestSection(questions, T) {
+  const m = T.minitest;
+  const items = questions
+    .map((q, qi) => {
+      const right = q.options.findIndex((o) => o.correct);
+      const options = q.options
+        .map((o, oi) => `<li><button class="option" type="button" disabled${o.correct ? ' data-correct' : ''}><span class="option-key">${OPTION_KEYS[oi]}</span><span>${o.html}</span></button></li>`)
+        .join('');
+      return `<fieldset class="mt-q"><legend class="quiz-q">${qi + 1}. ${q.html}</legend><ul class="options">${options}</ul><div class="mt-feedback" aria-live="polite"></div><details class="mt-answer"><summary>${m.show}</summary><p><strong>${m.answer(OPTION_KEYS[right])}</strong> <span data-explain>${q.explain}</span></p></details></fieldset>`;
+    })
+    .join('');
+  const texts = ['progress', 'pending', 'result', 'right', 'wrong'].map((key) => ` data-${key}="${esc(m[key])}"`).join('');
+  return `<section class="minitest" aria-labelledby="minitesti" data-minitest${texts}>
+<div class="mt-head"><h2 id="minitesti" tabindex="-1">${m.title(questions.length)}</h2><p class="mt-progress" data-count>${m.count(questions.length)}</p></div>
+<p class="meta">${m.intro}</p>
+${items}
+<div class="mt-foot"><p class="mt-score" data-score>${m.noScript}</p><button class="btn btn-ghost" type="button" data-reset hidden>${m.reset}</button></div>
+</section>`;
+}
+
+function toc(html, T, extra) {
+  const items = [...html.matchAll(/<h2 id="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g)].map(([, id, text]) => [id, stripTags(text)]);
+  if (items.length < MIN_TOC) return '';
+  const links = items.map(([id, text]) => `<li><a href="#${id}">${esc(text)}</a></li>`).join('');
+  return `<nav class="toc" aria-labelledby="sisallys"><details><summary id="sisallys">${T.article.toc}</summary><ol>${links}</ol>${extra}</details></nav>`;
+}
+
+// Traffic rule articles: the topic's place among the theory topics, the
+// neighbouring topics that have an article, and the topic's signs.
+function rulesParts(page, ctx, T) {
+  const { data, url } = page;
+  const R = T.rules;
+  const topics = ctx.theoryTopics;
+  const index = topics.findIndex((t) => t.id === String(data.topic));
+  const topic = topics[index];
+  const articles = topics.map((t) => ctx.topicArticles.get(t.id)).filter(Boolean);
+  const at = articles.findIndex((a) => a.url === url);
+  const card = (article, label, rel) => (article ? `<li><a class="guide-card" href="${article.url}" rel="${rel}"><span>${label}</span><strong>${esc(article.title)}</strong></a></li>` : '');
+  const hub = ctx.routes.has('/liikennesaannot/') ? `<a class="more" href="/liikennesaannot/">${R.all(topics.length)}</a>` : '';
+  const pager = `<nav class="topic-pager" aria-label="${R.pager}"><ul class="guide-grid">${card(articles[at - 1], R.prev, 'prev')}${card(articles[at + 1], R.next, 'next')}</ul>${hub}</nav>`;
+
+  const signs = [].concat(data.signs || []).map((code) => ctx.signData.byCode.get(String(code)));
+  const groups = [...new Set(signs.map((s) => s.group))];
+  const more = groups.length === 1
+    ? `<a class="more" href="${groups[0].url}">${R.group(esc(groups[0].fi))}</a>`
+    : `<a class="more" href="/liikennemerkit/">${R.allSigns}</a>`;
+  const signList = signs.length
+    ? `<nav class="related" aria-labelledby="aiheen-merkit"><h2 id="aiheen-merkit">${R.signs}</h2><ul>${signs
+        .map((s) => `<li><a href="${s.url}">${signImage(s, { alt: '' })}<span>${esc(s.code)} ${esc(s.nameFi)}</span></a></li>`)
+        .join('')}</ul>${more}</nav>`
+    : '';
+  const app = cta(ctx, url, { title: ctx.config.name, text: R.appText(esc(topic[T.lang] || topic.fi)), cls: 'rail-app' });
+  return {
+    chip: `<p class="eyebrow">${R.chip(index + 1, topics.length)}</p>`,
+    rail: `<div class="rail">${app}${signList}</div>`,
+    pager,
+    hub
+  };
+}
+
 export function pageRoute(page, ctx) {
   const { data, url } = page;
   const T = ui(ctx.lang);
@@ -67,18 +162,35 @@ export function pageRoute(page, ctx) {
   const defaults = DEFAULT_CTA[T.lang];
   const ctaBlock = data.cta === false ? '' : cta(ctx, url, { title: data.ctaTitle || defaults.title, text: data.ctaText || defaults.text });
   const ogImage = ogImageFor(ctx);
+  const rules = isArticle && data.topic ? rulesParts(page, ctx, T) : null;
+  const points = isArticle ? keyPoints(data.keyPoints, T) : '';
+  const test = rendered.minitest ? minitestSection(rendered.minitest, T) : '';
+  // The contents list the key points, the text's sections and the minitest.
+  const contents = isArticle ? toc(points + html + test, T, rules?.hub || '') : '';
+  const classes = ['article', contents && 'has-toc', contents && rules && 'has-rail'].filter(Boolean).join(' ');
   const body = `<div class="wrap">
 ${breadcrumb(crumbs, T.lang)}
-<article>
+<article class="${classes}">
 <header class="page-head">
+${rules ? rules.chip : ''}
 <h1>${esc(data.h1)}</h1>
 ${data.lead ? `<p class="lead">${esc(data.lead)}</p>` : ''}
+${isArticle ? metaLine(data, T) : ''}
 </header>
+${contents}
+<div class="article-body">
 ${data.disclaimer ? notice(T.disclaimer) : ''}
+${points}
 ${isArticle ? adSlot('top') : ''}
 <div class="prose">${html}</div>
+${test}
 ${ctaBlock}
-${sources(data.sources, data.updated, T.lang)}
+</div>
+${rules ? rules.rail : ''}
+<footer class="article-foot">
+${sources(data.sources, isArticle ? null : data.updated, T.lang)}
+${rules ? rules.pager : ''}
+</footer>
 </article>
 </div>`;
 
@@ -128,9 +240,11 @@ ${sources(data.sources, data.updated, T.lang)}
     ogType: isArticle ? 'article' : 'website',
     scripts: [
       ...(data.layout === 'quiz' ? ['quiz'] : []),
+      ...(test ? ['minitest'] : []),
       ...(html.includes('data-calc') ? ['calculator'] : []),
       ...(html.includes('data-site-search') ? ['search'] : [])
     ],
     jsonld
   };
 }
+

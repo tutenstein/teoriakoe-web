@@ -106,7 +106,8 @@ Frontmatter (between `---` lines):
 | `sources` | list of `Title \| https://url` lines, shown as "Lähteet" |
 | `layout` | `article` (default), `plain`, `quiz`, `home`, `sign-list` (the English sign list) |
 | `topic` | Traffic rule articles: the id of the app's theory topic the article explains (`data/theory-topics.json`, e.g. `parking`); the topic card on `/liikennesaannot/` links to it |
-| `signs` | Traffic rule articles: sign codes the article explains, e.g. `[C37, C38]`; those sign pages link back to the article |
+| `signs` | Traffic rule articles: sign codes the article explains, e.g. `[C37, C38]`; those sign pages link back to the article, and the article's side column lists them |
+| `keyPoints` | Articles: a `- item` list shown as the "Pääkohdat" box above the text; each item names its section of the law |
 | `fi` | Swedish and English pages only: the URL of the Finnish version, e.g. `fi: /teoriakoe/`; all versions then name each other in hreflang |
 | `disclaimer: true` | shows the independence notice at the top (all pages about the theory test) |
 | `ctaTitle`, `ctaText`, `cta: false` | the app box at the end of the page |
@@ -125,10 +126,76 @@ places an ad slot. Other paragraph-only components: `{{quiz}}`, `{{search}}`, `{
 `{{signs}}` (sign pages), `{{screens}}` and `{{compare}}` (app screenshots, free vs Premium),
 `{{disclaimer}}` (independence notice), `{{laskuri}}` (pass calculator), `{{koepaikat}}` and
 `{{palveluntuottajat}}` (2027 service points and providers' bookings), `{{aiheet}}` (the 14
-theory topics on `/liikennesaannot/`), `{{haku}}` (site search, on the search pages). A section titled
+theory topics on `/liikennesaannot/`), `{{haku}}` (site search, on the search pages),
+`{{merkit:B5,B6}}` (cards for the named signs; an unknown code stops the build) and
+`{{minitestit}}` (links to every article that has a minitest, on `/harjoittele/`). A section titled
 `## Usein kysytyt kysymykset` (Swedish pages: `## Vanliga frågor`, English pages:
 `## Frequently asked questions`) with `###`
 questions becomes an accordion and `FAQPage` JSON-LD.
+
+### Article layout
+
+Every page with `layout: article` (the default) is built the same way:
+
+- **Head:** on traffic rule articles a topic label ("Liikennesäännöt · aihe 2/14"), then the h1,
+  the lead and a line with the update date and the sources' names, which links to "Lähteet".
+- **Contents:** an article with four or more `##` headings gets a "Tällä sivulla" list. It is a
+  closed `<details>` box; from 1100 px `src/js/site.js` opens it, and it sits in its own column
+  and stays on screen while the reader scrolls. Without JavaScript the box simply stays closed.
+- **Side column (traffic rule articles only, from 1100 px):** the app box and "Tämän aiheen
+  merkit", the signs from `signs:` with a link to their group. Below 1100 px the sign list
+  follows the text and the app box is hidden, so a page never shows more than two app promotions
+  at one screen width: the side box and the closing box from 1100 px, only the closing box from
+  760 px, and the closing box and the download bar below 760 px.
+- **End of the page:** the text, the FAQ, the minitest, the closing app box, "Lähteet" and, on
+  traffic rule articles, links to the previous and next topic (in the order of
+  `data/theory-topics.json`, skipping topics without an article) and to all 14 topics.
+
+Markdown blocks used in the articles:
+
+```markdown
+> [!SÄÄNTÖ] 24 §
+> Ajoneuvolla on väistettävä oikealta lähestyvää ajoneuvoa ellei 2–4 momentissa toisin säädetä.
+
+> [!MUISTA]
+> kärkikolmio velvoittaa väistämään, ei pysähtymään (liite 3).
+```
+
+`[!SÄÄNTÖ]` (Swedish `[!REGEL]`, English `[!RULE]`) quotes the law word for word from Finlex and
+needs the section after the tag; shorten a quote only with `[…]`. `[!MUISTA]` (`[!TIPS]`,
+`[!TIP]`) becomes a "Muista kokeessa:" tip, so its text starts with a small letter. An unknown
+tag stops the build.
+
+A section titled `## Minitesti` (`## Minitest`, `## Mini quiz`) becomes a short quiz after the
+FAQ:
+
+```markdown
+## Minitesti
+
+### Lähdet pysäköintipaikalta tielle. Ketä sinun on väistettävä?
+
+- [x] Kaikkia muita tienkäyttäjiä
+- [ ] Vain oikealta tulevia ajoneuvoja
+- [ ] Vain jalankulkijoita ja pyöräilijöitä
+
+Pysäköintipaikalta tielle tulevan on aina väistettävä muita tienkäyttäjiä (24 §).
+```
+
+The build stops unless every question has 2–4 options, exactly one `[x]` and an explanation
+after the options that names its section (`§` or `liite`). The questions are written for this
+site from the law; never copy them from the app or from the official test. `src/js/minitest.js`
+is loaded only on pages with a minitest: it shows the answer and explanation after each click,
+counts the answers ("2/3 vastattu") and gives the score with "Tee uudelleen". Nothing is
+stored. Without JavaScript the option buttons stay disabled and every question has a
+"Näytä vastaus" box with the answer.
+
+### Harjoittele
+
+`/harjoittele/` (`content/pages/harjoittele.md`) gathers the practice tools: the sign quiz, the
+minitests by topic (`{{minitestit}}`, sorted by topic), the pass calculator and the app's mock
+exam. In the Finnish menu "Harjoittele" took the place of "Merkkitesti"; it is also marked as
+the current section on `/liikennemerkkitesti/`. The Finnish footer links it in the Teoriakoe
+column. The Swedish and English menus are unchanged.
 
 Facts about the driving licence, the theory test, prices and age limits come only from
 traficom.fi and Finlex, and every article lists its sources; the providers' own pages are linked
@@ -145,7 +212,8 @@ because a few of their sentences do not match the Road Traffic Act word for word
 "ajovalot aina päällä", where section 49 allows headlights or daytime running lights).
 
 Every rule in an article names its section of Tieliikennelaki 729/2018 (Finlex), and the
-sources list the sections. The first articles, all checked on 8.12.2026:
+sources list the sections. The first articles were written on 8.12.2026 and checked again on
+14.12.2026, when their key points, quoted sections and minitests were added:
 
 | Article | Topic | Sections | Signs that link to it |
 |---|---|---|---|
@@ -380,6 +448,8 @@ Google-certified CMP only come with AdSense.
   and `static/badges/google-play-en.png` (Google Play, English:
   `https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png`),
   all four downloaded on 8.12.2026. All badges are shown at the same visible height (52 px).
+  The Google Play PNGs were scaled down on 14.12.2026 from 646×250 to 352×136, twice the
+  68 px they are drawn at, with their proportions kept and nothing else changed.
   Apple and Google allow these badges only
   unmodified and only as links to the app's store pages. Without the files the build falls
   back to plain text buttons.

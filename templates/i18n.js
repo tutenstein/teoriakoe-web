@@ -40,6 +40,33 @@ export const UI = {
       none: 'Ei osumia. Kokeile toista sanaa tai merkin tunnusta, esimerkiksi C38.'
     },
     screensLabel: 'Kuvia sovelluksesta',
+    article: { toc: 'Tällä sivulla', keyPoints: 'Pääkohdat', source: 'Lähde', sourceMany: 'Lähteet' },
+    // %a answered, %n questions, %c correct, %k the right option's letter.
+    minitest: {
+      title: (n) => `Minitesti: ${n} kysymystä`,
+      count: (n) => `${n} kysymystä`,
+      intro: 'Tarkista, jäikö sääntö mieleen. Vastauksia ei tallenneta.',
+      show: 'Näytä vastaus',
+      answer: (k) => `Oikea vastaus: ${k}.`,
+      noScript: 'Oikeat vastaukset perusteluineen näet kohdasta Näytä vastaus.',
+      progress: '%a/%n vastattu',
+      pending: 'Vastaa kaikkiin kysymyksiin, niin näet tuloksen.',
+      result: 'Tulos: %c/%n oikein',
+      right: 'Oikein!',
+      wrong: 'Ei aivan. Oikea vastaus on %k.',
+      reset: 'Tee uudelleen'
+    },
+    rules: {
+      chip: (n, total) => `Liikennesäännöt · aihe ${n}/${total}`,
+      signs: 'Tämän aiheen merkit',
+      group: (name) => `Koko ryhmä: ${name}`,
+      allSigns: 'Kaikki liikennemerkit',
+      appText: (topic) => `Teoria-aihe ${topic}, harjoituskoe ja 989 harjoitustehtävää puhelimessa.`,
+      pager: 'Liikennesääntöjen aiheet',
+      prev: '← Edellinen aihe',
+      next: 'Seuraava aihe →',
+      all: (n) => `Kaikki ${n} aihetta`
+    },
     disclaimer:
       'Teoriakoe FI on itsenäinen sovellus. Se ei ole sidoksissa Traficomiin, muihin viranomaisiin eikä kuljettajantutkintoja järjestäviin yrityksiin, eivätkä ne ole hyväksyneet sitä. Harjoituskysymykset eivät ole varsinaisen teoriakokeen kysymyksiä.',
     signCredit: 'Liikennemerkkien lähde: Väylävirasto'
@@ -76,6 +103,32 @@ export const UI = {
       none: 'Inga träffar. Pröva ett annat ord eller ett märkes kod, till exempel C38.'
     },
     screensLabel: 'Bilder från appen',
+    article: { toc: 'På den här sidan', keyPoints: 'Huvudpunkter', source: 'Källa', sourceMany: 'Källor' },
+    minitest: {
+      title: (n) => `Minitest: ${n} frågor`,
+      count: (n) => `${n} frågor`,
+      intro: 'Kontrollera om regeln fastnade. Svaren sparas inte.',
+      show: 'Visa svaret',
+      answer: (k) => `Rätt svar: ${k}.`,
+      noScript: 'De rätta svaren med motiveringar finns under Visa svaret.',
+      progress: '%a/%n besvarade',
+      pending: 'Svara på alla frågor för att se resultatet.',
+      result: 'Resultat: %c/%n rätt',
+      right: 'Rätt!',
+      wrong: 'Inte riktigt. Rätt svar är %k.',
+      reset: 'Gör om'
+    },
+    rules: {
+      chip: (n, total) => `Trafikregler · avsnitt ${n}/${total}`,
+      signs: 'Märken i det här avsnittet',
+      group: (name) => `Hela gruppen: ${name}`,
+      allSigns: 'Alla vägmärken',
+      appText: (topic) => `Avsnittet ${topic}, provtest och 989 övningsuppgifter i telefonen.`,
+      pager: 'Trafikreglernas avsnitt',
+      prev: '← Föregående avsnitt',
+      next: 'Nästa avsnitt →',
+      all: (n) => `Alla ${n} avsnitt`
+    },
     disclaimer:
       'Teoriakoe FI är en fristående app. Den är inte knuten till eller godkänd av Traficom, andra myndigheter eller de företag som ordnar förarexamina. Övningsfrågorna är inte frågor från det riktiga teoriprovet.',
     signCredit: 'Vägmärkenas källa: Trafikledsverket (Väylävirasto)'
@@ -112,6 +165,32 @@ export const UI = {
       none: 'No results. Try another word or a sign code such as C38.'
     },
     screensLabel: 'Screenshots of the app',
+    article: { toc: 'On this page', keyPoints: 'Key points', source: 'Source', sourceMany: 'Sources' },
+    minitest: {
+      title: (n) => `Mini quiz: ${n} questions`,
+      count: (n) => `${n} questions`,
+      intro: 'Check that the rule stuck. Your answers are not saved.',
+      show: 'Show the answer',
+      answer: (k) => `Right answer: ${k}.`,
+      noScript: 'The right answers and the reasons are under Show the answer.',
+      progress: '%a/%n answered',
+      pending: 'Answer every question to see your result.',
+      result: 'Result: %c/%n right',
+      right: 'Right!',
+      wrong: 'Not quite. The right answer is %k.',
+      reset: 'Try again'
+    },
+    rules: {
+      chip: (n, total) => `Traffic rules · topic ${n}/${total}`,
+      signs: 'Signs in this topic',
+      group: (name) => `The whole group: ${name}`,
+      allSigns: 'All road signs',
+      appText: (topic) => `The topic ${topic}, a mock exam and 989 practice tasks on your phone.`,
+      pager: 'Traffic rule topics',
+      prev: '← Previous topic',
+      next: 'Next topic →',
+      all: (n) => `All ${n} topics`
+    },
     disclaimer:
       'Teoriakoe FI is an independent app. It is not affiliated with or endorsed by Traficom, other authorities or the companies that run driving tests. The practice questions are not the actual theory test questions.',
     signCredit: 'Road sign source: Väylävirasto (Finnish Transport Infrastructure Agency)'
