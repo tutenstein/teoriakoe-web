@@ -14,7 +14,7 @@ Suomen liikennesäännöt ovat tieliikennelaissa 729/2018, joka tuli voimaan 1.6
 
 ## Missä järjestyksessä ohjeita noudatetaan
 
-Kun ohjeet ovat ristiriidassa, ensin noudatetaan liikenteenvalvojan tai muun liikenteenohjaajan antamaa merkkiä tai käskyä. Seuraavaksi tulevat liikenteenohjauslaitteet, kuten liikennevalot, liikennemerkit ja tiemerkinnät. Niiden osoittamaa velvollisuutta noudatetaan silloinkin, kun se poikkeaa yleisestä liikennesäännöstä, ja liikennevalot menevät väistämisvelvollisuutta osoittavan merkin edelle (8 §).
+Kun ohjeet ovat ristiriidassa, ensin noudatetaan liikenteenvalvojan tai muun liikenteenohjaajan antamaa merkkiä tai käskyä. Seuraavaksi tulevat liikenteenohjauslaitteet, kuten liikennevalot, liikennemerkit ja tiemerkinnät. Niiden osoittamaa velvollisuutta noudatetaan silloinkin, kun se poikkeaa yleisestä liikennesäännöstä, ja liikennevalot menevät väistämisvelvollisuutta osoittavan merkin edelle (8 §). Valojen merkitykset ovat sivulla [Liikennevalot ja liikenteenohjaus](/liikennesaannot/liikennevalot-ja-liikenteenohjaus/).
 
 Yleiset säännöt, kuten oikealta tulevan väistäminen, ratkaisevat vasta, kun mikään edellä mainituista ei ohjaa tilannetta. Tästä kerrotaan tarkemmin sivulla [Väistämissäännöt ja risteykset](/liikennesaannot/vaistamissaannot-ja-risteykset/).
 

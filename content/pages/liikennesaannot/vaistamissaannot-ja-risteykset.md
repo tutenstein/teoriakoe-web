@@ -27,7 +27,7 @@ Liikenteenvalvojan, esimerkiksi poliisin, ja muun liikenteenohjaajan antamaa mer
 > [!SÄÄNTÖ] 8 §
 > Liikenteenohjauslaitteella osoitettua velvollisuutta on noudatettava, vaikka se edellyttäisi poikkeamista liikennesäännöstä. Liikennevalo-opaste on kuitenkin ensisijainen väistämisvelvollisuutta osoittavaan liikenteenohjauslaitteeseen nähden.
 
-Yleiset väistämissäännöt ratkaisevat siis vasta, kun ohjaajaa, valoja tai merkkejä ei ole.
+Yleiset väistämissäännöt ratkaisevat siis vasta, kun ohjaajaa, valoja tai merkkejä ei ole. Valojen ja käsimerkkien merkitykset käydään läpi sivulla [Liikennevalot ja liikenteenohjaus](/liikennesaannot/liikennevalot-ja-liikenteenohjaus/).
 
 ## Oikean käden sääntö
 

@@ -62,7 +62,7 @@ Kun palaat alueen sisällä olevalta erikseen rajoitetulta tieltä takaisin alue
 > [!SÄÄNTÖ] 5 §
 > Ajoneuvo ja raitiovaunu on voitava pysäyttää edessä olevan tien näkyvällä osalla ja kaikissa ennakoitavissa tilanteissa.
 
-Rajoitus on yläraja. Nopeus ja etäisyys muihin on sovitettava tien kuntoon, säähän, keliin, näkyvyyteen sekä ajoneuvon kuormaan ja kuorman laatuun (5 §). Pimeällä, sumussa, mäen harjalla tai jyrkässä kaarteessa näet tietä eteenpäin vain lyhyen matkan, joten turvallinen nopeus voi olla paljon rajoitusta pienempi.
+Rajoitus on yläraja. Nopeus ja etäisyys muihin on sovitettava tien kuntoon, säähän, keliin, näkyvyyteen sekä ajoneuvon kuormaan ja kuorman laatuun (5 §). Pimeällä, sumussa, mäen harjalla tai jyrkässä kaarteessa näet tietä eteenpäin vain lyhyen matkan, joten turvallinen nopeus voi olla paljon rajoitusta pienempi. Liukkaan kelin säännöistä ja talvirenkaista kerrotaan sivulla [Talviajo](/liikennesaannot/talviajo/).
 
 > [!MUISTA]
 > liian suuri nopeus voi olla myös rajoitusta pienempi. Jos et pystyisi pysäyttämään ajoneuvoa näkemälläsi tieosuudella, ajat tilanteeseen nähden liian lujaa (5 §).

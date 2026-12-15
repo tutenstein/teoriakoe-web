@@ -22,7 +22,7 @@ sources:
 
 ## Huolellisuus ja varovaisuus
 
-Tieliikennelain periaatteita käsittelevä luku alkaa yleisellä velvollisuudella: sinun on noudatettava sääntöjen lisäksi sitä huolellisuutta ja varovaisuutta, jota olosuhteet edellyttävät. Velvollisuus koskee kaikkia tienkäyttäjiä, ja sen varassa ratkaistaan tilanteet, joita mikään yksittäinen pykälä tai merkki ei kata.
+Tieliikennelain periaatteita käsittelevä luku alkaa yleisellä velvollisuudella: sinun on noudatettava sääntöjen lisäksi sitä huolellisuutta ja varovaisuutta, jota olosuhteet edellyttävät. Velvollisuus koskee kaikkia tienkäyttäjiä, ja sen varassa ratkaistaan tilanteet, joita mikään yksittäinen pykälä tai merkki ei kata. Huolellisuus alkaa omasta ajokunnosta, josta kerrotaan sivulla [Kuljettajan kunto](/liikennesaannot/kuljettajan-kunto/).
 
 > [!SÄÄNTÖ] 3 §
 > Vaaran ja vahingon välttämiseksi tienkäyttäjän on noudatettava liikennesääntöjä sekä olosuhteiden edellyttämää huolellisuutta ja varovaisuutta. Liikennettä ei saa tarpeettomasti estää eikä haitata.
