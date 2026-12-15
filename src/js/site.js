@@ -14,12 +14,15 @@
 })();
 
 (() => {
-  // Generic download buttons go straight to the visitor's own store.
+  // Generic download buttons go straight to the visitor's own store, and the
+  // download page (/lataa/, where the QR code points) sends a phone on to it.
   const ua = navigator.userAgent;
   const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
   const platform = ios ? 'ios' : /Android/.test(ua) ? 'android' : null;
   if (platform) {
     for (const link of document.querySelectorAll('a[data-store-auto]')) link.href = link.dataset[platform];
+    const redirect = document.querySelector('[data-store-redirect]');
+    if (redirect) location.replace(redirect.dataset[platform]);
   }
 
   // The download bar appears once the reader is half way down the page, and

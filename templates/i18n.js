@@ -28,6 +28,7 @@ export const UI = {
     appStoreAlt: 'Lataa App Storesta',
     playAlt: 'Hanki se Google Playsta',
     appLabel: 'Teoriakoe FI -sovellus',
+    qr: { alt: 'QR-koodi sovelluksen lataussivulle', text: 'Skannaa puhelimen kameralla.' },
     sticky: { text: 'Harjoittele teoriakokeeseen', button: 'Lataa', href: '/sovellus/', close: 'Sulje latauspalkki' },
     app: { label: 'Sovellus', href: '/sovellus/' },
     search: {
@@ -91,6 +92,7 @@ export const UI = {
     appStoreAlt: 'Hämta i App Store',
     playAlt: 'Ladda ned på Google Play',
     appLabel: 'Appen Teoriakoe FI',
+    qr: { alt: 'QR-kod till appens nedladdningssida', text: 'Skanna med mobilens kamera.' },
     sticky: { text: 'Öva inför teoriprovet', button: 'Ladda ned', href: '/sv/#appen', close: 'Stäng nedladdningsfältet' },
     app: { label: 'Appen', href: '/sv/#appen' },
     search: {
@@ -153,6 +155,7 @@ export const UI = {
     appStoreAlt: 'Download on the App Store',
     playAlt: 'Get it on Google Play',
     appLabel: 'Teoriakoe FI app',
+    qr: { alt: 'QR code for the app download page', text: 'Scan with your phone camera.' },
     sticky: { text: 'Practise for the theory test', button: 'Get the app', href: '/en/#app', close: 'Close the download bar' },
     app: { label: 'App', href: '/en/#app' },
     search: {

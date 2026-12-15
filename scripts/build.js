@@ -7,7 +7,7 @@ import config from '../site.config.js';
 import { Assets } from './lib/assets.js';
 import { parseFrontmatter } from './lib/frontmatter.js';
 import { countMinitest, createMarkdown } from './lib/markdown.js';
-import { adSlot, campaignSlug, compareTable, MAX_CAMPAIGN, minitestList, passCalculator, screenshots, signCards, topicList } from '../templates/components.js';
+import { adSlot, campaignSlug, checkCampaign, compareTable, minitestList, passCalculator, screenshots, signCards, topicList } from '../templates/components.js';
 import { signCodeSlug } from './lib/text.js';
 import { layout } from '../templates/layout.js';
 import { langOf, ui } from '../templates/i18n.js';
@@ -119,8 +119,9 @@ async function buildAssets(assets) {
     fonts,
     screens,
     badges,
-    icon64: await assets.file('img/icon-64.png'),
+    icon72: await assets.file('img/icon-72.png'),
     icon112: await assets.file('img/icon-112.png'),
+    qr: await assets.file('img/qr-lataa.svg'),
     icon512: await assets.file('img/icon-512.png'),
     og: ogs.fi,
     ogs
@@ -269,12 +270,7 @@ async function main() {
   for (const s of signData.signs) campaigns.set(s.url, `merkki-${signCodeSlug(s.code)}`);
   for (const p of pages) if (p.data.campaign) campaigns.set(p.url, String(p.data.campaign));
   const campaignFor = (url) => campaigns.get(url) ?? campaignSlug(url);
-  for (const url of known) {
-    const name = campaignFor(url);
-    if (name.length > MAX_CAMPAIGN || !/^[a-z0-9-]+$/.test(name)) {
-      throw new Error(`Campaign name "${name}" for ${url}: use a-z, 0-9 and "-", at most ${MAX_CAMPAIGN} characters (frontmatter "campaign")`);
-    }
-  }
+  for (const url of known) checkCampaign(campaignFor(url), url);
 
   const render = createMarkdown({
     resolveHref(href) {

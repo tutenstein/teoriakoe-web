@@ -8,6 +8,7 @@ crumb: Liikennemerkkitesti
 updated: 2026-11-05
 ctaTitle: Merkkien jälkeen koko teoria
 ctaText: Teoriakoe FI -sovelluksessa on 989 harjoitustehtävää, harjoituskoe ja kaikki 373 merkkiä muistikortteina. Lataaminen on ilmaista, Premium on vapaaehtoinen.
+stickyCta: false
 ---
 
 {{quiz}}

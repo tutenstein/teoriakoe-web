@@ -98,12 +98,14 @@ async function syncImages() {
   const img = out('static/img');
   await fs.mkdir(path.join(img, 'screens'), { recursive: true });
   const icon = path.join(app, 'store/android/metadata/fi-FI/images/icon.png');
-  for (const size of [512, 192, 64]) {
+  for (const size of [512, 192]) {
     await sharp(icon).resize(size).png().toFile(path.join(img, `icon-${size}.png`));
   }
-  // The app box shows the icon at 56 px: 112 px is enough for 2x screens, and a
-  // 128-colour palette keeps the file near 2 KB.
+  // The app box shows the icon at 56 px and the download bar, the home pages'
+  // app band and the sign test result at 36 px: 112 and 72 px are enough for 2x
+  // screens, and a 128-colour palette keeps the files near 2 KB and 1 KB.
   await sharp(icon).resize(112).png({ palette: true, colors: 128 }).toFile(path.join(img, 'icon-112.png'));
+  await sharp(icon).resize(72).png({ palette: true, colors: 128 }).toFile(path.join(img, 'icon-72.png'));
   await sharp(icon).resize(180).png().toFile(path.join(img, 'apple-touch-icon.png'));
   const fav = await sharp(icon).resize(32).png().toBuffer();
   await fs.writeFile(path.join(img, 'favicon-32.png'), fav);
@@ -133,6 +135,11 @@ async function syncImages() {
       }
     }
   }
+  // The app box on sign pages shows the Finnish sign screen 80 px wide.
+  await sharp(path.join(app, 'store/android/metadata/fi-FI/images/phoneScreenshots/05_road_signs.png'))
+    .resize({ width: 216 })
+    .webp({ quality: 80 })
+    .toFile(path.join(img, 'screens/05_road_signs-216.webp'));
 }
 
 // Subsets Manrope to Latin and writes WOFF2 files. Needs Python fontTools

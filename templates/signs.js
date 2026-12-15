@@ -184,7 +184,9 @@ ${signCheck(sign, data, byCode)}
 </div>
 ${cta(ctx, sign.url, {
   title: 'Opettele kaikki 373 merkkiä sovelluksella',
-  text: 'Teoriakoe FI -sovelluksessa on merkkihaku, muistikortit ja harjoitustehtäviä merkkiryhmittäin. Sovelluksen lataaminen on ilmaista.'
+  text: 'Teoriakoe FI -sovelluksessa on merkkihaku, muistikortit ja harjoitustehtäviä merkkiryhmittäin. Sovelluksen lataaminen on ilmaista.',
+  // The app's sign screen (static/img/screens/05_road_signs-216.webp, from `npm run sync`).
+  shot: { src: ctx.urls.screens.fi['05_road_signs-216'], width: 216, height: 384, alt: 'Hirvi-merkin kortti Teoriakoe FI -sovelluksessa' }
 })}
 ${content ? sources(data.sources, data.updated) : ''}
 ${pager}
