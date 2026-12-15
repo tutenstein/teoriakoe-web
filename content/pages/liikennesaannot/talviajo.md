@@ -77,6 +77,8 @@ Merkillä [A13 Liukas ajorata](merkki:A13) voidaan varoittaa tienpinnan liukkaud
 
 Kun ajoviiman nostama lumi rajoittaa olennaisesti auton näkymistä taaksepäin, takasumuvaloa saa käyttää ilman sumuakin (49 §).
 
+Pakkasaamun tyhjäkäynnin rajoista ja moottorin esilämmityksestä kerrotaan sivulla [Ympäristö ja taloudellinen ajo](/liikennesaannot/ymparisto-ja-taloudellinen-ajo/).
+
 ## Usein kysytyt kysymykset
 
 ### Milloin talvirenkaat on vaihdettava alle?
