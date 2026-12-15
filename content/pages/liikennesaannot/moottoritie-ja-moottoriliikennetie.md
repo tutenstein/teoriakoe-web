@@ -90,7 +90,7 @@ Jos ajoneuvo on onnettomuuden, vaurion tai muun pakottavan syyn vuoksi jouduttu 
 > [!SÄÄNTÖ] 57 §
 > Ajoneuvon kuljettajan on huolehdittava siitä, että tielle asetetaan varoituskolmio, jos ajoneuvo on pysähtynyt taajaman ulkopuolelle ajoradalle sellaiseen paikkaan, että se voi riittämättömän näkyvyyden vuoksi tai muusta syystä olla vaarana liikenteelle.
 
-Velvollisuus koskee ajoneuvoa, jossa varoituskolmio on pakollinen varuste, ja tarvittaessa muita on varoitettava muillakin keinoin. Kolmio sijoitetaan niin etäälle, että muut huomaavat varoituksen hyvissä ajoin, ja se poistetaan, kun ajoneuvosta ei enää ole vaaraa (57 §).
+Velvollisuus koskee ajoneuvoa, jossa varoituskolmio on pakollinen varuste, ja tarvittaessa muita on varoitettava muillakin keinoin. Kolmio sijoitetaan niin etäälle, että muut huomaavat varoituksen hyvissä ajoin, ja se poistetaan, kun ajoneuvosta ei enää ole vaaraa (57 §). Hätäilmoituksesta ja ensiavusta kerrotaan sivulla [Onnettomuudet ja ensiapu](/liikennesaannot/onnettomuudet-ja-ensiapu/).
 
 ## Kiellot yhdellä silmäyksellä
 

@@ -20,7 +20,7 @@ Liikennemerkkitestissä tunnistat kymmenen merkkiä kuvasta neljän vaihtoehdon 
 
 ## Minitestit aiheittain
 
-Liikennesääntöjen artikkelit päättyvät kolmen kysymyksen minitestiin. Kysymykset on kirjoitettu tieliikennelain pohjalta, ja jokaisen vastauksen perustelussa mainitaan pykälä, josta sääntö löytyy. Uusia minitestejä tulee sitä mukaa kuin aiheita julkaistaan.
+Liikennesääntöjen artikkelit päättyvät kolmen kysymyksen minitestiin. Kysymykset on kirjoitettu lain pohjalta, ja jokaisen vastauksen perustelussa mainitaan pykälä, josta sääntö löytyy. Minitesti on kaikissa 14 aiheessa.
 
 {{minitestit}}
 

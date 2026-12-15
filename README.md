@@ -220,7 +220,8 @@ because a few of their sentences do not match the Road Traffic Act word for word
 Every rule in an article names its section of Tieliikennelaki 729/2018 (Finlex), and the
 sources list the sections. The first three articles were written on 8.12.2026 and checked again
 on 14.12.2026, when their key points, quoted sections and minitests were added. Stages 4A and 4B
-added eight more on 14.12.2026:
+added eight more on 14.12.2026, and stage 4C added the last three on 15.12.2026, so every topic
+now has an article:
 
 | Article | Topic | Sections | Signs that link to it |
 |---|---|---|---|
@@ -235,16 +236,20 @@ added eight more on 14.12.2026:
 | `/liikennesaannot/tiemerkinnat/` | `markings` | 2, 8, 35, 37, 84–87, 195 § and annexes 4.1–4.3 | none |
 | `/liikennesaannot/talviajo/` | `winter` | 5, 49, 104–106 § and annex 3, plus two Traficom pages on tyres | A13, C48 |
 | `/liikennesaannot/kuljettajan-kunto/` | `fitness` | 6 a, 17, 17 a, 37, 183, 183 a §, Criminal Code chapter 23 sections 3, 4, 8, 9 and 12, Driving Licence Act sections 4, 17, 20–21 and 64 | none |
+| `/liikennesaannot/ajoneuvon-kunto-ja-varusteet/` | `vehicle` | 6, 13, 56–57, 101, 107–110, 182 §, Vehicle Act sections 12–13, 44, 149–151, 159 and 198, plus Traficom's page on inspection intervals | none |
+| `/liikennesaannot/onnettomuudet-ja-ensiapu/` | `accident` | 7, 51, 57 § and annex 3, Rescue Act section 3, Criminal Code chapter 21 section 15 and chapter 23 section 11, plus five Finnish Red Cross first aid pages | G9, G21, G22, H26 |
+| `/liikennesaannot/ymparisto-ja-taloudellinen-ajo/` | `eco` | 6, 54–55 §, plus Motiva's page on energy-efficient driving | none |
 
 Most article paths are longer than 36 characters, so those articles set `campaign`
 (`saannot-vaistaminen`, `saannot-pysakointi`, `saannot-pihakatu`, `saannot-perussaannot`,
-`saannot-nopeus`, `saannot-ohittaminen`, `saannot-moottoritie`, `saannot-liikennevalot`). The
+`saannot-nopeus`, `saannot-ohittaminen`, `saannot-moottoritie`, `saannot-liikennevalot`,
+`saannot-ajoneuvo`, `saannot-onnettomuus`, `saannot-taloudellinen`). The
 paths of `tiemerkinnat`, `talviajo` and `kuljettajan-kunto` would fit, but they set
 `saannot-tiemerkinnat`, `saannot-talviajo` and `saannot-kunto` too, so every rule article shares
 the `saannot-` prefix. The app's overtaking summary says lanes always merge in turn
 ("vuorottelu"); the law says so only where sign E30 stands, and section 35 applies elsewhere. The
-article follows the law. Each topic on `/liikennesaannot/` has the id `aihe-<topic>`, so the home
-page can link to a topic that has no article yet.
+article follows the law. Each topic on `/liikennesaannot/` has the id `aihe-<topic>`, which the
+home page links to.
 
 Stage 4B uses only Finlex and Traficom: the Road Traffic Act, the Criminal Code (rikoslaki
 39/1889, chapter 23), the Driving Licence Act (ajokorttilaki 386/2011), Traficom's page on summer
@@ -267,6 +272,34 @@ three-second gap, where black ice forms, clearing snow from the roof, how fast a
 the body, medicine warning labels); the articles leave it out. Open item: Traficom's guidance on
 medicines and driving is only in a PDF, which was not downloaded, so the fitness article covers
 medicines from the law alone.
+
+Stage 4C uses Finlex, Traficom, the Finnish Red Cross (Suomen Punainen Risti) and Motiva, HTML
+pages only: the Road Traffic Act, the Vehicle Act (ajoneuvolaki 82/2021), the Rescue Act
+(pelastuslaki 379/2011), the Criminal Code, Traficom's page on inspection intervals (updated
+10.2.2026), five Red Cross first aid pages (emergency call, unconscious adult, CPR, severe
+bleeding, shock) and Motiva's page on charging, preheating and eco-driving (updated 26.11.2026).
+The pages of the Emergency Response Centre Agency (112.fi) answered with a security check on
+15.12.2026 and were not used; the Red Cross page on making an emergency call covers the same
+steps. First aid instructions name the Red Cross as their source instead of a section, and the
+minitest question on first aid ties the answer to the duty to assist (section 7).
+
+Where the app's summaries for these three topics state a rule differently, the articles follow
+the law:
+
+- **vehicle and accident:** both summaries require a reflective vest ("heijastinliivi") when
+  you step onto the road outside built-up areas. Neither the Road Traffic Act nor the Vehicle
+  Act requires one; section 13 says a pedestrian should generally use a reflector in the dark,
+  and the vehicle article says that.
+- **accident:** the summary calls CPR "paineluelvytys". The Red Cross page used gives 30
+  compressions and 2 rescue breaths, and the article follows it. The summary's "leaving the
+  scene is a crime" matches chapter 23, section 11 of the Criminal Code.
+- **eco:** the summary's idling rule matches section 55.
+
+The summaries also give advice that neither the law nor the pages used state (washer fluid and
+wipers as required checks, a load must not cover lights or the plate, a heavy roof rack changes
+braking and steering, do not move an injured person unless there is immediate danger, removing
+extra weight and an unused roof box, consumption rising "steeply" with speed); the articles
+leave it out.
 
 ### Swedish and English pages
 

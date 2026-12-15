@@ -97,6 +97,8 @@ Kaukovaloja ei saa käyttää (49 §):
 
 Etu- ja takasumuvaloja saa käyttää sumussa tai voimakkaassa sateessa. Takasumuvalon saa sytyttää myös, kun tiestä nouseva lumi, pöly tai loka rajoittaa olennaisesti ajoneuvon näkymistä taaksepäin (49 §).
 
+Tarpeelliset valaisimet kuuluvat ajoneuvon pakollisiin varusteisiin, joista kerrotaan sivulla [Ajoneuvon kunto ja varusteet](/liikennesaannot/ajoneuvon-kunto-ja-varusteet/).
+
 ## Turvavyö ja lasten turvalaitteet
 
 Autossa kuljettajan ja jokaisen matkustajan on käytettävä ajon aikana istumapaikalle asennettua turvavyötä tai muuta liikkumista estävää turvalaitetta. Sama velvollisuus on muun muassa nelipyörässä, traktorissa ja kolmipyöräisessä mopossa (90 §).
