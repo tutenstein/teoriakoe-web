@@ -6,7 +6,10 @@
   const QUESTIONS = 10;
   const startButton = root.querySelector('[data-start]');
   const groupSelect = root.querySelector('#quiz-group');
-  const storeLinks = document.querySelector('.cta .stores');
+  // The app row for the result. It sits hidden in the page, so src/js/site.js
+  // has already pointed its button at the visitor's store; it is kept here
+  // before the first question replaces the card.
+  const appRow = root.querySelector('[data-result-app] .quiz-cta');
   let data = null;
   let state = null;
 
@@ -132,14 +135,8 @@
     }
     const again = el('button', { class: 'btn btn-primary', type: 'button', text: 'Uusi testi' });
     again.addEventListener('click', start);
-    children.push(
-      el('div', { class: 'quiz-cta' },
-        el('p', {}, el('strong', { text: '989 tehtävää ja harjoituskoe sovelluksessa' })),
-        el('p', { text: 'Teoriakoe FI -sovelluksessa harjoittelet liikennemerkkien lisäksi sääntö-, kuva- ja riskientunnistustehtäviä sekä koko harjoituskoetta.' }),
-        storeLinks ? storeLinks.cloneNode(true) : ''
-      ),
-      el('div', { class: 'quiz-actions' }, again)
-    );
+    children.push(el('div', { class: 'quiz-actions' }, again));
+    if (appRow) children.push(appRow.cloneNode(true));
     card(...children);
     heading.focus();
   }

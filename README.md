@@ -116,7 +116,9 @@ Frontmatter (between `---` lines):
 | `fi` | Swedish and English pages only: the URL of the Finnish version, e.g. `fi: /teoriakoe/`; all versions then name each other in hreflang |
 | `disclaimer: true` | shows the independence notice at the top (all pages about the theory test) |
 | `ctaTitle`, `ctaText`, `cta: false` | the app box at the end of the page |
-| `campaign` | campaign name for the page's store links, when its path is longer than 36 characters |
+| `stickyCta: false` | no mobile download bar (the sign test and `/lataa/`) |
+| `storeRedirect: true` | `/lataa/` only: phones go straight on to their store, see "Download page and QR code" |
+| `campaign` | campaign name for the page's store links, when its path is longer than 36 characters or the page needs its own name (`/lataa/`: `qr`) |
 | `noindex: true`, `draft: true` | keep a page out of search / out of the build |
 | `app: true` | the app's own page (`/sovellus/`): adds the `SoftwareApplication` JSON-LD |
 | `eyebrow`, `quick`, `facts`, `noticeTitle`, `notice`, `noticeLink`, `steps`, `stepsLink`, `news` | home pages only, see "Home pages" below |
@@ -152,7 +154,9 @@ Every page with `layout: article` (the default) is built the same way:
   merkit", the signs from `signs:` with a link to their group. Below 1100 px the sign list
   follows the text and the app box is hidden, so a page never shows more than two app promotions
   at one screen width: the side box and the closing box from 1100 px, only the closing box from
-  760 px, and the closing box and the download bar below 760 px.
+  760 px, and the closing box and the download bar below 760 px. On a computer (from 760 px, with
+  a mouse) every app box also shows the QR code; in the side box it takes the place of the store
+  badges.
 - **End of the page:** the text, the FAQ, the minitest, the closing app box, "Lähteet" and, on
   traffic rule articles, links to the previous and next topic (in the order of
   `data/theory-topics.json`, skipping topics without an article) and to all 14 topics.
@@ -363,7 +367,8 @@ Two pages have no version in another language:
   Liikennesäännöt, Liikennemerkit, Ajokortti, Sovellus and Tietoa.
 - The mobile download bar (below 760 px) starts hidden and appears when the reader is half way
   down the page. After it is closed it stays away for the rest of the session. Home pages have
-  no bar, because they show the app in their own band. Its first check runs after the first
+  no bar, because they show the app in their own band, and neither do `/liikennemerkkitesti/`,
+  which shows an app row under the test result, and `/lataa/` (`stickyCta: false`). Its first check runs after the first
   paint, so reading the page height does not force an extra layout while the page loads.
 - Search pages: `/haku/`, `/sv/sok/` and `/en/search/` (`noindex`). The search index is built
   with the pages: every indexed page's title and description and every sign's code and its
@@ -467,8 +472,34 @@ of store link or campaign rule is made in one place. The names follow the app re
   `merkki-<code>` for sign pages (`merkki-c37`, `merkki-a1-1`) and `ryhma-<letter>`
   for group pages. The build stops on names over 36 characters (`ct` may have 40); set
   `campaign` in the frontmatter of such a page.
+- **Two names of their own:** `qr` for `/lataa/`, the page the QR code opens, and
+  `liikennemerkkitesti-tulos` for the app row under the sign test's result, so those downloads
+  show apart from the test page's app box (`liikennemerkkitesti`).
 
 Taps on Safari's Smart App Banner (`apple-itunes-app` meta tag) carry no campaign.
+
+### Download page and QR code
+
+- **`/lataa/`** (`content/pages/lataa.md`, `noindex`, not in the sitemap or the search) sends
+  a phone straight on to its store: `src/js/site.js` reads the store links from the
+  `data-store-redirect` element that `storeRedirect: true` adds and calls `location.replace`.
+  iPhones and iPads go to the App Store, Android phones to Google Play, both with the campaign
+  `qr`. A computer, or a phone without JavaScript, sees the page with the store badges and the
+  QR code.
+- **`static/img/qr-lataa.svg`** holds `https://teoria-koe.fi/lataa/` (QR version 3, error
+  correction M, the standard four-module margin). It was made once with macOS's own CoreImage
+  generator (`CIQRCodeGenerator`) and checked by decoding both the code and a rendering of the
+  SVG file. The address never changes, so the file does not need to be made again; the campaign
+  lives in the page, not in the code.
+- **Where it shows:** in every app box on screens from 760 px that have a mouse
+  (`(hover: hover)`), where the visitor is most likely on a computer. Phones and tablets keep the
+  store badges, and the image is not loaded there. In the side column of the traffic rule
+  articles the QR code takes the place of the badges.
+- **Sign pages** show the app's sign screen (`static/img/screens/05_road_signs-216.webp`, made by
+  `npm run sync`) in their app box instead of the icon.
+- **Sign test:** under the result, an app row with the 72 px icon, one sentence and a "Lataa"
+  button. The row is in the page from the start (hidden), so `site.js` points the button at the
+  visitor's own store; on a computer it opens `/lataa/`.
 
 ## Deployment
 

@@ -192,7 +192,7 @@ export function layout(route, ctx) {
   const sticky = route.stickyCta === false
     ? ''
     : `<div class="sticky-cta" data-shared hidden>
-<img src="${urls.icon64}" width="36" height="36" alt="">
+<img src="${urls.icon72}" width="36" height="36" alt="" loading="lazy">
 <p><strong>Teoriakoe FI</strong><br>${T.sticky.text}</p>
 <a class="btn btn-primary" href="${T.sticky.href}" data-store-auto data-ios="${esc(appStoreUrl(ctx, route.url))}" data-android="${esc(playUrl(ctx, route.url))}" rel="noopener">${T.sticky.button}</a>
 <button class="sticky-cta-close" type="button" aria-label="${T.sticky.close}">×</button>

@@ -289,7 +289,7 @@ export function appBand(ctx, url, t) {
   return `<aside class="app-band" id="${t.appId}" data-shared aria-labelledby="${t.appId}-otsikko">
 <div class="wrap app-grid">
 <div class="app-copy">
-<p class="app-eyebrow"><img src="${ctx.urls.icon64}" width="36" height="36" alt="" loading="lazy">${T.appLabel}</p>
+<p class="app-eyebrow"><img src="${ctx.urls.icon72}" width="36" height="36" alt="" loading="lazy">${T.appLabel}</p>
 <h2 id="${t.appId}-otsikko">${t.appTitle}</h2>
 <p>${t.appText}</p>
 <ul class="app-points">${points}</ul>

@@ -29,16 +29,25 @@ export function storePages(config) {
   return [config.appStore.url, `https://play.google.com/store/apps/details?id=${config.play.package}`];
 }
 
-export function playUrl(ctx, url) {
-  const referrer = `utm_source=${ctx.config.campaignSource}&utm_medium=web&utm_campaign=${ctx.campaignFor(url)}`;
+// A page's links use its campaign name; one part of a page may use its own name
+// (`campaign`), such as the sign test's result card.
+export function checkCampaign(name, where) {
+  if (name.length > MAX_CAMPAIGN || !/^[a-z0-9-]+$/.test(name)) {
+    throw new Error(`Campaign name "${name}" for ${where}: use a-z, 0-9 and "-", at most ${MAX_CAMPAIGN} characters (frontmatter "campaign")`);
+  }
+  return name;
+}
+
+export function playUrl(ctx, url, campaign = ctx.campaignFor(url)) {
+  const referrer = `utm_source=${ctx.config.campaignSource}&utm_medium=web&utm_campaign=${campaign}`;
   return `https://play.google.com/store/apps/details?id=${ctx.config.play.package}&referrer=${encodeURIComponent(referrer)}`;
 }
 
 // The plain store link until an App Store Connect provider token is set.
-export function appStoreUrl(ctx, url) {
+export function appStoreUrl(ctx, url, campaign = ctx.campaignFor(url)) {
   const { id, url: plain, providerToken } = ctx.config.appStore;
   if (!providerToken) return plain;
-  return `https://apps.apple.com/app/apple-store/id${id}?pt=${encodeURIComponent(providerToken)}&ct=web-${ctx.campaignFor(url)}&mt=8`;
+  return `https://apps.apple.com/app/apple-store/id${id}?pt=${encodeURIComponent(providerToken)}&ct=web-${campaign}&mt=8`;
 }
 
 // The official badges in the page language (static/badges/, README).
@@ -54,11 +63,26 @@ export function storeLinks(ctx, url) {
   return `<div class="stores">${link(apple, appStore, T.appStoreAlt, 'App Store', 'apple')}${link(play, googlePlay, T.playAlt, 'Google Play', 'play')}</div>`;
 }
 
+// The QR code points to /lataa/, which sends a phone on to its own store
+// (README, "Download page and QR code"). The CSS shows it only on screens from
+// 760 px with a mouse, where the visitor is most likely on a computer.
+export function qrCode(ctx) {
+  const T = ui(ctx.lang);
+  return `<p class="qr"><img src="${ctx.urls.qr}" width="112" height="112" alt="${T.qr.alt}" loading="lazy"><span>${T.qr.text}</span></p>`;
+}
+
 // `cls` adds a class: "rail-app" is the card in a rule article's side column.
-export function cta(ctx, url, { title, text, cls }) {
-  return `<aside class="cta${cls ? ` ${cls}` : ''}" data-shared aria-label="${ui(ctx.lang).appLabel}">
-<img src="${ctx.urls.icon112}" width="56" height="56" alt="" loading="lazy">
+// `shot` ({ src, width, height, alt }) shows a screenshot from the app in place
+// of the icon.
+export function cta(ctx, url, { title, text, cls, shot }) {
+  const classes = ['cta', cls, shot && 'has-shot'].filter(Boolean).join(' ');
+  const image = shot
+    ? `<img class="cta-shot" src="${shot.src}" width="${shot.width}" height="${shot.height}" alt="${esc(shot.alt)}" loading="lazy">`
+    : `<img src="${ctx.urls.icon112}" width="56" height="56" alt="" loading="lazy">`;
+  return `<aside class="${classes}" data-shared aria-label="${ui(ctx.lang).appLabel}">
+${image}
 <div class="cta-body"><p class="cta-title">${title}</p><p>${text}</p>${storeLinks(ctx, url)}</div>
+${qrCode(ctx)}
 </aside>`;
 }
 

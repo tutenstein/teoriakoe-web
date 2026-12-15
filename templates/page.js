@@ -9,7 +9,7 @@
 // chip, a side column with the app and the topic's signs, and links to the
 // previous and next topic.
 import { esc, stripTags } from '../scripts/lib/text.js';
-import { adSlot, breadcrumb, cta, notice, ogImage as ogImageFor, searchForm, signImage, sources, storePages } from './components.js';
+import { adSlot, appStoreUrl, breadcrumb, checkCampaign, cta, notice, ogImage as ogImageFor, playUrl, searchForm, signImage, sources, storePages } from './components.js';
 import { ui } from './i18n.js';
 import { providerTable, servicePointTables } from './service-points.js';
 
@@ -74,7 +74,17 @@ const QUIZ = `<div class="quiz" id="merkkitesti" data-quiz data-src="QUIZ_SRC">
 <div class="quiz-actions"><button class="btn btn-primary" type="button" data-start disabled>Aloita testi</button></div>
 <noscript><p>Testi toimii selaimessa ja tarvitsee JavaScriptin.</p></noscript>
 </div>
+RESULT_APP
 </div>`;
+
+// The app row that src/js/quiz.js shows under the test result. Its store links
+// have their own campaign name ("liikennemerkkitesti-tulos"), so downloads from
+// the result show apart from those of the page's app box. src/js/site.js points
+// the button at the visitor's own store; on a computer it opens /lataa/.
+function resultApp(ctx, url) {
+  const campaign = checkCampaign(`${ctx.campaignFor(url)}-tulos`, url);
+  return `<div hidden data-result-app><div class="quiz-cta"><img src="${ctx.urls.icon72}" width="36" height="36" alt="" loading="lazy"><p>Kaikki 373 merkkiä ja 989 tehtävää sovelluksessa.</p><a class="btn btn-primary" href="/lataa/" data-store-auto data-ios="${esc(appStoreUrl(ctx, url, campaign))}" data-android="${esc(playUrl(ctx, url, campaign))}" rel="noopener">Lataa</a></div></div>`;
+}
 
 // A source's short name for the line under the title: its title up to the
 // first ":" or ",", without notes in brackets ("Traficom",
@@ -165,10 +175,9 @@ export function pageRoute(page, ctx) {
   const crumbs = ctx.crumbsFor(url, data.crumb || data.h1);
   const shortcodes = {
     quiz: () =>
-      QUIZ.replace('QUIZ_SRC', ctx.urls.quizData).replace(
-        'GROUP_OPTIONS',
-        ctx.signData.groups.map((g) => `<option value="${g.id}">${esc(g.id)} ${esc(g.fi)} (${g.signs.length})</option>`).join('')
-      ),
+      QUIZ.replace('QUIZ_SRC', ctx.urls.quizData)
+        .replace('GROUP_OPTIONS', ctx.signData.groups.map((g) => `<option value="${g.id}">${esc(g.id)} ${esc(g.fi)} (${g.signs.length})</option>`).join(''))
+        .replace('RESULT_APP', () => resultApp(ctx, url)),
     disclaimer: () => notice(T.disclaimer),
     haku: () => searchForm(ctx, 'haku-sivu'),
     koepaikat: () => servicePointTables(ctx.servicePoints),
@@ -179,6 +188,11 @@ export function pageRoute(page, ctx) {
   const html = isArticle ? withInlineAd(rendered.html) : rendered.html;
   const defaults = DEFAULT_CTA[T.lang];
   const ctaBlock = data.cta === false ? '' : cta(ctx, url, { title: data.ctaTitle || defaults.title, text: data.ctaText || defaults.text });
+  // /lataa/ (front matter `storeRedirect: true`): src/js/site.js sends phones
+  // on to the store named here.
+  const redirect = data.storeRedirect === true
+    ? `<div hidden data-store-redirect data-ios="${esc(appStoreUrl(ctx, url))}" data-android="${esc(playUrl(ctx, url))}"></div>`
+    : '';
   const ogImage = ogImageFor(ctx);
   const rules = isArticle && data.topic ? rulesParts(page, ctx, T) : null;
   const points = isArticle ? keyPoints(data.keyPoints, T) : '';
@@ -202,7 +216,7 @@ ${points}
 ${isArticle ? adSlot('top') : ''}
 <div class="prose">${html}</div>
 ${test}
-${ctaBlock}
+${redirect}${ctaBlock}
 </div>
 ${rules ? rules.rail : ''}
 <footer class="article-foot">
@@ -237,6 +251,8 @@ ${rules ? rules.pager : ''}
     body,
     breadcrumbs: crumbs,
     noindex: data.noindex === true,
+    // `stickyCta: false` leaves out the mobile download bar.
+    stickyCta: data.stickyCta,
     sitemap: data.sitemap || (T.lang === 'fi' ? 'core' : T.lang),
     ogImage,
     updated: data.updated,
