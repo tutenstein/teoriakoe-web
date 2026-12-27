@@ -1,6 +1,6 @@
 ---
 title: Yhteystiedot – teoria-koe.fi
-description: Ota yhteyttä teoria-koe.fi:hin sähköpostilla. Vastaamme suomeksi, ruotsiksi tai englanniksi palautteeseen, virheilmoituksiin ja sovellusta koskeviin kysymyksiin.
+description: Ota yhteyttä teoria-koe.fi:hin sähköpostilla. Vastaamme suomeksi, ruotsiksi tai englanniksi palautteeseen, virheilmoituksiin ja kysymyksiin sovelluksesta.
 h1: Yhteystiedot
 crumb: Yhteystiedot
 lead: Sivuston ja Teoriakoe FI -sovelluksen julkaisija on teoria-koe.fi. Tavoitat meidät sähköpostilla, ja vastaamme suomeksi, ruotsiksi tai englanniksi.
