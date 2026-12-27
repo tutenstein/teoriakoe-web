@@ -6,10 +6,11 @@ export default {
   origin: 'https://teoria-koe.fi',
   lang: 'fi',
   locale: 'fi_FI',
-  email: 'metinozetle@gmail.com',
-  // Publisher as named in the app's published privacy policy; also the data
-  // controller on /tietosuoja/.
-  publisher: 'Salih Enes Metin',
+  email: 'support@teoria-koe.fi',
+  // Publisher of the site and the app, as named in the app's published privacy
+  // policy; also the data controller on /tietosuoja/ and the Organization in the
+  // structured data.
+  publisher: 'teoria-koe.fi',
   appStore: {
     id: '6821930495',
     // Plain store link, used while there is no provider token.
@@ -21,8 +22,8 @@ export default {
   play: {
     package: 'fi.roadsigns.finnish_road_signs'
   },
-  // The site's own name, shown in the header and to search engines. The app and
-  // the publisher keep `name` (Teoriakoe FI).
+  // The site's own name, shown in the header and to search engines. The app keeps
+  // `name` (Teoriakoe FI).
   siteName: 'teoria-koe.fi',
   // utm_source of the Play referrer; campaign names are described in README.
   campaignSource: 'teoria-koe-fi',

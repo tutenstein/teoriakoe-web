@@ -1,17 +1,17 @@
 ---
-title: Yhteystiedot | Teoriakoe FI
-description: Ota yhteyttä Teoriakoe FI:hin sähköpostilla. Vastaamme suomeksi, ruotsiksi tai englanniksi palautteeseen, virheilmoituksiin ja sovellusta koskeviin kysymyksiin.
+title: Yhteystiedot – teoria-koe.fi
+description: Ota yhteyttä teoria-koe.fi:hin sähköpostilla. Vastaamme suomeksi, ruotsiksi tai englanniksi palautteeseen, virheilmoituksiin ja sovellusta koskeviin kysymyksiin.
 h1: Yhteystiedot
 crumb: Yhteystiedot
-lead: Teoriakoe FI:n tavoittaa sähköpostilla. Vastaamme suomeksi, ruotsiksi tai englanniksi.
-updated: 2026-12-08
+lead: Sivuston ja Teoriakoe FI -sovelluksen julkaisija on teoria-koe.fi. Tavoitat meidät sähköpostilla, ja vastaamme suomeksi, ruotsiksi tai englanniksi.
+updated: 2026-12-27
 layout: plain
 cta: false
 ---
 
 ## Sähköposti
 
-[metinozetle@gmail.com](mailto:metinozetle@gmail.com)
+[support@teoria-koe.fi](mailto:support@teoria-koe.fi)
 
 Sivustolla ei ole yhteydenottolomaketta. Kaikki yhteydenotot hoidetaan sähköpostilla.
 

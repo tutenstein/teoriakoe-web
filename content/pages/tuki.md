@@ -4,14 +4,14 @@ description: Teoriakoe FI -sovelluksen tuki: kielen vaihto, edistymisen nollaus,
 h1: Tuki
 crumb: Tuki
 lead: Ohjeita Teoriakoe FI -sovelluksen käyttöön. Jos et löydä vastausta, lähetä sähköpostia – vastaamme suomeksi, ruotsiksi tai englanniksi.
-updated: 2026-12-11
+updated: 2026-12-27
 layout: plain
 cta: false
 ---
 
 ## Yhteystiedot
 
-Kysyttävää, palautetta tai löysitkö virheen? Lähetä sähköpostia osoitteeseen [metinozetle@gmail.com](mailto:metinozetle@gmail.com). Kerro viestissä puhelimesi malli ja sovelluksen versio, jos kyse on teknisestä ongelmasta.
+Kysyttävää, palautetta tai löysitkö virheen? Lähetä sähköpostia osoitteeseen [support@teoria-koe.fi](mailto:support@teoria-koe.fi). Kerro viestissä puhelimesi malli ja sovelluksen versio, jos kyse on teknisestä ongelmasta.
 
 ## Usein kysytyt kysymykset
 
@@ -49,7 +49,7 @@ Eivät. Ne ovat teoriakokeen tyylisiä harjoituskysymyksiä. Harjoituskoe noudat
 
 ### Löysin virheen kysymyksestä, käännöksestä tai merkistä
 
-Kiitos! Lähetä viesti osoitteeseen metinozetle@gmail.com ja kerro merkin tunnus tai kysymyksen teksti sekä se, mikä mielestäsi on väärin. Korjaamme vahvistetut virheet sovelluksen päivityksissä.
+Kiitos! Lähetä viesti osoitteeseen support@teoria-koe.fi ja kerro merkin tunnus tai kysymyksen teksti sekä se, mikä mielestäsi on väärin. Korjaamme vahvistetut virheet sovelluksen päivityksissä.
 
 ### Mitä tietoja sovellus kerää?
 

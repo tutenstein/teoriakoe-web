@@ -126,11 +126,11 @@ function link(url, label, lang, labelLang) {
 }
 
 function organization(ctx) {
-  const { origin, name, email } = ctx.config;
+  const { origin, publisher, email } = ctx.config;
   return {
     '@type': 'Organization',
     '@id': `${origin}/#organisaatio`,
-    name,
+    name: publisher,
     url: `${origin}/`,
     logo: `${origin}/kuvat/teoriakoe-fi.png`,
     email
@@ -247,7 +247,7 @@ ${footerLangs}
 <div class="disclaimer" data-shared>
 <p>${T.disclaimer}</p>
 <p><a href="${SIGN_CREDIT_URL}" rel="noopener">${T.signCredit}</a>.</p>
-<p>© ${ctx.year} ${esc(config.publisher || config.name)} · <a href="mailto:${config.email}">${config.email}</a></p>
+<p>© ${ctx.year} ${esc(config.publisher)} · <a href="mailto:${config.email}">${config.email}</a></p>
 </div>
 </div>
 </footer>
