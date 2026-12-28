@@ -4,7 +4,7 @@ description: Tietosuojaseloste teoria-koe.fi-sivustolle: emme käytä evästeit�
 h1: Tietosuojaseloste
 crumb: Tietosuoja
 lead: Tämä seloste koskee teoria-koe.fi-sivustoa. Teoriakoe FI -sovelluksella on oma tietosuojakäytäntönsä, johon on linkki alempana.
-updated: 2026-12-08
+updated: 2026-12-27
 layout: plain
 cta: false
 ---
@@ -15,7 +15,7 @@ Sivustolla ei ole evästeitä, analytiikkaa, mainoksia eikä seurantaa, eikä si
 
 ## Rekisterinpitäjä
 
-Salih Enes Metin, sähköposti [metinozetle@gmail.com](mailto:metinozetle@gmail.com)
+teoria-koe.fi, sähköposti [support@teoria-koe.fi](mailto:support@teoria-koe.fi)
 
 ## Sivuston palvelin
 

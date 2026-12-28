@@ -12,8 +12,8 @@ The site is in Finnish, with Swedish pages under `/sv/` and English pages under 
 | Domain | `teoria-koe.fi`, registered by the owner on 8.12.2026 through Planeetta Internet Oy (Domainhotelli); its DNS is edited in the Domainhotelli control panel. "FI" in the app name is the country, which the `.fi` ending already carries. |
 | Firebase project | `teoriakoe-web` (Hosting only, Spark plan) |
 | GitHub repo | `tutenstein/teoriakoe-web`, private |
-| Contact email | `metinozetle@gmail.com` (same as the current support page) |
-| Publisher / data controller | Salih Enes Metin, as already named in the app's published privacy policy (`publisher` in `site.config.js`) |
+| Contact email | `support@teoria-koe.fi` (since 27.12.2026, also on the app's support page) |
+| Publisher / data controller | teoria-koe.fi, as named in the app's published privacy policy since 27.12.2026 (`publisher` in `site.config.js`). The site names no person. |
 | App Store link | Plain store link. **TODO** – once the owner creates a campaign link in App Store Connect, put its `pt` value into `appStore.providerToken`; every App Store link then carries `ct=web-<campaign>` (see "Store links and campaign names"). |
 | Video | None yet (8.12.2026). The unlisted YouTube id goes to `youtubeId`; `null` hides the video block. |
 | Premium wording | No plan types and no prices: plans may change and prices differ by store and currency. The one Premium sentence is `premiumNote`; `npm run check` fails when page text names a plan type. Pages may say that a subscription renews and a one-time payment does not, and that the first mock exam is free from app version 1.10.0 (earlier versions stay in use for a while). |
@@ -359,7 +359,7 @@ Two pages have no version in another language:
 ### Header, footer and search
 
 - The header bar shows the site name (`siteName` in `site.config.js`, "teoria-koe.fi"; the app
-  and the publisher keep `name`, "Teoriakoe FI"), a search button, the two other languages and,
+  keeps `name`, "Teoriakoe FI", and the publisher is `publisher`, "teoria-koe.fi"), a search button, the two other languages and,
   from 480 px, the app link. At 360 px the name, search and both language links fit. Under the
   bar, the menu strip lists the sections of the page's language and scrolls sideways when they
   do not fit. The header does not stick to the top of the screen.

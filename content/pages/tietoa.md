@@ -1,16 +1,16 @@
 ---
-title: Tietoa sivustosta – kuka tekee, lähteet ja päivitykset
-description: Kuka tekee teoria-koe.fi-sivustoa ja Teoriakoe FI -sovellusta, mihin lähteisiin sisältö perustuu, miten sivuja päivitetään ja miten virheet korjataan.
+title: Tietoa sivustosta – julkaisija, lähteet ja päivitykset
+description: Kuka julkaisee teoria-koe.fi-sivustoa ja Teoriakoe FI -sovellusta, mihin lähteisiin sisältö perustuu, miten sivuja päivitetään ja miten virheet korjataan.
 h1: Tietoa sivustosta
 crumb: Tietoa
 lead: Sivusto teoria-koe.fi kertoo ajokortin teoriakokeesta, liikennemerkeistä ja liikennesäännöistä. Se on Teoriakoe FI -sovelluksen kotisivu.
-updated: 2026-12-08
+updated: 2026-12-27
 layout: plain
 ---
 
-## Kuka sivustoa tekee
+## Kuka sivustoa julkaisee
 
-Teoriakoe FI -sovellusta ja tätä sivustoa tekee itsenäinen kehittäjä Salih Enes Metin. Sovellus on tehty auttamaan kaikkia, jotka suorittavat B-ajokorttia Suomessa – myös niitä, jotka opettelevat suomalaisia liikennesääntöjä toisella kielellä.
+Tämän sivuston ja Teoriakoe FI -sovelluksen julkaisija on teoria-koe.fi. Sovellus on tehty auttamaan kaikkia, jotka suorittavat B-ajokorttia Suomessa – myös niitä, jotka opettelevat suomalaisia liikennesääntöjä toisella kielellä.
 
 {{disclaimer}}
 
@@ -31,7 +31,7 @@ Tarkistamme sivut, kun laki, hinnat tai kuljettajantutkintojen järjestelyt muut
 
 ## Virheiden korjaaminen
 
-Jos huomaat virheen tai vanhentuneen tiedon, lähetä viesti osoitteeseen [metinozetle@gmail.com](mailto:metinozetle@gmail.com) ja kerro sivun osoite ja mikä on väärin. Korjaamme vahvistetut virheet mahdollisimman pian.
+Jos huomaat virheen tai vanhentuneen tiedon, lähetä viesti osoitteeseen [support@teoria-koe.fi](mailto:support@teoria-koe.fi) ja kerro sivun osoite ja mikä on väärin. Korjaamme vahvistetut virheet mahdollisimman pian.
 
 ## Sovellus
 
