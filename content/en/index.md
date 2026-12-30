@@ -1,12 +1,12 @@
 ---
 layout: home
 title: 'Finnish driving theory test and licence, in English'
-description: 'The Finnish category B theory test in English: format, pass marks, languages and booking from 2027, plus licence steps, licence exchange and road signs.'
+description: 'The Finnish category B theory test in English: format, pass marks, languages and booking in 2027, plus licence steps, licence exchange and road signs.'
 h1: The Finnish theory test and driving licence, explained in English
 eyebrow: Guide in English · checked in December 2026
-lead: How the category B theory test works, how booking changes in 2027, and how to get a Finnish licence or exchange a foreign one, all checked against Traficom's instructions.
+lead: How the category B theory test works, how booking works in 2027, and how to get a Finnish licence or exchange a foreign one, all checked against Traficom's instructions.
 fi: /
-updated: 2026-12-11
+updated: 2026-12-30
 quick:
   - Pass marks | /en/finnish-theory-test/#the-test-at-a-glance
   - Test languages | /en/finnish-theory-test/#which-language-you-can-take-it-in
@@ -16,7 +16,7 @@ quick:
 facts:
   - 70 | questions in three parts
   - 30 min | to answer
-  - 46 € | test fee (2026)
+  - 46 € | test fee (2027)
   - 1 year | a pass stays valid
 noticeTitle: New service points from 4 January 2027.
 notice: Three companies run them in 43 municipalities, and you book directly with them.
@@ -28,9 +28,9 @@ steps:
   - Driving test | 60 minutes in three parts. The licence arrives by post in about two weeks.
 stepsLink: Full guide | /en/driving-licence-in-finland/
 news:
-  - 2027-01-04 | The new service points open at 12 noon, and the theory test becomes a supervised group session. | /en/finnish-theory-test/#booking-from-january-2027
-  - 2026-12-31 | Exemptions granted earlier for interpreting in the test are valid until this date at the latest. | /en/finnish-theory-test/#which-language-you-can-take-it-in
-  - 2026-12-01 | Appointments for early 2027 became bookable directly with the service providers. | /en/finnish-theory-test/#booking-from-january-2027
+  - 2027-01-04 | The new service points are in use from 12 noon, and the theory test is a supervised group session. | /en/finnish-theory-test/#booking-from-january-2027
+  - 2027-01-01 | Test fees stay the same: 46 € for the theory test and 110 € for the category B driving test. | /en/finnish-theory-test/#what-the-test-costs
+  - 2027-01-01 | An interpreter must be qualified and present, because exemptions for interpreting are no longer valid. | /en/finnish-theory-test/#which-language-you-can-take-it-in
 ---
 
 ## Frequently asked questions

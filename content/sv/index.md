@@ -1,12 +1,12 @@
 ---
 layout: home
 title: 'Teoriprov och körkort i Finland – guide på svenska'
-description: 'Teoriprovet för B-körkort på svenska: provets upplägg, gränserna för godkänt, provspråk och tidsbokning från 2027, plus vägmärken och appen Teoriakoe FI.'
+description: 'Teoriprovet för B-körkort på svenska: provets upplägg, gränserna för godkänt, provspråk och tidsbokning 2027, plus vägmärken och appen Teoriakoe FI.'
 h1: Teoriprovet och körkortet i Finland på svenska
 eyebrow: Guide på svenska · kontrollerad i december 2026
-lead: Hur teoriprovet för kategori B går till, hur tidsbokningen ändras 2027 och vilka vägmärken du ska kunna. Uppgifterna är kontrollerade mot Traficoms anvisningar.
+lead: Hur teoriprovet för kategori B går till, hur du bokar tid 2027 och vilka vägmärken du ska kunna. Uppgifterna är kontrollerade mot Traficoms anvisningar.
 fi: /
-updated: 2026-12-11
+updated: 2026-12-30
 quick:
   - Gränser för godkänt | /sv/teoriprov/#provet-i-korthet
   - Provspråk | /sv/teoriprov/#pa-vilket-sprak-du-kan-avlagga-provet
@@ -15,7 +15,7 @@ quick:
 facts:
   - 70 | frågor i tre delar
   - 30 min | svarstid
-  - 46 € | provavgift (2026)
+  - 46 € | provavgift (2027)
   - 1 år | ett godkänt prov gäller
 noticeTitle: Nya serviceställen från 4.1.2027.
 notice: Tre företag ansvarar för dem på 43 orter, och du bokar direkt hos dem.
@@ -27,8 +27,9 @@ steps:
   - Körprov | 60 minuter i tre delar. Körkortet kommer med posten om ungefär två veckor.
 stepsLink: Hela guiden på finska | /ajokortti/b-ajokortti/
 news:
-  - 2027-01-04 | De nya serviceställena öppnar kl. 12, och teoriprovet ordnas som ett övervakat provtillfälle i grupp. | /sv/teoriprov/#tidsbokning-fran-januari-2027
-  - 2026-12-31 | Tidigare beviljade dispenser för tolkning gäller som längst till detta datum. | /sv/teoriprov/#pa-vilket-sprak-du-kan-avlagga-provet
+  - 2027-01-04 | De nya serviceställena är i bruk från kl. 12, och teoriprovet ordnas som ett övervakat provtillfälle i grupp. | /sv/teoriprov/#tidsbokning-fran-januari-2027
+  - 2027-01-01 | Avgifterna är oförändrade: teoriprovet kostar 46 € och körprovet för kategori B 110 €. | /sv/teoriprov/#vad-provet-kostar
+  - 2027-01-01 | Tolken ska vara behörig och på plats, eftersom dispenserna för tolkning inte längre gäller. | /sv/teoriprov/#pa-vilket-sprak-du-kan-avlagga-provet
 ---
 
 ## Vanliga frågor

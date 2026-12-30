@@ -1,36 +1,37 @@
 ---
 title: 'Teoriakokeen hinta: koe, suullinen koe ja muut maksut'
-description: Teoriakoe maksaa Traficomin hinnaston mukaan 46 euroa ja suullinen koe 119 euroa (2026). Katso myös peruutusmaksut ja muut ajokortin maksut.
+description: Teoriakoe maksaa vuonna 2027 Traficomin hinnaston mukaan 46 euroa ja suullinen koe 119 euroa. Katso myös peruutusmaksut ja muut ajokortin maksut.
 h1: Teoriakokeen hinta
 crumb: Hinta
-lead: Teoriakokeen hinta on Traficomin hinnaston mukainen maksu, ja se on sama kaikissa palvelupisteissä. Tällä sivulla ovat vuoden 2026 hinnat ja muut maksut, joihin kannattaa varautua.
+lead: Teoriakokeen hinta on Traficomin hinnaston mukainen maksu, ja se on sama kaikissa palvelupisteissä. Tällä sivulla ovat vuoden 2027 hinnat ja muut maksut, joihin kannattaa varautua.
 published: 2026-11-05
-updated: 2026-12-08
+updated: 2026-12-30
 disclaimer: true
 sources:
-  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat (päivitetty 9.10.2026, tarkistettu 8.12.2026) | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat'
-  - 'Liikenne- ja viestintäministeriön asetus Liikenne- ja viestintäviraston liikennettä koskevista maksullisista suoritteista 1337/2025 (Finlex) | https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2025/1337'
+  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat (päivitetty 21.12.2026, tarkistettu 30.12.2026) | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat'
+  - 'Liikenne- ja viestintäministeriön asetus 1337/2025: Traficomin liikennettä koskevat maksulliset suoritteet (Finlex) | https://www.finlex.fi/fi/lainsaadanto/2025/1337'
+  - 'Liikenne- ja viestintäministeriön asetus 1292/2026: Traficomin maksut vuonna 2027 (Finlex) | https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1292'
   - Traficom: Kuljettajantutkinto | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto
   - Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiointipaikat | https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat
 ---
 
 ## Teoriakokeen hinnat
 
-Traficomin asiakashinnaston mukaan (päivitetty 9.10.2026) teoriakokeen hinnat ovat seuraavat:
+Traficomin asiakashinnaston (päivitetty 21.12.2026) mukaan teoriakokeen hinnat ovat seuraavat:
 
-| Koe | Hinta 2026 |
+| Koe | Hinta 2027 |
 |---|---|
 | Teoriakoe | 46,00 € |
 | Suullinen teoriakoe | 119,00 € |
 | Suullinen teoriakoe terveysperustein | 46,00 € |
 
-Hinnat perustuvat liikenne- ja viestintäministeriön maksuasetukseen, ja ne voivat muuttua vuodenvaihteessa. Sama hinta maksetaan jokaisesta yrityksestä, myös uusintakokeesta.
+Hinnat perustuvat liikenne- ja viestintäministeriön maksuasetukseen, joka on voimassa vuoden 2027 loppuun. Sama hinta maksetaan jokaisesta koekerrasta, myös uusintakokeesta.
 
 ## Muuttuuko hinta vuonna 2027?
 
-Palveluntuottaja ei vaikuta hintaan. Traficomin mukaan kaikki tutkinto- ja lupapalvelupisteet perivät maksut Traficomin hinnaston mukaisesti, joten kun palvelupisteet vaihtuvat 4.1.2027, teoriakoe maksaa saman verran riippumatta siitä, kenen luona sen teet.
+Ei muutu. Vuoden 2027 maksut on säädetty liikenne- ja viestintäministeriön asetuksella 1292/2026. Sen maksutaulukossa teoriakoe maksaa edelleen 46 euroa, suullinen teoriakoe 119 euroa ja B-luokan ajokoe 110 euroa.
 
-Jos hinnat muuttuvat vuodenvaihteessa, Traficom päivittää ne [asiakashinnastoonsa](https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat). Tarkista hinta sieltä ennen kuin varaat ajan. Palvelupisteet ja ajanvarausohjeet on koottu sivulle [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).
+Palveluntuottaja ei vaikuta hintaan. Traficomin mukaan kaikki tutkinto- ja lupapalvelupisteet perivät maksut sen [asiakashinnaston](https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat) mukaisesti, joten teoriakoe maksaa saman verran riippumatta siitä, kenen luona sen teet. Palvelupisteet ja ajanvarausohjeet on koottu sivulle [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).
 
 ## Peruutusmaksu
 
@@ -46,11 +47,11 @@ Terveysperusteinen suullinen koe maksaa saman verran kuin tavallinen teoriakoe. 
 
 Tavallinen suullinen koe maksaa 119 euroa. Siihen on oikeus, jos äidinkielesi on muu kuin suomi, ruotsi tai englanti etkä hallitse hyvin mitään näistä kielistä, jos olet lukutaidoton tai jos olet vähintään 75-vuotias ja tavallinen teoriakokeesi on aiemmin hylätty. Jos olet aiemmin toiminut kokeessa vilpillisesti, koe on tehtävä suullisena.
 
-Ajokorttilaki uudistui 29.5.2026. Traficomin mukaan ennen lain voimaantuloa asetettu velvollisuus tehdä koe suullisena on voimassa 31.12.2026 saakka, ja 1.1.2027 alkaen kokeen saa tehdä tavallisena.
+Ajokorttilaki uudistui 29.5.2026. Jos sinut oli velvoitettu suulliseen kokeeseen jo ennen uudistusta, saat Traficomin mukaan tehdä tavallisen teoriakokeen 1.1.2027 alkaen.
 
 ## Muut ajokortin maksut
 
-Teoriakoe on vain yksi B-ajokortin maksuista. Traficomin hinnaston mukaan vuonna 2026:
+Teoriakoe on vain yksi B-ajokortin maksuista. Traficomin hinnaston mukaan vuonna 2027:
 
 | Maksu | Sähköisesti | Palvelupisteellä |
 |---|---|---|

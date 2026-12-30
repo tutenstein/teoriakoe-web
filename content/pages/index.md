@@ -5,7 +5,7 @@ description: Teoriakokeen rakenne, pisterajat, koepaikat 2027 ja hinnat sekä li
 h1: Ajokortin teoria ja liikennesäännöt selkeästi
 eyebrow: Ajokortin teoriaopas · tiedot tarkistettu joulukuussa 2026
 lead: Teoriakokeen rakenne, koepaikat ja hinnat sekä liikennesäännöt pykälineen. Tiedot tarkistetaan Traficomin ja Finlexin lähteistä.
-updated: 2026-12-11
+updated: 2026-12-30
 quick:
   - Pisterajat | /teoriakoe/kysymykset/#montako-virhetta-teoriakokeessa-saa-olla
   - Koepaikat 2027 | /teoriakoe/varaaminen/
@@ -16,7 +16,7 @@ quick:
 facts:
   - 70 | kysymystä kolmessa osiossa
   - 30 min | vastausaikaa
-  - 46 € | kokeen hinta (2026)
+  - 46 € | kokeen hinta (2027)
   - 1 vuosi | hyväksytty koe voimassa
 noticeTitle: Uudet koepaikat 4.1.2027 alkaen.
 notice: Palvelupisteitä ylläpitää kolme yritystä 43 paikkakunnalla, ja aika varataan suoraan niiltä.
@@ -28,9 +28,9 @@ steps:
   - Ajokoe | 60 minuuttia ja kolme osaa. Ajokortti tulee postissa noin kahdessa viikossa.
 stepsLink: Koko opas | /ajokortti/b-ajokortti/
 news:
-  - 2027-01-04 | Uudet palvelupisteet avautuvat klo 12, ja kokeet järjestää kolme palveluntuottajaa. | /teoriakoe/varaaminen/
-  - 2026-12-31 | Aiemmin myönnetyt tulkkauksen poikkeusluvat ovat voimassa enintään tähän päivään. | /teoriakoe/englanniksi/
-  - 2026-12-01 | Alkuvuoden 2027 koeajat tulivat varattaviksi suoraan palveluntuottajilta. | /teoriakoe/varaaminen/
+  - 2027-01-04 | Uudet palvelupisteet ovat käytössä klo 12 alkaen, ja kokeet järjestää kolme palveluntuottajaa. | /teoriakoe/varaaminen/
+  - 2027-01-01 | Kokeiden hinnat pysyvät ennallaan: teoriakoe maksaa 46 € ja B-luokan ajokoe 110 €. | /teoriakoe/hinta/
+  - 2027-01-01 | Tulkin on oltava pätevä ja paikalla, sillä tulkkauksen poikkeusluvat eivät ole enää voimassa. | /teoriakoe/englanniksi/
   - 2026-10-01 | Riskientunnistamiskoulutus laajeni kahdeksasta tunnista kahteentoista. | /ajokortti/b-ajokortti/
 ---
 

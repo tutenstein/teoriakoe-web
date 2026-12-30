@@ -6,16 +6,17 @@ crumb: Theory test
 lead: What the category B theory test looks like, which languages you can take it in, how booking works from January 2027 and what the test costs.
 fi: /teoriakoe/
 published: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-30
 disclaimer: true
 ctaTitle: Practise the test format in English
 ctaText: The Teoriakoe FI app has a mock exam with the same three parts and the same 30-minute limit, plus 989 practice tasks. Downloading it is free. Premium unlocks every mock exam, and from version 1.10.0 the first one is free.
 sources:
-  - 'Traficom: Driving examination (checked 8 December 2026) | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination'
+  - 'Traficom: Driving examination (checked 30 December 2026) | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination'
   - 'Traficom: Obtaining a driving licence for a passenger car | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/obtaining-driving-licence-passenger-car'
   - 'Traficom: Changes to road transport examination and licensing services – tips for customers (4 December 2026) | https://www.traficom.fi/en/news/changes-road-transport-examination-and-licensing-services-tips-customers'
   - 'Traficom: Service points for road transport examination and licensing services | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/service-points-road-transport-examination-and-licensing-services'
-  - 'Traficom: Customer prices for road transport examination and licensing services | https://www.traficom.fi/en/hinnat/customer-prices-road-transport-examination-and-licensing-services'
+  - 'Traficom: Customer prices for road transport examination and licensing services (updated 22 December 2026) | https://www.traficom.fi/en/hinnat/customer-prices-road-transport-examination-and-licensing-services'
+  - 'Ministry of Transport and Communications decree 1292/2026: Traficom fees in 2027 (Finlex, in Finnish) | https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1292'
 ---
 
 ## The test at a glance
@@ -50,11 +51,11 @@ Health reasons can also entitle you to an oral test: being deaf or having sign l
 
 An interpreter is allowed only in the oral test, and only in two cases: your first language is not Finnish, Swedish or English and you do not have good skills in any of them, or you are deaf and sign language is your first language. The interpreter proves their competence with a degree or qualification certificate from a university, a university of applied sciences or a vocational institution, and you pay the interpreter's costs. Check the certificate in advance, because an interpreter whose competence cannot be confirmed is not let into the test. If you need an interpreter, book the test by phone.
 
-Exemptions granted earlier for remote interpretation or from the interpreter's qualification requirement are valid until 31 December 2026 at the latest, and new ones are no longer granted.
+Exemptions for remote interpretation or from the interpreter's qualification requirement are no longer granted, and according to Traficom those granted earlier are not valid after 31 December 2026. In 2027 the interpreter must therefore be qualified and present at the test.
 
 ## Before the test: permit, training and age
 
-You need a valid driving licence permit before you can take the theory test, and the test organiser checks it in Traficom's system. At 2026 prices, applying for the permit costs 28 euros in Traficom's online service and 45 euros at a service point.
+You need a valid driving licence permit before you can take the theory test, and the test organiser checks it in Traficom's system. In 2027, applying for the permit costs 28 euros in Traficom's online service and 45 euros at a service point.
 
 For your first driving licence you also need the training for candidates for first driving licences (EAS), which is four theory lessons, and you bring a paper certificate of it to the test. You can take the theory test one month before you turn 18, or one month before you turn 17 if you have an age exception permit. If you are banned from driving, you cannot take the test.
 
@@ -62,7 +63,7 @@ All the steps from the permit to the driving test are on the page [Driving licen
 
 ## Booking from January 2027
 
-The service points for driving tests change at the turn of the year. The new ones open on Monday 4 January 2027 at 12 noon, and three service providers run them: Ajovarma Oy, CityKuljettajat Oy and DEKRA Ajolupa. Each provider has its own booking system and phone number, so first check which company runs the theory test where you want to take it. Appointments for early 2027 have been bookable since 1 December 2026, and Traficom's customer service cannot book them for you.
+From Monday 4 January 2027 at 12 noon, theory and driving tests are run at new service points by three service providers: Ajovarma Oy, CityKuljettajat Oy and DEKRA Ajolupa. Each provider has its own booking system and phone number, so first check which company runs the theory test where you want to take it. Traficom's customer service cannot book a test for you.
 
 {{palveluntuottajat}}
 
@@ -82,7 +83,7 @@ Misconduct, such as copying test content or taking the test on behalf of someone
 
 ## What the test costs
 
-The service points charge Traficom's customer prices, so the price is the same whichever company runs your test. These were the prices in 2026:
+The service points charge Traficom's customer prices, so the price is the same whichever company runs your test. These are the prices in 2027:
 
 | Service | Price |
 |---|---|
@@ -91,7 +92,7 @@ The service points charge Traficom's customer prices, so the price is the same w
 | Oral theory test for health reasons | 46 € |
 | Cancelling an oral theory test | 50 % of the price |
 
-Fees can change at the turn of the year, so check the current price on Traficom's price list before you book.
+The fees are set by a decree of the Ministry of Transport and Communications, which is valid until the end of 2027.
 
 ## If you fail
 
