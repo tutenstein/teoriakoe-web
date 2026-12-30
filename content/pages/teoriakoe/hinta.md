@@ -57,7 +57,7 @@ Teoriakoe on vain yksi B-ajokortin maksuista. Traficomin hinnaston mukaan vuonna
 |---|---|---|
 | Ajokorttilupahakemus | 28,00 € | 45,00 € |
 | Opetuslupahakemus | 29,00 € | 42,00 € |
-| Ajokoe B-luokan ajoneuvolla | – | 110,00 € |
+| [Ajokoe B-luokan ajoneuvolla](/ajokortti/ajokoe/#ajokokeen-hinta-ja-peruuttaminen) | – | 110,00 € |
 
 Sähköinen hakemus tehdään Traficomin Oma asiointi -palvelussa. Sähköinen opetuslupahakemus koskee yhtä opettajaa ja yhtä oppilasta, palvelupisteellä tehty enintään kahta opettajaa ja kahta oppilasta.
 

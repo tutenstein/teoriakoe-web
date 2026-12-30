@@ -9,6 +9,7 @@ updated: 2026-12-30
 quick:
   - Pisterajat | /teoriakoe/kysymykset/#montako-virhetta-teoriakokeessa-saa-olla
   - Koepaikat 2027 | /teoriakoe/varaaminen/
+  - Ajokoe 2027 | /ajokortti/ajokoe/
   - Väistämissäännöt | /liikennesaannot/vaistamissaannot-ja-risteykset/
   - Pysäköinti | /liikennesaannot/pysayttaminen-ja-pysakointi/
   - Liikennemerkit | /liikennemerkit/
@@ -29,6 +30,7 @@ steps:
 stepsLink: Koko opas | /ajokortti/b-ajokortti/
 news:
   - 2027-01-04 | Uudet palvelupisteet ovat käytössä klo 12 alkaen, ja kokeet järjestää kolme palveluntuottajaa. | /teoriakoe/varaaminen/
+  - 2027-01-01 | Ajokokeen uusi ohje on voimassa: kokeen vastaanottaja voi kieltää auton avustavien järjestelmien käytön. | /ajokortti/ajokoe/
   - 2027-01-01 | Kokeiden hinnat pysyvät ennallaan: teoriakoe maksaa 46 € ja B-luokan ajokoe 110 €. | /teoriakoe/hinta/
   - 2027-01-01 | Tulkin on oltava pätevä ja paikalla, sillä tulkkauksen poikkeusluvat eivät ole enää voimassa. | /teoriakoe/englanniksi/
   - 2026-10-01 | Riskientunnistamiskoulutus laajeni kahdeksasta tunnista kahteentoista. | /ajokortti/b-ajokortti/

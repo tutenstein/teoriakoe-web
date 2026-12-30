@@ -1,5 +1,6 @@
 // Driving examination service points from 4.1.2027: the full list on
-// /teoriakoe/varaaminen/ and the finder on /teoriakoe/. Data:
+// /teoriakoe/varaaminen/, the finder on /teoriakoe/ and /ajokortti/ajokoe/,
+// and the driving test's own places on the latter. Data:
 // data/service-points-2027.json, copied from Traficom's list of service
 // points; README explains how to check and update it. Rendered as cards rather
 // than a table: long Finnish street names do not fit three columns at 360 px.
@@ -22,9 +23,14 @@ const PROVIDER_TEXT = {
   en: { book: 'Book online', phone: 'Phone', label: 'Booking with the service providers' }
 };
 
-export function providerTable(data, lang = 'fi') {
+const allPlaces = (data) => data.regions.flatMap((r) => r.places);
+
+// `drivingOnly` leaves out the providers that run no driving tests.
+export function providerTable(data, lang = 'fi', drivingOnly = false) {
   const t = PROVIDER_TEXT[lang] || PROVIDER_TEXT.fi;
+  const driving = new Set(allPlaces(data).map((p) => (p.all || p.driving).provider));
   const items = data.providers
+    .filter((p) => !drivingOnly || driving.has(p.name))
     .map(
       (p) => `<li><strong>${esc(p.name)}</strong>
 <p><a href="${esc(p.booking)}" rel="noopener">${t.book}<span class="visually-hidden">: ${esc(p.name)}</span></a></p>
@@ -34,9 +40,10 @@ export function providerTable(data, lang = 'fi') {
   return `<ul class="points providers" aria-label="${t.label}">${items}</ul>`;
 }
 
+const line = (label, entry) =>
+  `<p><span class="meta">${label}</span><strong>${esc(entry.provider)}</strong>, ${entry.addresses.map(esc).join(' tai ')}</p>`;
+
 export function servicePointTables(data) {
-  const line = (label, entry) =>
-    `<p><span class="meta">${label}</span><strong>${esc(entry.provider)}</strong>, ${entry.addresses.map(esc).join(' tai ')}</p>`;
   const regionId = (region) => `alue-${slugify(region.name)}`;
   const jump = `<nav aria-label="Alueet"><ul class="chips">${data.regions
     .map((r) => `<li><a href="#${regionId(r)}">${esc(r.name)}</a></li>`)
@@ -57,25 +64,61 @@ export function servicePointTables(data) {
   return `${jump}${regions}${source}`;
 }
 
-// "Etsi koepaikka" on /teoriakoe/ (src/js/finder.js). The places and the
-// providers' contact details travel in a JSON block, which the script reads
-// when a place is chosen. The select stays disabled until the script runs;
-// without it, the link to the full list is the way on.
-export function serviceFinder(data) {
-  const places = data.regions.flatMap((r) => r.places);
+// Where the driving test is taken, on /ajokortti/ajokoe/. "erikseen" gives the
+// places where it has an address of its own, as cards; "yhdessa" the places
+// where everything is at one address, by region.
+export function drivingTestPlaces(data, which) {
+  if (which === 'erikseen') {
+    const cards = allPlaces(data)
+      .filter((p) => !p.all)
+      .map((p) => `<li><h4>${esc(p.name)}</h4>${line(SERVICES.driving, p.driving)}${line(SERVICES.theory, p.theory)}</li>`);
+    return `<ul class="points">${cards.join('')}</ul>`;
+  }
+  if (which !== 'yhdessa') throw new Error('{{ajokoepaikat}} needs "erikseen" or "yhdessa"');
+  const rows = data.regions
+    .map((r) => [r.name, r.places.filter((p) => p.all).map((p) => p.name)])
+    .filter(([, names]) => names.length)
+    .map(([region, names]) => `<li><strong>${esc(region)}:</strong> ${names.map(esc).join(', ')}</li>`);
+  return `<ul>${rows.join('')}</ul>`;
+}
+
+// What the visitor books, for the finder with a choice. The first is the default.
+const KINDS = [
+  ['driving', 'Ajokoe'],
+  ['theory', 'Teoriakoe'],
+  ['licence', 'Lupa-asia, esimerkiksi ajokorttilupa']
+];
+
+// The place finder (src/js/finder.js) is on /teoriakoe/, where it shows both
+// tests, and on /ajokortti/ajokoe/, where `choose` adds the choice of what to
+// book. The places and the providers' contact details travel in a JSON block,
+// which the script reads when a place is chosen. The fields stay disabled until
+// the script runs; without it, the link to the full list is the way on.
+export function serviceFinder(data, { choose = false } = {}) {
+  const places = allPlaces(data);
   const entries = (p) =>
     p.all ? [['all', p.all.provider, p.all.addresses]] : [['theory', p.theory.provider, p.theory.addresses], ['driving', p.driving.provider, p.driving.addresses]];
   const json = JSON.stringify({
     services: SERVICES,
-    text: { book: PROVIDER_TEXT.fi.book, phone: PROVIDER_TEXT.fi.phone, or: ' tai ' },
+    text: {
+      book: PROVIDER_TEXT.fi.book,
+      phone: PROVIDER_TEXT.fi.phone,
+      or: ' tai ',
+      // Shown when the service that was not chosen is at another address.
+      elsewhere: { theory: 'Teoriakoe on tällä paikkakunnalla eri osoitteessa.', driving: 'Ajokoe on tällä paikkakunnalla eri osoitteessa.' }
+    },
     providers: Object.fromEntries(data.providers.map((p) => [p.name, [p.booking, phoneHref(p.phone), p.phone]])),
     places: Object.fromEntries(places.map((p) => [slugify(p.name), entries(p)]))
   }).replace(/</g, '\\u003c');
   const options = data.regions
     .map((r) => `<optgroup label="${esc(r.name)}">${r.places.map((p) => `<option value="${slugify(p.name)}">${esc(p.name)}</option>`).join('')}</optgroup>`)
     .join('');
+  const kinds = choose
+    ? `<p><label for="palvelu">Mitä varaat?</label><select id="palvelu" disabled>${KINDS.map(([value, label]) => `<option value="${value}">${label}</option>`).join('')}</select></p>
+`
+    : '';
   return `<p class="meta">${places.length} paikkakuntaa 4.1.2027 alkaen. Aika varataan suoraan palveluntuottajalta.</p>
-<label for="paikkakunta">Paikkakunta</label>
+${kinds}<label for="paikkakunta">Paikkakunta</label>
 <select id="paikkakunta" disabled><option value="">Valitse paikkakunta</option>${options}</select>
 <div class="finder-result" data-finder-result aria-live="polite"></div>
 <noscript><p class="meta">Paikkakunnan valinta tarvitsee JavaScriptin. Kaikki paikat ovat koko listassa.</p></noscript>

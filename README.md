@@ -133,7 +133,10 @@ In Markdown, `[C38](merkki:C38)` links to a sign page. A paragraph that holds on
 places an ad slot. Other paragraph-only components: `{{quiz}}`, `{{search}}`, `{{groups}}` and
 `{{signs}}` (sign pages), `{{screens}}` and `{{compare}}` (app screenshots, free vs Premium),
 `{{disclaimer}}` (independence notice), `{{laskuri}}` (pass calculator), `{{koepaikat}}` and
-`{{palveluntuottajat}}` (2027 service points and providers' bookings), `{{aiheet}}` (the 14
+`{{palveluntuottajat}}` (2027 service points and providers' bookings; with `:ajokoe` only the
+providers that run driving tests), `{{koepaikkahaku}}` (the place finder with a choice of what to
+book), `{{ajokoepaikat:erikseen}}` and `{{ajokoepaikat:yhdessa}}` (the places where the driving
+test has an address of its own, and the others by region), `{{aiheet}}` (the 14
 theory topics on `/liikennesaannot/`), `{{haku}}` (site search, on the search pages),
 `{{merkit:B5,B6}}` (cards for the named signs; an unknown code stops the build) and
 `{{minitestit}}` (links to every article that has a minitest, on `/harjoittele/`). A section titled
@@ -421,8 +424,10 @@ the 43 places of `data/service-points-2027.json` by region. The places and the p
 bookings travel in a JSON block in the page, and the script shows the chosen place's theory
 and driving test providers, addresses, online booking and phone. The select stays disabled
 until the script runs; without it, the link to the full list on `/teoriakoe/varaaminen/` is the
-way on. The calculator is the same component as on `/teoriakoe/kysymykset/`. Both scripts load
-only on the pages that use them.
+way on. On `/ajokortti/ajokoe/` the same finder first asks what to book (driving test, theory
+test or a licence matter) and shows only that service, with a note when the other one is at
+another address. The calculator is the same component as on `/teoriakoe/kysymykset/`. Both
+scripts load only on the pages that use them.
 
 ### Driving test providers from 2027
 
@@ -433,12 +438,19 @@ service point. The amounts for 2027 are in the annex of the fee decree
 [1292/2026](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1292), which amends
 1337/2025 and is valid until 31.12.2027.
 
-`/teoriakoe/varaaminen/` lists the 43 places and the providers' bookings, and the finder on
-`/teoriakoe/` shows them one place at a time. Both read `data/service-points-2027.json`, copied
-from Traficom's
+`/teoriakoe/varaaminen/` lists the 43 places and the providers' bookings, and the finders on
+`/teoriakoe/` and `/ajokortti/ajokoe/` show them one place at a time. All read
+`data/service-points-2027.json`, copied from Traficom's
 [list of service points](https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat)
 and checked against it row by row on 30.12.2026. To update it, compare the page with the JSON,
 change the rows that differ and set `checked` to the date of the check.
+
+`/ajokortti/ajokoe/` is about the driving test: the finder, what changes in 2027, booking, the
+car, the papers, the course of the test, the assessment, the fee and the places. The test itself
+follows Traficom's [driving test guide](https://www.traficom.fi/fi/saadokset/ajokoeohje)
+(Ajokoeohje, version 8.0, valid from 1.1.2027); the changes were found by comparing it with
+version 7.0. That Ajovarma runs the tests in Helsinki and Espoo and CityKuljettajat elsewhere is
+written in the text as well as in the JSON.
 
 The texts were brought up to date for 2027 on 30.12.2026, in wording that holds both before
 and after 4.1.2027.
@@ -447,7 +459,8 @@ Check once after 4.1.2027:
 
 - [ ] Traficom's pages on the driving examination and the service points. On 30.12.2026 they
       still told candidates to book an interpreter through Ajovarma
-- [ ] The providers' booking links and phone numbers on `/teoriakoe/varaaminen/`
+- [ ] The providers' booking links and phone numbers on `/teoriakoe/varaaminen/` and
+      `/ajokortti/ajokoe/`
 - [ ] The home pages' front matter (`content/pages/index.md`, `content/sv/index.md`,
       `content/en/index.md`): the 4.1.2027 notice and the month in `eyebrow`
 
@@ -456,10 +469,12 @@ Review in December 2027:
 - [ ] The fee decree for 2028 and Traficom's
       [customer price list](https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat):
       update `/teoriakoe/hinta/`, `/teoriakoe/varaaminen/`, `/teoriakoe/`,
-      `/teoriakoe/englanniksi/`, `/ajokortti/b-ajokortti/`, `/sv/teoriprov/`,
+      `/teoriakoe/englanniksi/`, `/ajokortti/b-ajokortti/`, `/ajokortti/ajokoe/` (also the
+      cancellation fee, half the price), `/sv/teoriprov/`,
       `/en/finnish-theory-test/`, `/en/driving-licence-in-finland/`,
       `/en/exchange-foreign-driving-licence-finland/` and the `facts` of the home pages
 - [ ] "2027" in titles, headings, link texts and the `changes` and `news` lists
+- [ ] The valid version of Traficom's driving test guide, against `/ajokortti/ajokoe/`
 - [ ] The parts of the Driving Licence Act (386/2011) that change on 26.11.2027
 - [ ] The country lists on Traficom's page about exchanging a foreign licence, against the
       examples on `/en/exchange-foreign-driving-licence-finland/`

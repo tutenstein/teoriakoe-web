@@ -11,7 +11,7 @@
 import { esc, stripTags } from '../scripts/lib/text.js';
 import { adSlot, appStoreUrl, breadcrumb, checkCampaign, cta, notice, ogImage as ogImageFor, playUrl, searchForm, signImage, sources, storePages } from './components.js';
 import { ui } from './i18n.js';
-import { providerTable, servicePointTables } from './service-points.js';
+import { drivingTestPlaces, providerTable, serviceFinder, servicePointTables } from './service-points.js';
 
 const DEFAULT_CTA = {
   fi: {
@@ -181,7 +181,9 @@ export function pageRoute(page, ctx) {
     disclaimer: () => notice(T.disclaimer),
     haku: () => searchForm(ctx, 'haku-sivu'),
     koepaikat: () => servicePointTables(ctx.servicePoints),
-    palveluntuottajat: () => providerTable(ctx.servicePoints, T.lang)
+    koepaikkahaku: () => `<div class="calc finder" data-finder>${serviceFinder(ctx.servicePoints, { choose: true })}</div>`,
+    ajokoepaikat: (which) => drivingTestPlaces(ctx.servicePoints, which),
+    palveluntuottajat: (only) => providerTable(ctx.servicePoints, T.lang, only === 'ajokoe')
   };
   const rendered = ctx.markdown(page.body, shortcodes);
   const isArticle = (data.layout || 'article') === 'article';
@@ -262,6 +264,7 @@ ${rules ? rules.pager : ''}
       ...(data.layout === 'quiz' ? ['quiz'] : []),
       ...(test ? ['minitest'] : []),
       ...(html.includes('data-calc') ? ['calculator'] : []),
+      ...(html.includes('data-finder') ? ['finder'] : []),
       ...(html.includes('data-site-search') ? ['search'] : [])
     ],
     jsonld

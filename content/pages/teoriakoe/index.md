@@ -25,6 +25,7 @@ guides:
 changes:
   - 2027-01-01 | 1.1.2027 alkaen | Tulkin on oltava pätevä ja paikalla koetilaisuudessa, sillä tulkkauksen poikkeusluvat eivät ole enää voimassa. | /teoriakoe/englanniksi/
   - 2027-01-01 | 1.1.2027 alkaen | Hinnat pysyvät ennallaan: teoriakoe maksaa 46 € ja B-luokan ajokoe 110 €. | /teoriakoe/hinta/
+  - 2027-01-01 | 1.1.2027 alkaen | Ajokokeessa kokeen vastaanottaja voi kieltää auton avustavien järjestelmien käytön. | /ajokortti/ajokoe/
   - 2027-01-04T12:00 | 4.1.2027 klo 12 alkaen | Uudet palvelupisteet ovat käytössä 43 paikkakunnalla, ja niitä ylläpitää kolme palveluntuottajaa. | /teoriakoe/varaaminen/
   - 2027-01 | Vuoden 2027 alusta | Teoriakoe tehdään valvotussa ryhmätilaisuudessa. Osallistujat aloittavat yhtä aikaa, ja koetilassa on tallentava kameravalvonta. | /teoriakoe/varaaminen/#teoriakoe-ryhmatilaisuutena
 sources:

@@ -52,7 +52,7 @@ Tavarat jätetään koetilan ulkopuolelle ennen kuin koe alkaa. Kuka kokeeseen p
 
 Palveluntuottajien vaihtuminen ei vaikuta jo suoritettuihin tutkinnon osiin eikä myönnettyihin ajokorttilupiin. Hyväksytty teoriakoe on edelleen voimassa vuoden, ja keskeneräistä kuljettajantutkintoa voi jatkaa missä tahansa palvelupisteessä, joka tarjoaa tarvittavaa palvelua. Jos lupahakemuksesi jäi kesken vanhassa palvelupisteessä, uutta hakemusta ei tarvita, vaan asiaa voi jatkaa uudessa pisteessä, joka hoitaa lupa-asioita.
 
-Ajokokeen saat varata mille tahansa ajokoepisteelle riippumatta siitä, millä paikkakunnalla tai kenen luona aloitit. Koko polku ajokorttiluvasta ajokokeeseen on kuvattu sivulla [B-ajokortti vaihe vaiheelta](/ajokortti/b-ajokortti/).
+Ajokokeen saat varata mille tahansa ajokoepisteelle riippumatta siitä, millä paikkakunnalla tai kenen luona aloitit. Ajokokeen varaaminen, auto ja arviointi on koottu sivulle [ajokoe 2027](/ajokortti/ajokoe/). Koko polku ajokorttiluvasta ajokokeeseen on kuvattu sivulla [B-ajokortti vaihe vaiheelta](/ajokortti/b-ajokortti/).
 
 ## Mitä teoriakoe maksaa
 

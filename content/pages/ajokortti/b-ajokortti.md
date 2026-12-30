@@ -46,7 +46,7 @@ Lue lisää: [teoriakoe](/teoriakoe/), [kysymykset ja pisterajat](/teoriakoe/kys
 
 Ajokokeeseen pääset, kun teoriakoe on hyväksytty ja olet täyttänyt 18 vuotta. Mukaan tarvitaan kuvallinen henkilötodistus sekä todistus saamastasi kuljettajaopetuksesta ja riskientunnistamiskoulutuksesta. Todistuksen saat autokoulusta tai opetuslupaopettajaltasi.
 
-Ajokoe kestää kaikkiaan 60 minuuttia, ja siinä on kolme osaa: alkukeskustelu, liikenteessä ajaminen ja loppukeskustelu. Päätös perustuu kokonaissuoritukseen. B-luokan ajokoe maksaa Traficomin hinnaston mukaan 110 euroa (2027).
+Ajokoe kestää kaikkiaan 60 minuuttia, ja siinä on kolme osaa: alkukeskustelu, liikenteessä ajaminen ja loppukeskustelu. Päätös perustuu kokonaissuoritukseen. B-luokan ajokoe maksaa Traficomin hinnaston mukaan 110 euroa (2027). Kokeen kulku, auton vaatimukset ja arviointi on avattu sivulla [ajokoe 2027](/ajokortti/ajokoe/).
 
 ## 5. Ajokortti postissa
 
@@ -54,7 +54,7 @@ Hyväksytyn ajokokeen jälkeen saat tutkintotodistuksen. Sillä voit ajaa henkil
 
 ## Koepaikat vuonna 2027
 
-Teoria- ja ajokokeita järjestää 4.1.2027 alkaen kolme palveluntuottajaa uusissa palvelupisteissä, ja aika varataan suoraan niiltä. Ajokokeen voi varata mille tahansa ajokoepisteelle, ja ennen muutosta suoritetut kokeet ja myönnetyt ajokorttiluvat ovat edelleen voimassa. Paikkakuntakohtainen lista on sivulla [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).
+Teoria- ja ajokokeita järjestää 4.1.2027 alkaen kolme palveluntuottajaa uusissa palvelupisteissä, ja aika varataan suoraan niiltä. Ajokokeen voi varata mille tahansa ajokoepisteelle, ja ennen muutosta suoritetut kokeet ja myönnetyt ajokorttiluvat ovat edelleen voimassa. Oman paikkakuntasi järjestäjän löydät [koepaikkahaulla](/ajokortti/ajokoe/#etsi-koepaikka-ja-varauslinkki), ja kaikki osoitteet ovat sivulla [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).
 
 ## Ajokortti 17-vuotiaana
 
