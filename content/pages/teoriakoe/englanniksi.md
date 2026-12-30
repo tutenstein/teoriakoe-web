@@ -5,13 +5,13 @@ h1: Teoriakoe englanniksi ja ruotsiksi
 crumb: Englanniksi ja ruotsiksi
 lead: Teoriakokeen kielet ovat suomi, ruotsi ja englanti. Tältä sivulta näet, mitä vaihtoehtoja on, jos mikään niistä ei ole vahva kielesi.
 published: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-30
 disclaimer: true
 ctaTitle: Harjoittele samalla kielellä kuin teet kokeen
 ctaText: Teoriakoe FI -sovelluksessa voit vaihtaa kielen suomen, ruotsin ja englannin välillä, ja käännetyssä kysymyksessä näet myös alkuperäisen suomenkielisen tekstin. Lataaminen on ilmaista.
 sources:
-  - 'Traficom: Kuljettajantutkinto (tarkistettu 8.12.2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto'
-  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat'
+  - 'Traficom: Kuljettajantutkinto (tarkistettu 30.12.2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto'
+  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat (päivitetty 21.12.2026) | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat'
 ---
 
 ## Kolme koekieltä
@@ -38,13 +38,13 @@ Tulkki osoittaa pätevyytensä oppilaitoksen eli yliopiston, ammattikorkeakoulun
 
 Vastaanottaja tarkistaa tulkin henkilöllisyyden ennen kokeen alkua. Kokeessa vastaanottaja lukee kysymykset ääneen ja tulkki kääntää ne. Sekä tulkki että kokelas saavat ottaa mukaan painetun sanakirjan, joka tarkastetaan ennen koetta. Jos kokeen aikana herää epäily vilpistä, vastaanottaja poistaa tulkin tilaisuudesta, mutta kokelas saa tehdä kokeen loppuun.
 
-Ajokorttilaki uudistui 29.5.2026, eikä uusia poikkeuslupia tulkkaukseen enää myönnetä. Aiemmin myönnetyt poikkeusluvat etätulkkaukseen ja tulkin pätevyysvaatimuksesta ovat voimassa enintään 31.12.2026.
+Ajokorttilaki uudistui 29.5.2026, eikä poikkeuslupia etätulkkaukseen tai tulkin pätevyysvaatimuksesta enää myönnetä. Traficomin mukaan aiemmin myönnetyt poikkeusluvat eivät ole voimassa 31.12.2026 jälkeen. Vuonna 2027 tulkin on siis oltava pätevä ja paikalla koetilaisuudessa.
 
 ## Mitä suullinen koe maksaa
 
-Traficomin asiakashinnaston mukaan vuonna 2026 tavallinen teoriakoe maksaa 46 euroa ja suullinen teoriakoe 119 euroa. Terveydellisistä syistä tehtävä suullinen koe maksaa saman verran kuin tavallinen koe, 46 euroa. Suullisen kokeen peruutusmaksu on puolet hinnasta. Tulkin palkkio ei sisälly näihin hintoihin.
+Vuonna 2027 tavallinen teoriakoe maksaa Traficomin asiakashinnaston mukaan 46 euroa ja suullinen teoriakoe 119 euroa. Terveydellisistä syistä tehtävä suullinen koe maksaa saman verran kuin tavallinen koe, 46 euroa. Suullisen kokeen peruutusmaksu on puolet hinnasta. Tulkin palkkio ei sisälly näihin hintoihin.
 
-Maksut voivat muuttua vuodenvaihteessa, joten tarkista ajantasainen hinta Traficomin hinnastosta. Kaikki teoriakokeen maksut ovat sivulla [Teoriakokeen hinta](/teoriakoe/hinta/).
+Kaikki teoriakokeen maksut ovat sivulla [Teoriakokeen hinta](/teoriakoe/hinta/).
 
 ## Harjoittelu toisella kielellä
 
@@ -66,8 +66,8 @@ Kokeen suorittaja. Tulkin palkkio ei sisälly kokeen hintaan.
 
 ### Paljonko suullinen teoriakoe maksaa?
 
-Vuoden 2026 hinnoin 119 euroa. Terveydellisistä syistä tehtävä suullinen koe maksaa saman verran kuin tavallinen teoriakoe, 46 euroa.
+Vuonna 2027 hinta on 119 euroa. Terveydellisistä syistä tehtävä suullinen koe maksaa saman verran kuin tavallinen teoriakoe, 46 euroa.
 
 ### Voiko tulkki osallistua etäyhteydellä?
 
-Vain jos kokelaalle on aiemmin myönnetty siihen poikkeuslupa, ja enintään 31.12.2026 asti. Uusia poikkeuslupia ei enää myönnetä.
+Ei voi vuonna 2027. Etätulkkaukseen on tarvittu poikkeuslupa, eivätkä aiemmin myönnetyt luvat ole voimassa 31.12.2026 jälkeen. Uusia poikkeuslupia ei enää myönnetä.

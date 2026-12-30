@@ -5,7 +5,7 @@ h1: Teoriakoe hylätty – mitä seuraavaksi?
 crumb: Teoriakoe hylätty
 lead: Hylätty teoriakoe ei ole harvinaista, eikä se estä saamasta ajokorttia. Palautteesta näet tarkalleen, missä osassa pisteet jäivät vajaiksi, ja sen avulla seuraava yritys on helpompi.
 published: 2026-11-05
-updated: 2026-12-08
+updated: 2026-12-30
 disclaimer: true
 sources:
   - Traficom: Kuljettajantutkinto | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto
@@ -31,9 +31,9 @@ Puhu myös autokouluopettajasi tai opetuslupaopettajasi kanssa. Traficom neuvoo 
 
 ## Uuden kokeen varaaminen
 
-Traficomin ohjeen mukaan hylätyn kokeen jälkeen kerrataan opetusmateriaalit ja varataan aika uuteen teoriakokeeseen. Uusintakoe maksaa saman verran kuin ensimmäinen; vuoden 2026 hinnat ovat sivulla [teoriakokeen hinta](/teoriakoe/hinta/).
+Traficomin ohjeen mukaan hylätyn kokeen jälkeen kerrataan opetusmateriaalit ja varataan aika uuteen teoriakokeeseen. Uusintakoe maksaa saman verran kuin ensimmäinen, ja hinnat ovat sivulla [teoriakokeen hinta](/teoriakoe/hinta/).
 
-Uusi aika varataan suoraan palveluntuottajalta. Vuoden 2026 loppuun kokeet järjestää Ajovarma, ja 4.1.2027 alkaen kokeet pidetään kolmen palveluntuottajan uusissa palvelupisteissä. Jos koe hylättiin vanhassa palvelupisteessä, voit jatkaa missä tahansa uudessa pisteessä, jossa teoriakokeita järjestetään. Paikkakunnat ja ajanvaraukset on koottu sivulle [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).
+Uusi aika varataan suoraan palveluntuottajalta. Kokeita järjestää 4.1.2027 alkaen kolme palveluntuottajaa uusissa palvelupisteissä. Jos koe hylättiin vanhassa palvelupisteessä, voit jatkaa missä tahansa uudessa pisteessä, jossa teoriakokeita järjestetään. Paikkakunnat ja ajanvaraukset on koottu sivulle [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).
 
 Varmista ennen uutta koetta, että ajokorttilupasi on yhä voimassa. Ensimmäistä ajokorttia varten myönnetty ajokorttilupa on voimassa kolme vuotta.
 

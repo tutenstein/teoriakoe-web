@@ -1,31 +1,32 @@
 ---
 layout: hub
 title: Teoriakoe 2027 – näin B-ajokortin teoriakoe toimii
-description: B-ajokortin teoriakoe on 70 kysymystä ja 30 minuuttia. Katso pisterajat, laske tuloksesi, etsi koepaikka vuodelle 2027 ja lue, mikä muuttuu.
+description: B-ajokortin teoriakoe on 70 kysymystä ja 30 minuuttia. Katso pisterajat, laske tuloksesi, etsi koepaikkasi ja lue vuoden 2027 muutoksista.
 h1: Teoriakoe
 crumb: Teoriakoe
 lead: Teoriakoe on kuljettajantutkinnon ensimmäinen osa. Tältä sivulta löydät kokeen pisterajat, koepaikat vuodelle 2027 ja oppaat kokeen jokaiseen vaiheeseen.
 published: 2026-11-05
-updated: 2026-12-14
+updated: 2026-12-30
 disclaimer: true
 cta: false
 facts:
   - 70 | kysymystä
   - 30 min | vastausaikaa
   - 3 | osiota, jokainen erikseen
-  - 46 € | kokeen hinta (2026)
+  - 46 € | kokeen hinta (2027)
   - 1 vuosi | hyväksytty koe voimassa
 guides:
   - /teoriakoe/kysymykset/ | Kysymykset ja rakenne | Kolme osiota, montako virhettä saa olla ja millaisia kysymykset ovat.
-  - /teoriakoe/varaaminen/ | Koepaikat ja varaaminen 2027 | Kuka järjestää kokeen paikkakunnallasi 4.1.2027 alkaen ja miten aika varataan.
-  - /teoriakoe/hinta/ | Teoriakokeen hinta | Koe 46 €, suullinen koe 119 € (2026) ja peruutusmaksu.
+  - /teoriakoe/varaaminen/ | Koepaikat ja varaaminen 2027 | Kuka järjestää kokeen paikkakunnallasi ja miten aika varataan.
+  - /teoriakoe/hinta/ | Teoriakokeen hinta | Koe 46 €, suullinen koe 119 € (2027) ja peruutusmaksu.
   - /teoriakoe/hylatty/ | Teoriakoe hylätty | Näin luet palautteen, kertaat heikoimman osan ja varaat uuden kokeen.
   - /teoriakoe/englanniksi/ | Teoriakoe englanniksi ja ruotsiksi | Koekielet, suullinen koe ja tulkin käyttö.
   - /ajokortti/b-ajokortti/ | B-ajokortti vaihe vaiheelta | Koko polku ajokorttiluvasta ajokokeeseen.
 changes:
-  - 2026-12-01 | 1.12.2026 | Vuoden 2027 alun koeajat tulivat varattaviksi palveluntuottajien omissa ajanvarauksissa. | /teoriakoe/varaaminen/
-  - 2026-12-31 | 31.12.2026 | Viimeinen päivä, jona tulkkaukseen aiemmin myönnetyllä poikkeusluvalla saa tulkata. Uusia lupia ei enää myönnetä. | /teoriakoe/englanniksi/
-  - 2027-01-04T12:00 | 4.1.2027 klo 12 | Uudet palvelupisteet avautuvat 43 paikkakunnalla, ja niitä ylläpitää kolme palveluntuottajaa. | /teoriakoe/varaaminen/
+  - 2027-01-01 | 1.1.2027 alkaen | Tulkin on oltava pätevä ja paikalla koetilaisuudessa, sillä tulkkauksen poikkeusluvat eivät ole enää voimassa. | /teoriakoe/englanniksi/
+  - 2027-01-01 | 1.1.2027 alkaen | Hinnat pysyvät ennallaan: teoriakoe maksaa 46 € ja B-luokan ajokoe 110 €. | /teoriakoe/hinta/
+  - 2027-01-01 | 1.1.2027 alkaen | Ajokokeessa kokeen vastaanottaja voi kieltää auton avustavien järjestelmien käytön. | /ajokortti/ajokoe/
+  - 2027-01-04T12:00 | 4.1.2027 klo 12 alkaen | Uudet palvelupisteet ovat käytössä 43 paikkakunnalla, ja niitä ylläpitää kolme palveluntuottajaa. | /teoriakoe/varaaminen/
   - 2027-01 | Vuoden 2027 alusta | Teoriakoe tehdään valvotussa ryhmätilaisuudessa. Osallistujat aloittavat yhtä aikaa, ja koetilassa on tallentava kameravalvonta. | /teoriakoe/varaaminen/#teoriakoe-ryhmatilaisuutena
 sources:
   - Traficom: Kuljettajantutkinto | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto
@@ -33,6 +34,7 @@ sources:
   - Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiointipaikat | https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat
   - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelut uudistuvat – vinkkejä asiointiin (4.12.2026) | https://www.traficom.fi/fi/uutiset/tieliikenteen-tutkinto-ja-lupapalvelut-uudistuvat-vinkkeja-asiointiin'
   - Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat
+  - 'Liikenne- ja viestintäministeriön asetus 1292/2026: Traficomin maksut vuonna 2027 (Finlex) | https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1292'
 ---
 
 ## Mikä teoriakoe on

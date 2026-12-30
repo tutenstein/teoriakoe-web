@@ -1,21 +1,22 @@
 ---
 title: 'Driving licence in Finland: a guide for foreigners'
-description: How to get a category B driving licence in Finland – the driving licence permit, training, theory test and driving test, ages, fees and booking from 2027.
+description: How to get a category B driving licence in Finland – the driving licence permit, training, theory test and driving test, ages, fees and booking in 2027.
 h1: Getting a driving licence in Finland
 crumb: Driving licence
 lead: The steps to a category B licence, from the driving licence permit to the driving test, and what to check first if you already hold a licence from another country.
 fi: /ajokortti/b-ajokortti/
 published: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-30
 disclaimer: true
 ctaTitle: Prepare for the theory test in English
 ctaText: The Teoriakoe FI app has a mock exam in the official format, 989 practice tasks and all 373 Finnish road signs, in English, Finnish or Swedish. Downloading it is free.
 sources:
-  - 'Traficom: Obtaining a driving licence for a passenger car (checked 8 December 2026) | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/obtaining-driving-licence-passenger-car'
+  - 'Traficom: Obtaining a driving licence for a passenger car (checked 30 December 2026) | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/obtaining-driving-licence-passenger-car'
   - 'Traficom: Apply for a driving licence permit for your first driving licence | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/apply-driving-licence-permit-your-first-driving-licence'
   - 'Traficom: Driving examination | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination'
   - 'Traficom: Changes to road transport examination and licensing services – tips for customers (4 December 2026) | https://www.traficom.fi/en/news/changes-road-transport-examination-and-licensing-services-tips-customers'
-  - 'Traficom: Customer prices for road transport examination and licensing services | https://www.traficom.fi/en/hinnat/customer-prices-road-transport-examination-and-licensing-services'
+  - 'Traficom: Customer prices for road transport examination and licensing services (updated 22 December 2026) | https://www.traficom.fi/en/hinnat/customer-prices-road-transport-examination-and-licensing-services'
+  - 'Ministry of Transport and Communications decree 1292/2026: Traficom fees in 2027 (Finlex, in Finnish) | https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1292'
 ---
 
 ## First: do you already have a licence?
@@ -30,7 +31,7 @@ You need a driving licence permit to take the theory test and the driving test. 
 
 You can apply online in Traficom's My e-Services if, among other things, your permanent address is in mainland Finland, you can log in with online banking codes or a mobile certificate, and you have already given a facial photograph and signature to the authorities, for example for a passport. Otherwise, apply at a service point. In the application you either declare that you meet the health requirements, including sufficient eyesight, or present a medical certificate.
 
-At 2026 prices the application costs 28 euros online and 45 euros at a service point.
+In 2027 the application costs 28 euros online and 45 euros at a service point.
 
 ## Step 2: Driving instruction
 
@@ -52,7 +53,7 @@ The test has 70 questions in three parts and lasts 30 minutes, and you can take 
 
 You can take the driving test once you have passed the theory test and turned 18, or at 17 if you have an age exception permit. Bring a photo ID and the certificate of your driving instruction and risk recognition training, which you get from the driving school or the permit holder who taught you.
 
-The driving test takes 60 minutes in total and has three parts: an initial discussion with the examiner, driving in traffic and a final discussion. You can book it at any service point that offers driving tests, regardless of where you took the theory test. At 2026 prices the category B driving test costs 110 euros.
+The driving test takes 60 minutes in total and has three parts: an initial discussion with the examiner, driving in traffic and a final discussion. You can book it at any service point that offers driving tests, regardless of where you took the theory test. In 2027 the category B driving test costs 110 euros.
 
 ## Step 5: Your driving licence
 
@@ -64,14 +65,14 @@ From 4 January 2027 the theory and driving tests are run at new service points b
 
 ## Official fees at a glance
 
-Traficom's fees at 2026 prices:
+Traficom's fees in 2027:
 
 - driving licence permit, online: 28 €
 - driving licence permit, at a service point: 45 €
 - theory test: 46 €
 - driving test for category B: 110 €.
 
-Driving school lessons and training are paid to the school or instructor and are not included. Traficom's fees can change at the turn of the year, so check its price list before you book.
+Driving school lessons and training are paid to the school or instructor and are not included. The fees are set by a ministry decree that is valid until the end of 2027.
 
 ## Frequently asked questions
 
@@ -81,7 +82,7 @@ You can take the theory test in English. For driving lessons and training, ask t
 
 ### How old do I have to be for a car licence?
 
-18. You can take the theory test one month before your 18th birthday. With an age exception permit you can take the theory test one month before turning 17 and the driving test at 17.
+You must be 18. You can take the theory test one month before your 18th birthday. With an age exception permit you can take the theory test one month before turning 17 and the driving test at 17.
 
 ### How long is the driving licence permit valid?
 

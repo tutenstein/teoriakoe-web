@@ -6,16 +6,17 @@ crumb: Teoriprov
 lead: Hur teoriprovet för kategori B går till, på vilka språk du kan avlägga det, hur tidsbokningen fungerar från januari 2027 och vad provet kostar.
 fi: /teoriakoe/
 published: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-30
 disclaimer: true
 ctaTitle: Öva på provets upplägg på svenska
 ctaText: Appen Teoriakoe FI har ett provtest med samma tre delar och samma tid på 30 minuter, plus 989 övningsuppgifter. Det är gratis att ladda ned appen. Premium låser upp alla provtest, och från version 1.10.0 är det första gratis.
 sources:
-  - 'Traficom: Förarexamen (kontrollerad 8.12.2026) | https://www.traficom.fi/sv/bilister/korkort/forarexamen'
+  - 'Traficom: Förarexamen (kontrollerad 30.12.2026) | https://www.traficom.fi/sv/bilister/korkort/forarexamen'
   - 'Traficom: Att skaffa körkort för personbil | https://www.traficom.fi/sv/bilister/korkort/att-skaffa-korkort-personbil'
   - 'Traficom: Examens- och tillståndstjänsterna inom vägtrafiken förnyas – tips för ärendehanteringen (4.12.2026) | https://www.traficom.fi/sv/nyheter/examens-och-tillstandstjansterna-inom-vagtrafiken-fornyas-tips-arendehanteringen'
   - 'Traficom: Serviceställen för examens- och tillståndstjänster inom vägtrafiken | https://www.traficom.fi/sv/bilister/korkort/servicestallen-examens-och-tillstandstjanster-inom-vagtrafiken'
-  - 'Traficom: Kundpriser för examens- och tillståndstjänster inom vägtrafiken | https://www.traficom.fi/sv/traficoms-priser-och-avgifter/kundpriser-examens-och-tillstandstjanster-inom-vagtrafiken'
+  - 'Traficom: Kundpriser för examens- och tillståndstjänster inom vägtrafiken (uppdaterad 21.12.2026) | https://www.traficom.fi/sv/traficoms-priser-och-avgifter/kundpriser-examens-och-tillstandstjanster-inom-vagtrafiken'
+  - 'Kommunikationsministeriets förordning 1292/2026: Traficoms avgifter år 2027 (Finlex) | https://www.finlex.fi/sv/lagstiftning/forfattningssamling/2026/1292'
 ---
 
 ## Provet i korthet
@@ -50,17 +51,17 @@ I ett muntligt teoriprov är svarstiden 60 minuter, och examensmottagaren kan l�
 
 Tolk får användas endast i det muntliga provet och endast i två fall: ditt modersmål är något annat än finska, svenska eller engelska och du behärskar inte något av dessa språk väl, eller du är döv och ditt modersmål är teckenspråk. Tolken påvisar sin kompetens med ett examensbetyg från ett universitet, en yrkeshögskola eller en yrkesläroanstalt, och du betalar själv kostnaderna för tolken. Kontrollera behörigheten på förhand, eftersom en tolk vars behörighet inte kan säkerställas inte får närvara vid provet. Om du behöver tolk ska du boka tid för provet per telefon.
 
-Dispenser som har beviljats för distanstolkning eller från behörighetskravet för tolk gäller högst till och med 31.12.2026, och nya dispenser beviljas inte längre.
+Dispenser för distanstolkning eller från behörighetskravet för tolk beviljas inte längre, och enligt Traficom gäller tidigare beviljade dispenser inte efter 31.12.2026. År 2027 ska tolken alltså vara behörig och på plats vid provet.
 
 ## Före provet: tillstånd, utbildning och ålder
 
-Du behöver ett giltigt körkortstillstånd för att få avlägga teoriprovet, och den som ordnar provet kontrollerar det i Traficoms system. Enligt 2026 års priser kostar ansökan om körkortstillstånd 28 euro i Traficoms e-tjänst och 45 euro vid ett serviceställe.
+Du behöver ett giltigt körkortstillstånd för att få avlägga teoriprovet, och den som ordnar provet kontrollerar det i Traficoms system. År 2027 kostar ansökan om körkortstillstånd 28 euro i Traficoms e-tjänst och 45 euro vid ett serviceställe.
 
 För ditt första körkort behöver du också utbildningen för det första körkortet (EAS), som består av fyra teorilektioner, och till provet tar du med ett intyg i pappersform över den. Du kan delta i teoriprovet en månad innan du fyller 18 år, eller en månad innan du fyller 17 år om du har åldersdispens. Om du har körförbud kan du inte avlägga provet.
 
 ## Tidsbokning från januari 2027
 
-Serviceställena för förarexamen byts ut vid årsskiftet. De nya öppnar måndagen 4.1.2027 kl. 12, och tre tjänsteleverantörer ansvarar för dem: Ajovarma Oy, CityKuljettajat Oy och DEKRA Ajolupa. Var och en har sitt eget tidsbokningssystem och telefonnummer, så kontrollera först vilket företag som ordnar teoriprovet på den ort där du vill avlägga det. Tider för början av 2027 har kunnat bokas sedan 1.12.2026, och via Traficoms kundservice går det inte att boka tid.
+Från och med måndagen 4.1.2027 kl. 12 ordnas förarexamen på nya serviceställen, som tre tjänsteleverantörer ansvarar för: Ajovarma Oy, CityKuljettajat Oy och DEKRA Ajolupa. Var och en har sitt eget tidsbokningssystem och telefonnummer, så kontrollera först vilket företag som ordnar teoriprovet på den ort där du vill avlägga det. Via Traficoms kundservice går det inte att boka tid.
 
 {{palveluntuottajat}}
 
@@ -80,7 +81,7 @@ Fusk, till exempel att kopiera provuppgifter eller avlägga provet för någon a
 
 ## Vad provet kostar
 
-Serviceställena tar ut Traficoms kundpriser, så priset är detsamma oavsett vilket företag som ordnar ditt prov. Så här såg priserna ut 2026:
+Serviceställena tar ut Traficoms kundpriser, så priset är detsamma oavsett vilket företag som ordnar ditt prov. Det här är priserna 2027:
 
 | Tjänst | Pris |
 |---|---|
@@ -89,7 +90,7 @@ Serviceställena tar ut Traficoms kundpriser, så priset är detsamma oavsett vi
 | Muntligt teoriprov av hälsoskäl | 46 € |
 | Avbokning av muntligt teoriprov | 50 % av priset |
 
-Avgifterna kan ändras vid årsskiftet, så kontrollera det aktuella priset i Traficoms prislista innan du bokar.
+Avgifterna fastställs i kommunikationsministeriets förordning, som gäller till utgången av 2027.
 
 ## Om provet underkänns
 

@@ -5,7 +5,7 @@ h1: B-ajokortti vaihe vaiheelta
 crumb: B-ajokortti
 lead: Henkilöauton ajokortin voi saada 18-vuotiaana. Tie siihen kulkee viiden vaiheen kautta: ajokorttilupa, kuljettajaopetus, teoriakoe, ajokoe ja lopuksi ajokortti postissa.
 published: 2026-11-05
-updated: 2026-12-08
+updated: 2026-12-30
 disclaimer: true
 sources:
   - Traficom: Henkilöauton ajokortin hankkiminen | https://www.traficom.fi/fi/autoilijat/ajokortit/henkiloauton-ajokortin-hankkiminen
@@ -24,7 +24,7 @@ Ajokorttilupa on edellytys teoria- ja ajokokeelle. B-luokan ajokorttilupaa voi h
 
 Ensimmäisen ajokortin lupaa voi hakea sähköisesti Traficomin Oma asiointi -palvelussa, jos esimerkiksi kasvokuvasi ja nimikirjoituksesi on jo annettu viranomaiselle passia varten ja osoitteesi on Manner-Suomessa. Muuten hakemus jätetään palvelupisteessä. Ajoterveydestä riittää yleensä oma vakuutus, mutta tietyt sairaudet edellyttävät lääkärinlausuntoa. Näöntarkkuuden on oltava vähintään 0,5.
 
-Ensimmäistä ajokorttia varten myönnetty ajokorttilupa on voimassa kolme vuotta. Traficomin hinnastossa (2026) hakemus maksaa sähköisesti 28 euroa ja palvelupisteellä 45 euroa.
+Ensimmäistä ajokorttia varten myönnetty ajokorttilupa on voimassa kolme vuotta. Vuonna 2027 hakemus maksaa Traficomin hinnaston mukaan sähköisesti 28 euroa ja palvelupisteellä 45 euroa.
 
 ## 2. Osallistu kuljettajaopetukseen
 
@@ -46,15 +46,15 @@ Lue lisää: [teoriakoe](/teoriakoe/), [kysymykset ja pisterajat](/teoriakoe/kys
 
 Ajokokeeseen pääset, kun teoriakoe on hyväksytty ja olet täyttänyt 18 vuotta. Mukaan tarvitaan kuvallinen henkilötodistus sekä todistus saamastasi kuljettajaopetuksesta ja riskientunnistamiskoulutuksesta. Todistuksen saat autokoulusta tai opetuslupaopettajaltasi.
 
-Ajokoe kestää kaikkiaan 60 minuuttia, ja siinä on kolme osaa: alkukeskustelu, liikenteessä ajaminen ja loppukeskustelu. Päätös perustuu kokonaissuoritukseen. B-luokan ajokoe maksaa Traficomin hinnaston mukaan 110 euroa (2026).
+Ajokoe kestää kaikkiaan 60 minuuttia, ja siinä on kolme osaa: alkukeskustelu, liikenteessä ajaminen ja loppukeskustelu. Päätös perustuu kokonaissuoritukseen. B-luokan ajokoe maksaa Traficomin hinnaston mukaan 110 euroa (2027). Kokeen kulku, auton vaatimukset ja arviointi on avattu sivulla [ajokoe 2027](/ajokortti/ajokoe/).
 
 ## 5. Ajokortti postissa
 
 Hyväksytyn ajokokeen jälkeen saat tutkintotodistuksen. Sillä voit ajaa henkilöautoa kuuden kuukauden ajan Manner-Suomessa, kun mukanasi on myös kuvallinen henkilötodistus. Varsinainen ajokortti tulee postissa noin kahdessa viikossa, ja se on voimassa 15 vuotta.
 
-## Koepaikat muuttuvat vuonna 2027
+## Koepaikat vuonna 2027
 
-Vuoden 2026 loppuun teoria- ja ajokokeet järjestää Ajovarma. Maanantaina 4.1.2027 avautuvia uusia palvelupisteitä ylläpitää kolme palveluntuottajaa, ja aika varataan suoraan niiltä. Ajokokeen voi varata mille tahansa ajokoepisteelle, ja jo suoritetut kokeet ja myönnetyt ajokorttiluvat pysyvät voimassa muutoksesta huolimatta. Paikkakuntakohtainen lista on sivulla [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).
+Teoria- ja ajokokeita järjestää 4.1.2027 alkaen kolme palveluntuottajaa uusissa palvelupisteissä, ja aika varataan suoraan niiltä. Ajokokeen voi varata mille tahansa ajokoepisteelle, ja ennen muutosta suoritetut kokeet ja myönnetyt ajokorttiluvat ovat edelleen voimassa. Oman paikkakuntasi järjestäjän löydät [koepaikkahaulla](/ajokortti/ajokoe/#etsi-koepaikka-ja-varauslinkki), ja kaikki osoitteet ovat sivulla [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).
 
 ## Ajokortti 17-vuotiaana
 

@@ -12,7 +12,7 @@ const NAV = {
     ['/teoriakoe/', 'Teoriakoe'],
     ['/liikennesaannot/', 'Liikennesäännöt'],
     ['/liikennemerkit/', 'Liikennemerkit'],
-    ['/ajokortti/b-ajokortti/', 'Ajokortti'],
+    ['/ajokortti/b-ajokortti/', 'Ajokortti', ['/ajokortti/ajokoe/']],
     ['/harjoittele/', 'Harjoittele', ['/liikennemerkkitesti/']]
   ],
   sv: [
@@ -60,6 +60,7 @@ const FOOTER = {
     ]],
     ['Ajokortti', [
       ['/ajokortti/b-ajokortti/', 'B-ajokortti vaihe vaiheelta'],
+      ['/ajokortti/ajokoe/', 'Ajokoe 2027'],
       ['/en/driving-licence-in-finland/', 'Driving licence in Finland', 'en'],
       ['/en/exchange-foreign-driving-licence-finland/', 'Exchanging a foreign licence', 'en']
     ]],
