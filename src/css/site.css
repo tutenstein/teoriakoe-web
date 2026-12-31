@@ -326,8 +326,9 @@ main { display: block; padding-bottom: 48px; }
 .key-points h2 { margin: 0 0 6px; font-size: 1.05rem; }
 .key-points ul { margin: 0; }
 
-.rule, .tip { display: flex; gap: 14px; margin: 0 0 1.25em; padding: 16px 18px; border-radius: 12px; }
-.rule { background: var(--surface); border: 1.5px solid var(--ring); }
+.rule, .tip { display: flex; gap: 8px 14px; margin: 0 0 1.25em; padding: 16px 18px; border-radius: 12px; }
+.rule { flex-wrap: wrap; background: var(--surface); border: 1.5px solid var(--ring); }
+.rule > div { flex: 1 1 13rem; }
 .rule-ref { flex: none; align-self: flex-start; margin: 0; padding: 1px 10px; border-radius: 8px; background: var(--primary); color: var(--on-primary); font-size: 0.85rem; font-weight: 800; white-space: nowrap; }
 .tip { background: var(--accent-soft); color: var(--notice-ink); }
 .tip-icon { flex: none; margin-top: 2px; color: var(--accent-ink); }
@@ -483,16 +484,17 @@ main { display: block; padding-bottom: 48px; }
 .sign-card .desc { margin-top: 6px; font-size: 0.88rem; color: var(--ink-muted); line-height: 1.45; }
 .sign-grid.wide { grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
 
+/* The image lies on top of the box, out of the flow: Safari lets a tall image
+   inside a box with aspect-ratio stretch the box past its card. */
 .tile {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  position: relative;
+  display: block;
   aspect-ratio: 1;
   padding: 10px;
   background: var(--sign-tile);
   border-radius: 8px;
 }
-.tile img { max-height: 100%; width: auto; object-fit: contain; }
+.tile img { position: absolute; inset: 0; width: 100%; height: 100%; padding: inherit; object-fit: scale-down; }
 
 .group-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-top: 2em; }
 .group-head h2 { margin: 0; }
@@ -527,7 +529,7 @@ main { display: block; padding-bottom: 48px; }
 .names th, .names td { text-align: left; padding: 9px 0; border-bottom: 1px solid var(--border); vertical-align: top; }
 .names th { width: 38%; font-weight: 600; color: var(--ink-muted); padding-right: 12px; }
 
-.pager { display: flex; justify-content: space-between; gap: 12px; margin: 2em 0; max-width: var(--measure); }
+.pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; margin: 2em 0; max-width: var(--measure); }
 .pager a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
 
 /* Quizzes */
@@ -791,7 +793,7 @@ main { display: block; padding-bottom: 48px; }
 .app-points li { display: flex; gap: 10px; align-items: flex-start; margin: 0; }
 .app-points svg { flex: none; margin-top: 3px; color: var(--success-ink); }
 .app-band .meta { margin-bottom: 4px; }
-.app-shots { display: flex; justify-content: center; gap: 14px; }
+.app-shots { display: flex; align-items: flex-start; justify-content: center; gap: 14px; }
 .app-shots img { width: min(44%, 210px); height: auto; border: 6px solid #111a2e; border-radius: 26px; background: #111a2e; box-shadow: var(--shadow); }
 .app-shots img + img { margin-top: 40px; }
 

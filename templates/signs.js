@@ -85,13 +85,15 @@ function codes(value) {
 
 function signCheck(sign, data, byCode) {
   const confused = codes(data.confused).map((c) => byCode.get(c)).filter(Boolean);
-  const target = confused[0] || neighbours(sign, 1)[0];
+  // The question names the target, so no other option may carry the same name.
+  const renamed = (s) => s.nameFi !== sign.nameFi;
+  const target = confused.find(renamed) || neighbours(sign, sign.group.signs.length).find(renamed);
   if (!target) return '';
   const pool = shuffle(
     sign.group.signs.filter((s) => s !== sign && s !== target && s.nameFi !== target.nameFi),
     sign.code + 'pool'
   );
-  const extra = pool.length >= 2 ? pool.slice(0, 2) : shuffle([...byCode.values()].filter((s) => s !== sign && s !== target), sign.code).slice(0, 2);
+  const extra = pool.length >= 2 ? pool.slice(0, 2) : shuffle([...byCode.values()].filter((s) => s !== sign && s.nameFi !== target.nameFi), sign.code).slice(0, 2);
   const options = shuffle([sign, target, ...extra], sign.code);
   const letters = 'ABCD';
   const buttons = options
