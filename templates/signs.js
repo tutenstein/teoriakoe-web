@@ -38,7 +38,9 @@ function clip(text, max = 158) {
   return text.slice(0, max - 1).replace(/\s+\S*$/, '') + '…';
 }
 
-export function prepareSigns(signsJson, images) {
+// shareImages: the pages' own pictures by URL (data/share-images.json). A sign
+// with a text of its own has one; `npm run share-images` draws them.
+export function prepareSigns(signsJson, images, shareImages = new Map()) {
   const groups = signsJson.categories.map((c) => ({
     ...c,
     slug: slugify(c.fi),
@@ -55,6 +57,7 @@ export function prepareSigns(signsJson, images) {
       url: `${HUB_URL}${signCodeSlug(s.code)}-${slugify(s.nameFi, 48)}/`,
       img: { src: `/kuvat/merkit/${image.file}`, width: image.width, height: image.height }
     };
+    sign.picture = shareImages.get(sign.url);
     sign.group.signs.push(sign);
     return sign;
   });
@@ -99,7 +102,7 @@ function signCheck(sign, data, byCode) {
   const buttons = options
     .map(
       (s, i) =>
-        `<li><button class="option" type="button"${s === target ? ' data-correct' : ''}><span class="tile">${signImage(s, { alt: `Vaihtoehto ${letters[i]}` })}</span></button></li>`
+        `<li><button class="option" type="button"${s === target ? ' data-correct' : ''}><span class="tile">${signImage(s, { alt: `Vaihtoehto ${letters[i]}`, svgOnly: true })}</span></button></li>`
     )
     .join('');
   const ok = `Oikein! Merkki ${target.code} on ${target.nameFi}.`;
@@ -166,7 +169,7 @@ ${breadcrumb(crumbs)}
 <h1>${esc(sign.nameFi)} (${esc(sign.code)})</h1>
 </header>
 <div class="sign-hero">
-<figure><span class="tile">${signImage(sign, { lazy: false, priority: true })}</span><figcaption>${SIGN_CREDIT}</figcaption></figure>
+<figure><span class="tile">${signImage(sign, { lazy: false, priority: true, alt: `Liikennemerkki ${sign.code} ${sign.nameFi}` })}</span><figcaption>${SIGN_CREDIT}</figcaption></figure>
 <div>
 <table class="names">
 <tr><th scope="row">Tunnus</th><td>${esc(sign.code)}</td></tr>
@@ -195,6 +198,8 @@ ${pager}
 </article>
 </div>`;
 
+  const picture = sign.picture || sign.img;
+  const imageId = `${ctx.config.origin}${sign.url}#kuva`;
   return {
     url: sign.url,
     kind: 'sign',
@@ -206,13 +211,19 @@ ${pager}
     sitemap: 'signs',
     updated: data.updated,
     words,
+    // A sign without a text of its own shows its group's picture when shared.
+    ogImage: ogImage(ctx, group.url),
     scripts: ['signCheck'],
     jsonld: [
+      webPage(ctx, { type: 'WebPage', url: sign.url, name: title, description, image: { '@id': imageId } }),
       {
         '@type': 'ImageObject',
-        contentUrl: ctx.config.origin + sign.img.src,
+        '@id': imageId,
+        contentUrl: ctx.config.origin + picture.src,
+        width: picture.width,
+        height: picture.height,
         name: sign.nameFi,
-        caption: `${sign.code} ${sign.nameFi}`,
+        caption: `Liikennemerkki ${sign.code} ${sign.nameFi}`,
         creditText: 'Väylävirasto',
         creator: { '@type': 'Organization', name: 'Väylävirasto' }
       }
@@ -262,21 +273,25 @@ ${content ? sources(data.sources, data.updated) : ''}
     updated: data.updated,
     faq: rendered.faq,
     scripts: [],
-    jsonld: [collectionPage(ctx, group.url, data.h1 || group.fi, description)]
+    jsonld: [webPage(ctx, { url: group.url, name: data.h1 || group.fi, description })]
   };
 }
 
-// Hub and group pages list signs; the sign pages carry their own ImageObject.
-function collectionPage(ctx, url, name, description, lang = 'fi') {
+// The page and the picture that stands for it. Lists use their picture from
+// data/share-images.json; a sign page names its own ImageObject.
+function webPage(ctx, { type = 'CollectionPage', url, name, description, lang = 'fi', image }) {
   const { origin } = ctx.config;
+  const own = ctx.shareImages.get(url);
+  const primary = image || (own && { '@type': 'ImageObject', contentUrl: origin + own.src, width: own.width, height: own.height });
   return {
-    '@type': 'CollectionPage',
+    '@type': type,
     '@id': `${origin}${url}#sivu`,
     url: origin + url,
     name,
     description,
     inLanguage: lang,
-    isPartOf: { '@id': `${origin}/#sivusto` }
+    isPartOf: { '@id': `${origin}/#sivusto` },
+    ...(primary && { primaryImageOfPage: primary })
   };
 }
 
@@ -383,7 +398,7 @@ ${sources(data.sources, data.updated, lang)}
     faq: rendered.faq,
     scripts: ['search'],
     ogImage: ogImage(ctx),
-    jsonld: [collectionPage(ctx, url, data.h1, data.description, lang)]
+    jsonld: [webPage(ctx, { url, name: data.h1, description: data.description, lang })]
   };
 }
 
@@ -444,6 +459,6 @@ ${sources(data.sources, data.updated)}
     updated: data.updated,
     faq: rendered.faq,
     scripts: ['search'],
-    jsonld: [collectionPage(ctx, HUB_URL, data.h1, data.description)]
+    jsonld: [webPage(ctx, { url: HUB_URL, name: data.h1, description: data.description })]
   };
 }

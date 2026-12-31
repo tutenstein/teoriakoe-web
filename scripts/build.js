@@ -130,6 +130,7 @@ async function buildAssets(assets) {
 
 async function copyStatic() {
   await fs.cp(path.join(root, 'static/signs'), path.join(dist, 'kuvat/merkit'), { recursive: true });
+  await fs.cp(path.join(root, 'static/share'), path.join(dist, 'kuvat/liikennemerkit'), { recursive: true });
   await fs.copyFile(path.join(root, 'static/img/favicon.ico'), path.join(dist, 'favicon.ico'));
   await fs.copyFile(path.join(root, 'static/img/apple-touch-icon.png'), path.join(dist, 'apple-touch-icon.png'));
   await fs.copyFile(path.join(root, 'static/img/icon-512.png'), path.join(dist, 'kuvat/teoriakoe-fi.png'));
@@ -148,16 +149,24 @@ function faqLd(faq) {
 
 function sitemapXml(entries) {
   const urls = entries
-    .map((e) => `<url><loc>${config.origin}${e.url}</loc>${e.updated ? `<lastmod>${e.updated}</lastmod>` : ''}</url>`)
+    .map(
+      (e) =>
+        `<url><loc>${config.origin}${e.url}</loc>${e.lastmod ? `<lastmod>${e.lastmod}</lastmod>` : ''}` +
+        `${e.image ? `<image:image><image:loc>${config.origin}${e.image}</image:loc></image:image>` : ''}</url>`
+    )
     .join('\n');
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`;
 }
 
-async function writeSitemaps(routes) {
+// Pages about signs also list their picture (data/share-images.json). `lastmod`
+// is the later of the text's `updated` and the day the picture changed.
+async function writeSitemaps(routes, shareImages) {
   const groups = {};
   for (const r of routes) {
     if (r.noindex || !r.sitemap) continue;
-    (groups[r.sitemap] ||= []).push(r);
+    const image = shareImages.get(r.url);
+    const lastmod = [r.updated, image?.updated].filter(Boolean).sort().pop();
+    (groups[r.sitemap] ||= []).push({ url: r.url, lastmod, image: image?.src });
   }
   const index = [];
   for (const name of ['core', 'signs', 'blog', 'sv', 'en']) {
@@ -165,7 +174,7 @@ async function writeSitemaps(routes) {
     if (!entries?.length) continue;
     const file = `sitemap-${name}.xml`;
     await fs.writeFile(path.join(dist, file), sitemapXml(entries));
-    const lastmod = entries.map((e) => e.updated).filter(Boolean).sort().pop();
+    const lastmod = entries.map((e) => e.lastmod).filter(Boolean).sort().pop();
     index.push(`<sitemap><loc>${config.origin}/${file}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</sitemap>`);
   }
   await fs.writeFile(
@@ -185,7 +194,10 @@ async function main() {
   const urls = await buildAssets(assets);
   await copyStatic();
 
-  const signData = prepareSigns(await readJson('data/signs.json'), await readJson('data/sign-images.json'));
+  const shareImages = new Map(
+    Object.entries(await readJson('data/share-images.json')).map(([url, image]) => [url, { ...image, src: `/kuvat/liikennemerkit/${image.file}` }])
+  );
+  const signData = prepareSigns(await readJson('data/signs.json'), await readJson('data/sign-images.json'), shareImages);
   urls.quizData = await assets.json(
     'quiz-data',
     {
@@ -291,6 +303,7 @@ async function main() {
     lang: 'fi',
     routes: known,
     signData,
+    shareImages,
     servicePoints: await readJson('data/service-points-2027.json'),
     theoryTopics,
     topicArticles,
@@ -362,6 +375,10 @@ async function main() {
   }
   for (const route of routes) route.lang = langOf(route.url);
 
+  const noPicture = routes.filter((r) => !r.noindex && r.sitemap === 'signs' && !shareImages.has(r.url)).map((r) => r.url);
+  const noPage = [...shareImages.keys()].filter((url) => !known.has(url));
+  if (noPicture.length || noPage.length) throw new Error(`Run npm run share-images: ${[...noPicture, ...noPage].join(', ')}`);
+
   // Search index: [shown title, URL, more words to match]. Pages match on their
   // description too, signs on their Swedish and English names.
   const searchIndex = routes
@@ -386,7 +403,7 @@ async function main() {
     await fs.writeFile(file, html);
   }
 
-  const sitemapCounts = await writeSitemaps(routes);
+  const sitemapCounts = await writeSitemaps(routes, shareImages);
   await fs.writeFile(
     path.join(dist, '.build-report.json'),
     JSON.stringify({ routes: routes.map((r) => ({ url: r.url, kind: r.kind, noindex: !!r.noindex, words: r.words })), assets: assets.sizes })

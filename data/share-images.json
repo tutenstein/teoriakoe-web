@@ -1,0 +1,1130 @@
+{
+ "/liikennemerkit/a1-1-mutka/": {
+  "file": "liikennemerkki-a1-1-mutka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a1-2-mutka/": {
+  "file": "liikennemerkki-a1-2-mutka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a2-1-mutkia/": {
+  "file": "liikennemerkki-a2-1-mutkia.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a2-2-mutkia/": {
+  "file": "liikennemerkki-a2-2-mutkia.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a3-1-jyrkka-maki/": {
+  "file": "liikennemerkki-a3-1-jyrkka-maki.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a3-2-jyrkka-maki/": {
+  "file": "liikennemerkki-a3-2-jyrkka-maki.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a4-kapeneva-tie/": {
+  "file": "liikennemerkki-a4-kapeneva-tie.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a5-kaksisuuntainen-liikenne/": {
+  "file": "liikennemerkki-a5-kaksisuuntainen-liikenne.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a6-avattava-silta/": {
+  "file": "liikennemerkki-a6-avattava-silta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a7-lautta-laituri-tai-ranta/": {
+  "file": "liikennemerkki-a7-lautta-laituri-tai-ranta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a8-liikenneruuhka/": {
+  "file": "liikennemerkki-a8-liikenneruuhka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a9-epatasainen-tie/": {
+  "file": "liikennemerkki-a9-epatasainen-tie.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a10-toyssyja/": {
+  "file": "liikennemerkki-a10-toyssyja.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a11-tietyo/": {
+  "file": "liikennemerkki-a11-tietyo.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a12-irtokivia/": {
+  "file": "liikennemerkki-a12-irtokivia.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a13-liukas-ajorata/": {
+  "file": "liikennemerkki-a13-liukas-ajorata.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a14-vaarallinen-tienreuna/": {
+  "file": "liikennemerkki-a14-vaarallinen-tienreuna.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a15-suojatien-ennakkovaroitus/": {
+  "file": "liikennemerkki-a15-suojatien-ennakkovaroitus.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a16-jalankulkijoita/": {
+  "file": "liikennemerkki-a16-jalankulkijoita.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a17-lapsia/": {
+  "file": "liikennemerkki-a17-lapsia.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a18-pyorailijoita/": {
+  "file": "liikennemerkki-a18-pyorailijoita.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a19-hiihtolatu/": {
+  "file": "liikennemerkki-a19-hiihtolatu.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a20-1-hirvi/": {
+  "file": "liikennemerkki-a20-1-hirvi.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a20-2-poro/": {
+  "file": "liikennemerkki-a20-2-poro.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a20-3-kauriselain/": {
+  "file": "liikennemerkki-a20-3-kauriselain.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a21-tienristeys/": {
+  "file": "liikennemerkki-a21-tienristeys.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a22-1-sivutien-risteys/": {
+  "file": "liikennemerkki-a22-1-sivutien-risteys.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a22-2-sivutien-risteys/": {
+  "file": "liikennemerkki-a22-2-sivutien-risteys.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a22-3-sivutien-risteys/": {
+  "file": "liikennemerkki-a22-3-sivutien-risteys.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a22-4-sivutien-risteys/": {
+  "file": "liikennemerkki-a22-4-sivutien-risteys.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a23-liikennevalot/": {
+  "file": "liikennemerkki-a23-liikennevalot.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a24-liikenneympyra/": {
+  "file": "liikennemerkki-a24-liikenneympyra.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a25-raitiovaunu/": {
+  "file": "liikennemerkki-a25-raitiovaunu.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a26-rautatien-tasoristeys-ilman-puomeja/": {
+  "file": "liikennemerkki-a26-rautatien-tasoristeys-ilman-puomeja.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a27-rautatien-tasoristeys-jossa-on-puomit/": {
+  "file": "liikennemerkki-a27-rautatien-tasoristeys-jossa-on-puomit.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a28-1-rautatien-tasoristeyksen-lahestymismerkit/": {
+  "file": "liikennemerkki-a28-1-rautatien-tasoristeyksen-lahestymismerkit.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a28-2-rautatien-tasoristeyksen-lahestymismerkki/": {
+  "file": "liikennemerkki-a28-2-rautatien-tasoristeyksen-lahestymismerkki.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a28-3-rautatien-tasoristeyksen-lahestymismerkki/": {
+  "file": "liikennemerkki-a28-3-rautatien-tasoristeyksen-lahestymismerkki.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a29-1-tasoristeys/": {
+  "file": "liikennemerkki-a29-1-tasoristeys.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a29-2-tasoristeys/": {
+  "file": "liikennemerkki-a29-2-tasoristeys.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a30-putoavia-kivia/": {
+  "file": "liikennemerkki-a30-putoavia-kivia.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a31-matalalla-lentavia-lentokoneita/": {
+  "file": "liikennemerkki-a31-matalalla-lentavia-lentokoneita.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a32-sivutuuli/": {
+  "file": "liikennemerkki-a32-sivutuuli.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/a33-muu-vaara/": {
+  "file": "liikennemerkki-a33-muu-vaara.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/b1-etuajo-oikeutettu-tie/": {
+  "file": "liikennemerkki-b1-etuajo-oikeutettu-tie.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/b2-etuajo-oikeuden-paattyminen/": {
+  "file": "liikennemerkki-b2-etuajo-oikeuden-paattyminen.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/b3-etuajo-oikeus-kohdattaessa/": {
+  "file": "liikennemerkki-b3-etuajo-oikeus-kohdattaessa.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/b4-vaistamisvelvollisuus-kohdattaessa/": {
+  "file": "liikennemerkki-b4-vaistamisvelvollisuus-kohdattaessa.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/b5-vaistamisvelvollisuus-risteyksessa/": {
+  "file": "liikennemerkki-b5-vaistamisvelvollisuus-risteyksessa.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/b6-pakollinen-pysayttaminen/": {
+  "file": "liikennemerkki-b6-pakollinen-pysayttaminen.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/b7-vaistamisvelvollisuus-pyorailijan/": {
+  "file": "liikennemerkki-b7-vaistamisvelvollisuus-pyorailijan.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c1-ajoneuvolla-ajo-kielletty/": {
+  "file": "liikennemerkki-c1-ajoneuvolla-ajo-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c2-moottorikayttoisella-ajoneuvolla-ajo-kielletty/": {
+  "file": "liikennemerkki-c2-moottorikayttoisella-ajoneuvolla-ajo-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c3-kuorma-ja-pakettiautolla-ajo-kielletty/": {
+  "file": "liikennemerkki-c3-kuorma-ja-pakettiautolla-ajo-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c4-ajoneuvoyhdistelmalla-ajo-kielletty/": {
+  "file": "liikennemerkki-c4-ajoneuvoyhdistelmalla-ajo-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c5-traktorilla-ajo-kielletty/": {
+  "file": "liikennemerkki-c5-traktorilla-ajo-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c6-moottoripyoralla-ajo-kielletty/": {
+  "file": "liikennemerkki-c6-moottoripyoralla-ajo-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c7-moottorikelkalla-ajo-kielletty/": {
+  "file": "liikennemerkki-c7-moottorikelkalla-ajo-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c8-vaarallisten-aineiden-kuljetus-kielletty/": {
+  "file": "liikennemerkki-c8-vaarallisten-aineiden-kuljetus-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c9-linja-autolla-ajo-kielletty/": {
+  "file": "liikennemerkki-c9-linja-autolla-ajo-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c10-mopolla-ajo-kielletty/": {
+  "file": "liikennemerkki-c10-mopolla-ajo-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c11-polkupyoralla-ajo-kielletty/": {
+  "file": "liikennemerkki-c11-polkupyoralla-ajo-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c12-polkupyoralla-ja-mopolla-ajo-kielletty/": {
+  "file": "liikennemerkki-c12-polkupyoralla-ja-mopolla-ajo-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c13-jalankulku-kielletty/": {
+  "file": "liikennemerkki-c13-jalankulku-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c14-jalankulku-ja-polkupyoralla-ajo-kielletty/": {
+  "file": "liikennemerkki-c14-jalankulku-ja-polkupyoralla-ajo-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c15-jalankulku-ja-polkupyoralla-ja-mopolla-ajo/": {
+  "file": "liikennemerkki-c15-jalankulku-ja-polkupyoralla-ja-mopolla-ajo.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c16-ratsastus-kielletty/": {
+  "file": "liikennemerkki-c16-ratsastus-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c17-kielletty-ajosuunta/": {
+  "file": "liikennemerkki-c17-kielletty-ajosuunta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c18-vasemmalle-kaantyminen-kielletty/": {
+  "file": "liikennemerkki-c18-vasemmalle-kaantyminen-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c19-oikealle-kaantyminen-kielletty/": {
+  "file": "liikennemerkki-c19-oikealle-kaantyminen-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c20-u-kaannos-kielletty/": {
+  "file": "liikennemerkki-c20-u-kaannos-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c21-ajoneuvon-suurin-sallittu-leveys/": {
+  "file": "liikennemerkki-c21-ajoneuvon-suurin-sallittu-leveys.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c22-ajoneuvon-suurin-sallittu-korkeus/": {
+  "file": "liikennemerkki-c22-ajoneuvon-suurin-sallittu-korkeus.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c23-ajoneuvon-tai-ajoneuvoyhdistelman-suurin/": {
+  "file": "liikennemerkki-c23-ajoneuvon-tai-ajoneuvoyhdistelman-suurin.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c24-ajoneuvon-suurin-sallittu-massa/": {
+  "file": "liikennemerkki-c24-ajoneuvon-suurin-sallittu-massa.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c25-ajoneuvoyhdistelman-suurin-sallittu-massa/": {
+  "file": "liikennemerkki-c25-ajoneuvoyhdistelman-suurin-sallittu-massa.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c26-ajoneuvon-suurin-sallittu-akselille-kohdistuva/": {
+  "file": "liikennemerkki-c26-ajoneuvon-suurin-sallittu-akselille-kohdistuva.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c27-ajoneuvon-suurin-sallittu-telille-kohdistuva/": {
+  "file": "liikennemerkki-c27-ajoneuvon-suurin-sallittu-telille-kohdistuva.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c28-ohituskielto/": {
+  "file": "liikennemerkki-c28-ohituskielto.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c29-ohituskielto-paattyy/": {
+  "file": "liikennemerkki-c29-ohituskielto-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c30-ohituskielto-kuorma-autolla/": {
+  "file": "liikennemerkki-c30-ohituskielto-kuorma-autolla.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c31-ohituskielto-kuorma-autolla-paattyy/": {
+  "file": "liikennemerkki-c31-ohituskielto-kuorma-autolla-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c32-nopeusrajoitus/": {
+  "file": "liikennemerkki-c32-nopeusrajoitus.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c33-nopeusrajoitus-paattyy/": {
+  "file": "liikennemerkki-c33-nopeusrajoitus-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c34-nopeusrajoitusalue/": {
+  "file": "liikennemerkki-c34-nopeusrajoitusalue.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c35-nopeusrajoitusalue-paattyy/": {
+  "file": "liikennemerkki-c35-nopeusrajoitusalue-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c36-ajokaistakohtainen-kielto-rajoitus-tai-maarays/": {
+  "file": "liikennemerkki-c36-ajokaistakohtainen-kielto-rajoitus-tai-maarays.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c37-pysayttaminen-kielletty/": {
+  "file": "liikennemerkki-c37-pysayttaminen-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c38-pysakointi-kielletty/": {
+  "file": "liikennemerkki-c38-pysakointi-kielletty.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c39-pysakointikieltoalue/": {
+  "file": "liikennemerkki-c39-pysakointikieltoalue.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c40-pysakointikieltoalue-paattyy/": {
+  "file": "liikennemerkki-c40-pysakointikieltoalue-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c41-taksiasema-alue/": {
+  "file": "liikennemerkki-c41-taksiasema-alue.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c42-taksin-pysayttamispaikka/": {
+  "file": "liikennemerkki-c42-taksin-pysayttamispaikka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c43-kuormauspaikka/": {
+  "file": "liikennemerkki-c43-kuormauspaikka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c44-1-vuoropysakointi/": {
+  "file": "liikennemerkki-c44-1-vuoropysakointi.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c44-2-vuoropysakointi/": {
+  "file": "liikennemerkki-c44-2-vuoropysakointi.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c45-pakollinen-pysayttaminen-tullitarkastusta-varten/": {
+  "file": "liikennemerkki-c45-pakollinen-pysayttaminen-tullitarkastusta-varten.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c46-pakollinen-pysayttaminen-tarkastusta-varten/": {
+  "file": "liikennemerkki-c46-pakollinen-pysayttaminen-tarkastusta-varten.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c47-moottorikayttoisten-ajoneuvojen/": {
+  "file": "liikennemerkki-c47-moottorikayttoisten-ajoneuvojen.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/c48-nastarenkailla-varustetulla/": {
+  "file": "liikennemerkki-c48-nastarenkailla-varustetulla.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d1-1-pakollinen-ajosuunta/": {
+  "file": "liikennemerkki-d1-1-pakollinen-ajosuunta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d1-2-pakollinen-ajosuunta/": {
+  "file": "liikennemerkki-d1-2-pakollinen-ajosuunta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d1-3-pakollinen-ajosuunta/": {
+  "file": "liikennemerkki-d1-3-pakollinen-ajosuunta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d1-4-pakollinen-ajosuunta/": {
+  "file": "liikennemerkki-d1-4-pakollinen-ajosuunta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d1-5-pakollinen-ajosuunta/": {
+  "file": "liikennemerkki-d1-5-pakollinen-ajosuunta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d1-6-pakollinen-ajosuunta/": {
+  "file": "liikennemerkki-d1-6-pakollinen-ajosuunta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d1-7-pakollinen-ajosuunta/": {
+  "file": "liikennemerkki-d1-7-pakollinen-ajosuunta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d1-8-pakollinen-ajosuunta/": {
+  "file": "liikennemerkki-d1-8-pakollinen-ajosuunta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d1-9-pakollinen-ajosuunta/": {
+  "file": "liikennemerkki-d1-9-pakollinen-ajosuunta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d2-pakollinen-kiertosuunta/": {
+  "file": "liikennemerkki-d2-pakollinen-kiertosuunta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d3-1-liikenteenjakaja/": {
+  "file": "liikennemerkki-d3-1-liikenteenjakaja.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d3-2-liikenteenjakaja/": {
+  "file": "liikennemerkki-d3-2-liikenteenjakaja.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d3-3-liikenteenjakaja/": {
+  "file": "liikennemerkki-d3-3-liikenteenjakaja.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d4-jalkakaytava/": {
+  "file": "liikennemerkki-d4-jalkakaytava.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d5-pyoratie/": {
+  "file": "liikennemerkki-d5-pyoratie.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d6-yhdistetty-pyoratie-ja-jalkakaytava/": {
+  "file": "liikennemerkki-d6-yhdistetty-pyoratie-ja-jalkakaytava.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d7-1-pyoratie-ja-jalkakaytava-rinnakkain/": {
+  "file": "liikennemerkki-d7-1-pyoratie-ja-jalkakaytava-rinnakkain.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d7-2-pyoratie-ja-jalkakaytava-rinnakkain/": {
+  "file": "liikennemerkki-d7-2-pyoratie-ja-jalkakaytava-rinnakkain.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d8-moottorikelkkailureitti/": {
+  "file": "liikennemerkki-d8-moottorikelkkailureitti.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d9-ratsastustie/": {
+  "file": "liikennemerkki-d9-ratsastustie.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d10-vahimmaisnopeus/": {
+  "file": "liikennemerkki-d10-vahimmaisnopeus.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/d11-vahimmaisnopeus-paattyy/": {
+  "file": "liikennemerkki-d11-vahimmaisnopeus-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e1-suojatie/": {
+  "file": "liikennemerkki-e1-suojatie.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e2-pysakointipaikka/": {
+  "file": "liikennemerkki-e2-pysakointipaikka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e3-1-liityntapysakointipaikka/": {
+  "file": "liikennemerkki-e3-1-liityntapysakointipaikka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e3-2-liityntapysakointipaikka/": {
+  "file": "liikennemerkki-e3-2-liityntapysakointipaikka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e3-3-liityntapysakointipaikka/": {
+  "file": "liikennemerkki-e3-3-liityntapysakointipaikka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e3-4-liityntapysakointipaikka/": {
+  "file": "liikennemerkki-e3-4-liityntapysakointipaikka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e3-5-liityntapysakointipaikka/": {
+  "file": "liikennemerkki-e3-5-liityntapysakointipaikka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e4-1-ajoneuvojen-sijoitus-pysakointipaikalla/": {
+  "file": "liikennemerkki-e4-1-ajoneuvojen-sijoitus-pysakointipaikalla.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e4-2-ajoneuvojen-sijoitus-pysakointipaikalla/": {
+  "file": "liikennemerkki-e4-2-ajoneuvojen-sijoitus-pysakointipaikalla.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e4-3-ajoneuvojen-sijoitus-pysakointipaikalla/": {
+  "file": "liikennemerkki-e4-3-ajoneuvojen-sijoitus-pysakointipaikalla.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e5-kohtaamispaikka/": {
+  "file": "liikennemerkki-e5-kohtaamispaikka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e6-linja-autopysakki/": {
+  "file": "liikennemerkki-e6-linja-autopysakki.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e7-raitiovaunupysakki/": {
+  "file": "liikennemerkki-e7-raitiovaunupysakki.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e8-taksiasema/": {
+  "file": "liikennemerkki-e8-taksiasema.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e9-1-linja-autokaista/": {
+  "file": "liikennemerkki-e9-1-linja-autokaista.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e9-2-linja-autokaista/": {
+  "file": "liikennemerkki-e9-2-linja-autokaista.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e10-1-linja-autokaista-paattyy/": {
+  "file": "liikennemerkki-e10-1-linja-autokaista-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e10-2-linja-autokaista-paattyy/": {
+  "file": "liikennemerkki-e10-2-linja-autokaista-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e11-1-raitiovaunukaista/": {
+  "file": "liikennemerkki-e11-1-raitiovaunukaista.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e11-2-raitiovaunukaista/": {
+  "file": "liikennemerkki-e11-2-raitiovaunukaista.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e12-1-raitiovaunukaista-paattyy/": {
+  "file": "liikennemerkki-e12-1-raitiovaunukaista-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e12-2-raitiovaunukaista-paattyy/": {
+  "file": "liikennemerkki-e12-2-raitiovaunukaista-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e13-1-pyorakaista/": {
+  "file": "liikennemerkki-e13-1-pyorakaista.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e13-2-pyorakaista/": {
+  "file": "liikennemerkki-e13-2-pyorakaista.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e14-1-yksisuuntainen-tie/": {
+  "file": "liikennemerkki-e14-1-yksisuuntainen-tie.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e14-2-yksisuuntainen-tie/": {
+  "file": "liikennemerkki-e14-2-yksisuuntainen-tie.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e15-moottoritie/": {
+  "file": "liikennemerkki-e15-moottoritie.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e16-moottoritie-paattyy/": {
+  "file": "liikennemerkki-e16-moottoritie-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e17-moottoriliikennetie/": {
+  "file": "liikennemerkki-e17-moottoriliikennetie.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e18-moottoriliikennetie-paattyy/": {
+  "file": "liikennemerkki-e18-moottoriliikennetie-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e19-tunneli/": {
+  "file": "liikennemerkki-e19-tunneli.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e20-tunneli-paattyy/": {
+  "file": "liikennemerkki-e20-tunneli-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e21-hatapysayttamispaikka/": {
+  "file": "liikennemerkki-e21-hatapysayttamispaikka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e22-taajama/": {
+  "file": "liikennemerkki-e22-taajama.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e23-taajama-paattyy/": {
+  "file": "liikennemerkki-e23-taajama-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e24-pihakatu/": {
+  "file": "liikennemerkki-e24-pihakatu.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e25-pihakatu-paattyy/": {
+  "file": "liikennemerkki-e25-pihakatu-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e26-kavelykatu/": {
+  "file": "liikennemerkki-e26-kavelykatu.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e27-kavelykatu-paattyy/": {
+  "file": "liikennemerkki-e27-kavelykatu-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e28-pyorakatu/": {
+  "file": "liikennemerkki-e28-pyorakatu.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e29-pyorakatu-paattyy/": {
+  "file": "liikennemerkki-e29-pyorakatu-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/e30-ajokaistojen-yhdistyminen/": {
+  "file": "liikennemerkki-e30-ajokaistojen-yhdistyminen.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/varoitusmerkit/": {
+  "file": "liikennemerkit-varoitusmerkit.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/etuajo-oikeus-ja-vaistamismerkit/": {
+  "file": "liikennemerkit-etuajo-oikeus-ja-vaistamismerkit.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/kielto-ja-rajoitusmerkit/": {
+  "file": "liikennemerkit-kielto-ja-rajoitusmerkit.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/maaraysmerkit/": {
+  "file": "liikennemerkit-maaraysmerkit.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/saantomerkit/": {
+  "file": "liikennemerkit-saantomerkit.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/opastusmerkit/": {
+  "file": "liikennemerkit-opastusmerkit.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/palvelukohteiden-opastusmerkit/": {
+  "file": "liikennemerkit-palvelukohteiden-opastusmerkit.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/lisakilvet/": {
+  "file": "liikennemerkit-lisakilvet.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/muut-liikenteenohjausmerkit/": {
+  "file": "liikennemerkit-muut-liikenteenohjausmerkit.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkit/": {
+  "file": "suomen-liikennemerkit.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennemerkkitesti/": {
+  "file": "suomen-liikennemerkit.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennesaannot/": {
+  "file": "suomen-liikennemerkit.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/sv/vagmarken/": {
+  "file": "suomen-liikennemerkit.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/en/finnish-road-signs/": {
+  "file": "suomen-liikennemerkit.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennesaannot/liikennevalot-ja-liikenteenohjaus/": {
+  "file": "liikennemerkit-liikennevalot-ja-liikenteenohjaus.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennesaannot/liikenteen-perussaannot/": {
+  "file": "liikennemerkit-liikenteen-perussaannot.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennesaannot/moottoritie-ja-moottoriliikennetie/": {
+  "file": "liikennemerkit-moottoritie-ja-moottoriliikennetie.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennesaannot/nopeusrajoitukset/": {
+  "file": "liikennemerkit-nopeusrajoitukset.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennesaannot/ohittaminen-ja-kaistan-kaytto/": {
+  "file": "liikennemerkit-ohittaminen-ja-kaistan-kaytto.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennesaannot/onnettomuudet-ja-ensiapu/": {
+  "file": "liikennemerkit-onnettomuudet-ja-ensiapu.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennesaannot/pihakatu-pyorakatu-ja-kavelykatu/": {
+  "file": "liikennemerkit-pihakatu-pyorakatu-ja-kavelykatu.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennesaannot/pysayttaminen-ja-pysakointi/": {
+  "file": "liikennemerkit-pysayttaminen-ja-pysakointi.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennesaannot/talviajo/": {
+  "file": "liikennemerkit-talviajo.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ },
+ "/liikennesaannot/vaistamissaannot-ja-risteykset/": {
+  "file": "liikennemerkit-vaistamissaannot-ja-risteykset.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2026-12-31"
+ }
+}

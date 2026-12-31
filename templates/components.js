@@ -114,9 +114,13 @@ export function breadcrumbLd(ctx, items) {
   };
 }
 
-export function signImage(sign, { lazy = true, priority = false, alt } = {}) {
+// Browsers draw the small SVG in `srcset`. `src` is for search engines: a PNG
+// whose file name says which sign it is (sign.picture, `npm run share-images`).
+// `svgOnly` leaves it out where the alt text must not tell the sign.
+export function signImage(sign, { lazy = true, priority = false, alt, svgOnly = false } = {}) {
   const img = sign.img;
-  return `<img src="${img.src}" width="${img.width}" height="${img.height}" alt="${esc(alt ?? sign.nameFi)}"${lazy ? ' loading="lazy"' : ''}${priority ? ' fetchpriority="high"' : ''} decoding="async">`;
+  const src = sign.picture && !svgOnly ? `src="${sign.picture.src}" srcset="${img.src}"` : `src="${img.src}"`;
+  return `<img ${src} width="${img.width}" height="${img.height}" alt="${esc(alt ?? sign.nameFi)}"${lazy ? ' loading="lazy"' : ''}${priority ? ' fetchpriority="high"' : ''} decoding="async">`;
 }
 
 export function signCard(sign, { desc = false, lazy = true } = {}) {
@@ -195,9 +199,11 @@ export function screenUrls(ctx) {
   return ctx.urls.screens[ui(ctx.lang).lang] || ctx.urls.screens.fi;
 }
 
-// Share image in the page language (static/img/og-*.jpg), Finnish as fallback.
-export function ogImage(ctx) {
-  return ctx.urls.ogs[ui(ctx.lang).lang] || ctx.urls.og;
+// The page's picture for search engines and shared links: its own signs
+// (data/share-images.json), or else the app banner in the page language
+// (static/img/og-*.jpg), Finnish as fallback.
+export function ogImage(ctx, url) {
+  return ctx.shareImages.get(url)?.src || ctx.urls.ogs[ui(ctx.lang).lang] || ctx.urls.og;
 }
 
 export function screenshots(ctx) {
