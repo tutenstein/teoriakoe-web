@@ -1,9 +1,9 @@
 ---
-title: 'Tiemerkinnät: keskiviiva, sulkuviiva ja muut merkinnät'
-description: Mitä keskiviiva, sulkuviiva, varoitusviiva, pysäytysviiva ja keltaiset merkinnät tarkoittavat ja milloin viivan yli saa ajaa tieliikennelain mukaan.
-h1: Tiemerkinnät
+title: Tiemerkinnät ja niiden merkitys – kaistaviivat ja sulkuviiva
+description: Mitä keskiviiva, ajokaistaviiva, sulkuviiva, varoitusviiva ja keltaiset tiemerkinnät tarkoittavat? Katso, minkä kaistaviivan yli saa ajaa ja minkä ei.
+h1: Tiemerkinnät ja niiden merkitys
 crumb: Tiemerkinnät
-lead: Tiemerkinnät ohjaavat liikennettä yksin tai yhdessä liikennemerkkien kanssa. Laki jakaa ne pituussuuntaisiin, poikkisuuntaisiin ja muihin merkintöihin, ja tärkeimmät niistä kertovat, milloin viivan yli saa ajaa.
+lead: Tiemerkinnät ohjaavat liikennettä yksin tai yhdessä liikennemerkkien kanssa. Tärkeimpiä ovat kaistaviivat eli keskiviiva, ajokaistaviiva, varoitusviiva ja sulkuviiva, sillä niistä näet, milloin viivan yli saa ajaa.
 keyPoints:
   - Sulkuviivaa ei saa ylittää eikä ajaa sen päällä, kun se on tarkoitettu sinun ajosuunnallesi (liite 4.1).
   - Varoitusviivassa viivat ovat välejä pidempiä, ja se kertoo edessä alkavasta sulkuviivasta (liite 4.1).
@@ -12,12 +12,23 @@ keyPoints:
 topic: markings
 campaign: saannot-tiemerkinnat
 published: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-31
 ctaTitle: Kertaa tiemerkinnät
 ctaText: Teoriakoe FI -sovelluksen teoriaosiossa on aihe Tiemerkinnät, ja Pelaa ja opi -kaupungissa ratkaiset myös tilanteita, joissa keskiviiva tai pysäytysviiva vaikuttaa ratkaisuun. Lataaminen on ilmaista.
 sources:
-  - 'Tieliikennelaki 729/2018, 2 §, 8 §, 35 §, 37 §, 84–87 §, 195 § ja liitteet 4.1–4.3 (Finlex, tarkistettu 14.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Tieliikennelaki 729/2018, 2 §, 8 §, 35 §, 37 §, 84–87 §, 195 § ja liitteet 4.1–4.3 (Finlex, tarkistettu 31.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
 ---
+
+## Kaistaviivat ja niiden ylittäminen
+
+| Kaistaviiva | Saako yli ajaa? |
+|---|---|
+| **Keskiviiva (K1):** katkoviiva vastakkaisten ajosuuntien välissä, välit viivoja pidempiä | Saa, kun se on turvallista |
+| **Ajokaistaviiva (K2):** samanlainen katkoviiva ajokaistojen välissä | Saa, kun kaistaa voi vaihtaa turvallisesti |
+| **Varoitusviiva (K4):** katkoviiva, jossa viivat ovat välejä pidempiä | Kieltoa ei ole, mutta sulkuviiva alkaa pian |
+| **Sulkuviiva (K3):** yhtenäinen viiva | Ei saa, jos se on tarkoitettu sinun ajosuunnallesi |
+
+Kaikki neljä ovat valkoisia. Jos kaistaviiva on keltainen, kyse on tilapäisestä liikennejärjestelystä, ja keltainen viiva menee valkoisen edelle (85 §).
 
 ## Mikä tiemerkintä on
 

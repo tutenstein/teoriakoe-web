@@ -195,7 +195,7 @@ export function pageRoute(page, ctx) {
   const redirect = data.storeRedirect === true
     ? `<div hidden data-store-redirect data-ios="${esc(appStoreUrl(ctx, url))}" data-android="${esc(playUrl(ctx, url))}"></div>`
     : '';
-  const ogImage = ogImageFor(ctx);
+  const ogImage = ogImageFor(ctx, url);
   const rules = isArticle && data.topic ? rulesParts(page, ctx, T) : null;
   const points = isArticle ? keyPoints(data.keyPoints, T) : '';
   const test = rendered.minitest ? minitestSection(rendered.minitest, T) : '';

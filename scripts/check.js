@@ -61,6 +61,7 @@ function uniqueText(html) {
       .replace(/<aside[^>]*data-shared[^>]*>[\s\S]*?<\/aside>/g, ' ')
       .replace(/<div[^>]*data-shared[^>]*>[\s\S]*?<\/div>/g, ' ')
       .replace(/<p[^>]*data-shared[^>]*>[\s\S]*?<\/p>/g, ' ')
+      .replace(/<ul[^>]*data-shared[^>]*>[\s\S]*?<\/ul>/g, ' ')
       .replace(/<table class="compare"[\s\S]*?<\/table>/g, ' ')
       .replace(/<nav[\s\S]*?<\/nav>/g, ' ')
       .replace(/<h[1-6][^>]*>[\s\S]*?<\/h[1-6]>/g, ' ')
@@ -74,8 +75,12 @@ async function main() {
   for (const file of files) pages.set(urlOf(file), { file, html: await fs.readFile(file, 'utf8') });
   const report = JSON.parse(await fs.readFile(path.join(dist, '.build-report.json'), 'utf8'));
   const sitemapUrls = new Set();
+  // Files that must exist: from the image sitemaps here, from the pages below.
+  const assetRefs = new Set();
   for (const xml of await walk(dist, (n) => /^sitemap-.*\.xml$/.test(n))) {
-    for (const m of (await fs.readFile(xml, 'utf8')).matchAll(/<loc>([^<]+)<\/loc>/g)) sitemapUrls.add(m[1].replace(config.origin, ''));
+    const text = await fs.readFile(xml, 'utf8');
+    for (const m of text.matchAll(/<loc>([^<]+)<\/loc>/g)) sitemapUrls.add(m[1].replace(config.origin, ''));
+    for (const m of text.matchAll(/<image:loc>([^<]+)<\/image:loc>/g)) assetRefs.add(m[1].replace(config.origin, ''));
   }
 
   const ids = new Map();
@@ -183,13 +188,20 @@ async function main() {
     }
   }
 
-  // Asset URLs referenced from HTML must exist.
-  const assetRefs = new Set();
-  for (const { html } of pages.values()) for (const m of html.matchAll(/(?:src|href|srcset)="([^"]+)"/g)) {
-    for (const part of m[1].split(',')) {
-      const ref = part.trim().split(' ')[0];
-      if (ref.startsWith('/assets/') || ref.startsWith('/kuvat/')) assetRefs.add(ref);
+  // Asset URLs referenced from HTML must exist. A share image must also have the
+  // size that the page states for it.
+  const shareImages = new Map();
+  for (const [url, { html }] of pages) {
+    for (const m of html.matchAll(/(?:src|href|srcset)="([^"]+)"/g)) {
+      for (const part of m[1].split(',')) {
+        const ref = part.trim().split(' ')[0];
+        if (ref.startsWith('/assets/') || ref.startsWith('/kuvat/')) assetRefs.add(ref);
+      }
     }
+    const og = (name) => html.match(new RegExp(`<meta property="og:image${name}" content="([^"]+)"`))?.[1] || '';
+    const image = og('').replace(config.origin, '');
+    assetRefs.add(image);
+    if (image.endsWith('.png')) shareImages.set(`${image} ${og(':width')}x${og(':height')}`, url);
   }
   for (const ref of assetRefs) {
     try {
@@ -197,6 +209,23 @@ async function main() {
     } catch {
       err('assets', `missing file ${ref}`);
     }
+  }
+  for (const [key, url] of shareImages) {
+    const [ref, stated] = key.split(' ');
+    const png = await fs.readFile(path.join(dist, ref)).catch(() => null);
+    const size = png && `${png.readUInt32BE(16)}x${png.readUInt32BE(20)}`;
+    if (size && size !== stated) err(url, `og:image ${ref} is ${size}, the page says ${stated}`);
+  }
+
+  // A page from an earlier release asks for CSS and script files whose hash has
+  // changed since: firebase.json must send those to the copy without a hash.
+  const { rewrites } = JSON.parse(await fs.readFile(path.join(root, 'firebase.json'), 'utf8')).hosting;
+  for (const file of Object.keys(report.assets)) {
+    const [, name, ext] = file.match(/^(.+)\.[0-9a-f]{10}\.(css|js|json)$/) || [];
+    if (!name) continue;
+    const copy = `/assets/${name}.${ext}`;
+    if (!rewrites.some((r) => r.source === `/assets/${name}.*.${ext}` && r.destination === copy)) err('firebase.json', `no rewrite for older versions of ${copy}`);
+    await fs.access(path.join(dist, copy)).catch(() => err('assets', `missing file ${copy}`));
   }
 
   // Banned names anywhere in the sources or output, including file names.

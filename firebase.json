@@ -4,6 +4,18 @@
     "cleanUrls": true,
     "trailingSlash": true,
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      { "source": "/assets/site.*.css", "destination": "/assets/site.css" },
+      { "source": "/assets/site.*.js", "destination": "/assets/site.js" },
+      { "source": "/assets/search.*.js", "destination": "/assets/search.js" },
+      { "source": "/assets/quiz.*.js", "destination": "/assets/quiz.js" },
+      { "source": "/assets/sign-check.*.js", "destination": "/assets/sign-check.js" },
+      { "source": "/assets/calculator.*.js", "destination": "/assets/calculator.js" },
+      { "source": "/assets/minitest.*.js", "destination": "/assets/minitest.js" },
+      { "source": "/assets/finder.*.js", "destination": "/assets/finder.js" },
+      { "source": "/assets/search-index.*.json", "destination": "/assets/search-index.json" },
+      { "source": "/assets/quiz-data.*.json", "destination": "/assets/quiz-data.json" }
+    ],
     "headers": [
       {
         "source": "**",

@@ -47,12 +47,13 @@ changes to the site brief. The owner approved them as follows:
 ## Commands
 
 ```bash
-npm install          # marked + html-minifier-terser (+ sharp for sync)
+npm install          # marked + html-minifier-terser (+ sharp for sync and share-images)
 npm run build        # content/ + data/ + templates/ -> dist/
 npm run dev          # build, then serve dist/ at http://localhost:8080
 npm run check        # quality gate, see below
 npm run sync         # refresh data/ and static/ from the app repo
 npm run sync -- images   # refresh only icons, share images and screenshots (FI, SV and EN)
+npm run share-images # redraw the sign pictures for search and shared links, see below
 ```
 
 `npm run check` fails the build when it finds:
@@ -60,6 +61,9 @@ npm run sync -- images   # refresh only icons, share images and screenshots (FI,
 - a page without exactly one `h1`, a `title` over 60 characters, a missing description, canonical, hreflang or breadcrumb JSON-LD
 - invalid JSON-LD, images without `alt`/`width`/`height`, duplicate ids
 - broken internal links or anchors, external links without `rel="noopener"`
+- missing image files, also those named in the image sitemaps and in `og:image`, or an `og:image`
+  PNG whose size differs from the size the page states
+- a CSS, script or data file without a rewrite for its older names in `firebase.json`
 - indexed pages missing from the sitemaps, or `noindex` pages listed in them
 - an indexed sign page with fewer than 200 words, CSS over 30 KB
 - banned names anywhere in the repo or output, or mentions of AI tooling in page text
@@ -68,7 +72,8 @@ npm run sync -- images   # refresh only icons, share images and screenshots (FI,
   or hreflang links that point to a missing page or one in another language, lack the link
   back, leave out the page itself or send `x-default` anywhere but the Finnish version (or the
   page itself when it has no Finnish version)
-- two indexed pages sharing more than 30 % of their sentences (headings, CTA boxes and notices excluded)
+- two indexed pages sharing more than 30 % of their sentences (headings, CTA boxes, notices and the
+  explanations in the sign list excluded)
 
 ## Layout
 
@@ -83,7 +88,9 @@ content/
     merkit/<CODE>.md     long sign texts (e.g. C37.md); a sign without a file gets a noindex page
 data/                    copied from the app by `npm run sync` (signs, tips, theory topics only),
                          plus service-points-2027.json (from Traficom, by hand; see below)
-static/                  fonts (WOFF2 subsets), images, sign images, store badges
+                         and share-images.json (written by `npm run share-images`)
+static/                  fonts (WOFF2 subsets), images, sign images, store badges;
+                         share/ holds the pictures drawn by `npm run share-images`
 src/css, src/js          one stylesheet; small scripts loaded only where needed
 templates/               page templates (plain JS functions returning HTML)
 scripts/                 build, dev server, check, sync, font subsetting
@@ -96,6 +103,28 @@ The build minifies `src/css/site.css` and then gives every custom property a sho
 built file (`--border` becomes `--a`, and so on, the most used first; `scripts/lib/assets.js`).
 The source keeps the readable names, and the 30 KB limit applies to the built file. Set and read
 custom properties only in `site.css`: a script or template that used one by name would miss it.
+
+### Pictures for search engines and shared links
+
+Pages about road signs name a picture of their own signs in `og:image`, in the structured data
+(`primaryImageOfPage`, or `image` for articles) and in the image sitemap. All other pages use the
+app banner (`static/img/og-*.jpg`). `scripts/share-images.js` draws the pictures from
+`static/signs/` and lists them by page in `data/share-images.json`:
+
+- each sign with a text of its own: the sign alone, 1200 × 1200 px, in a file named after it
+  (`liikennemerkki-c28-ohituskielto.png`)
+- the sign lists, the sign test, `/liikennesaannot/`, the nine groups and the traffic rule articles
+  with `signs:`: up to eight signs, 1200 × 630 px
+
+They hold nothing but signs, because Google's
+[image guide](https://developers.google.com/search/docs/appearance/google-images) advises against
+generic pictures and pictures with text. The build copies them to `/kuvat/liikennemerkit/`.
+In the pages, `signImage()` puts the PNG in `src`, which search engines read, and the SVG in
+`srcset`, which browsers draw.
+
+Run `npm run share-images` after changing a sign image, adding a sign text or changing an article's
+`signs:`; the build stops when a sign page has no picture. A page's `lastmod` in the sitemap is the
+later of its `updated` and the day its picture changed.
 
 ## Writing content
 
@@ -432,17 +461,19 @@ scripts load only on the pages that use them.
 ### Driving test providers from 2027
 
 From Monday 4.1.2027 at 12, Traficom's road transport examination and licensing services are
-at new service points. Three providers run them: Ajovarma Oy, CityKuljettajat Oy and DEKRA
-Ajolupa, each with its own booking. Prices follow Traficom's customer price list at every
-service point. The amounts for 2027 are in the annex of the fee decree
-[1292/2026](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1292), which amends
-1337/2025 and is valid until 31.12.2027.
+at new service points. Three providers run them, each with its own booking. DEKRA Ajolupa has
+the theory tests and licence matters in six places. CityKuljettajat Oy has all services in the
+other 37 and the driving tests in four of the six. Ajovarma Oy has only the driving tests in
+Helsinki and Espoo, so it must not be named as a place to take the theory test. Prices follow
+Traficom's customer price list at every service point. The amounts for 2027 are in the annex of
+the fee decree [1292/2026](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1292), which
+amends 1337/2025 and is valid until 31.12.2027.
 
 `/teoriakoe/varaaminen/` lists the 43 places and the providers' bookings, and the finders on
 `/teoriakoe/` and `/ajokortti/ajokoe/` show them one place at a time. All read
 `data/service-points-2027.json`, copied from Traficom's
 [list of service points](https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat)
-and checked against it row by row on 30.12.2026. To update it, compare the page with the JSON,
+and checked against it row by row on 31.12.2026. To update it, compare the page with the JSON,
 change the rows that differ and set `checked` to the date of the check.
 
 `/ajokortti/ajokoe/` is about the driving test: the finder, what changes in 2027, booking, the
@@ -528,6 +559,12 @@ Taps on Safari's Smart App Banner (`apple-itunes-app` meta tag) carry no campaig
 
 `main` deploys to the live site; every pull request gets a Firebase preview channel (14 days)
 with its link posted on the PR. Both workflows build and run `npm run check` first.
+
+CSS, script and data files carry a hash in their names, and a release holds only its own files. A
+browser that still has a page from an earlier release (a restored tab, for example) would find no
+stylesheet. The build therefore also writes each file without the hash (`/assets/site.css`), and the
+`rewrites` in `firebase.json` answer requests for older names with it. Add a rewrite when a new
+script or data file is added.
 
 ### One-time setup (owner, in web consoles)
 

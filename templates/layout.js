@@ -177,8 +177,10 @@ export function layout(route, ctx) {
 
   const graph = [organization(ctx), ...(route.jsonld || [])];
   if (route.breadcrumbs?.length > 1) graph.push(breadcrumbLd(ctx, route.breadcrumbs));
-  const ogImage = config.origin + (route.ogImage || urls.og);
-  const robots = route.noindex ? '<meta name="robots" content="noindex,follow">' : '';
+  // The page's own picture (data/share-images.json) or the app banner.
+  const image = ctx.shareImages.get(route.url) || { src: route.ogImage || urls.og, width: 1200, height: 630 };
+  // Lets search results show the page's picture large, not only in the default size.
+  const robots = `<meta name="robots" content="${route.noindex ? 'noindex,follow' : 'max-image-preview:large'}">`;
   // hreflang only between real translations; x-default is the Finnish page.
   const alternates = route.noindex
     ? ''
@@ -222,10 +224,10 @@ ${robots}${alternates}
 <meta property="og:title" content="${esc(route.ogTitle || route.title)}">
 <meta property="og:description" content="${esc(route.description)}">
 <meta property="og:url" content="${canonical}">
-<meta property="og:image" content="${ogImage}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="${config.origin + image.src}">
+<meta property="og:image:width" content="${image.width}">
+<meta property="og:image:height" content="${image.height}">
+<meta name="twitter:card" content="${image.width > image.height ? 'summary_large_image' : 'summary'}">
 ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 ${scripts}
 </head>

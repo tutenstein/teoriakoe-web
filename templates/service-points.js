@@ -18,21 +18,36 @@ const SERVICES = {
 };
 
 const PROVIDER_TEXT = {
-  fi: { book: 'Ajanvaraus verkossa', phone: 'Puhelin', label: 'Palveluntuottajien ajanvaraus' },
-  sv: { book: 'Boka tid på nätet', phone: 'Telefon', label: 'Tidsbokning hos tjänsteleverantörerna' },
-  en: { book: 'Book online', phone: 'Phone', label: 'Booking with the service providers' }
+  fi: {
+    book: 'Ajanvaraus verkossa', phone: 'Puhelin', label: 'Palveluntuottajien ajanvaraus',
+    all: 'Teoriakokeet, ajokokeet ja lupa-asiat', theory: 'Teoriakokeet ja lupa-asiat', driving: 'Ajokokeet'
+  },
+  sv: {
+    book: 'Boka tid på nätet', phone: 'Telefon', label: 'Tidsbokning hos tjänsteleverantörerna',
+    all: 'Teoriprov, körprov och tillståndsärenden', theory: 'Teoriprov och tillståndsärenden', driving: 'Körprov'
+  },
+  en: {
+    book: 'Book online', phone: 'Phone', label: 'Booking with the service providers',
+    all: 'Theory tests, driving tests and licence matters', theory: 'Theory tests and licence matters', driving: 'Driving tests'
+  }
 };
 
 const allPlaces = (data) => data.regions.flatMap((r) => r.places);
 
+// Each provider with what it runs. Those with theory tests come first: the list
+// is on the theory test pages, and not every provider has theory tests.
 // `drivingOnly` leaves out the providers that run no driving tests.
 export function providerTable(data, lang = 'fi', drivingOnly = false) {
   const t = PROVIDER_TEXT[lang] || PROVIDER_TEXT.fi;
-  const driving = new Set(allPlaces(data).map((p) => (p.all || p.driving).provider));
+  const runs = (test) => new Set(allPlaces(data).map((p) => (p.all || p[test]).provider));
+  const theory = runs('theory');
+  const driving = runs('driving');
   const items = data.providers
     .filter((p) => !drivingOnly || driving.has(p.name))
+    .sort((a, b) => (drivingOnly ? 0 : theory.has(b.name) - theory.has(a.name)))
     .map(
       (p) => `<li><strong>${esc(p.name)}</strong>
+<p class="meta">${t[!theory.has(p.name) ? 'driving' : driving.has(p.name) ? 'all' : 'theory']}</p>
 <p><a href="${esc(p.booking)}" rel="noopener">${t.book}<span class="visually-hidden">: ${esc(p.name)}</span></a></p>
 <p><a href="${phoneHref(p.phone)}">${t.phone} ${esc(p.phone)}</a></p></li>`
     )
