@@ -461,11 +461,13 @@ scripts load only on the pages that use them.
 ### Driving test providers from 2027
 
 From Monday 4.1.2027 at 12, Traficom's road transport examination and licensing services are
-at new service points. Three providers run them: Ajovarma Oy, CityKuljettajat Oy and DEKRA
-Ajolupa, each with its own booking. Prices follow Traficom's customer price list at every
-service point. The amounts for 2027 are in the annex of the fee decree
-[1292/2026](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1292), which amends
-1337/2025 and is valid until 31.12.2027.
+at new service points. Three providers run them, each with its own booking. DEKRA Ajolupa has
+the theory tests and licence matters in six places. CityKuljettajat Oy has all services in the
+other 37 and the driving tests in four of the six. Ajovarma Oy has only the driving tests in
+Helsinki and Espoo, so it must not be named as a place to take the theory test. Prices follow
+Traficom's customer price list at every service point. The amounts for 2027 are in the annex of
+the fee decree [1292/2026](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1292), which
+amends 1337/2025 and is valid until 31.12.2027.
 
 `/teoriakoe/varaaminen/` lists the 43 places and the providers' bookings, and the finders on
 `/teoriakoe/` and `/ajokortti/ajokoe/` show them one place at a time. All read

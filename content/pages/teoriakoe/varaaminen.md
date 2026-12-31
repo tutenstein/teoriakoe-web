@@ -1,17 +1,19 @@
 ---
 title: 'Teoriakokeen varaaminen 2027: koepaikat ja ajanvaraus'
-description: Teoriakokeita järjestää 4.1.2027 alkaen kolme yritystä 43 paikkakunnalla. Katso oman paikkakuntasi koepaikka, varauslinkit ja kokeen hinta.
+description: Teoriakokeet järjestää 4.1.2027 alkaen CityKuljettajat tai DEKRA Ajolupa, ei enää Ajovarma. Katso oman paikkakuntasi koepaikka, varauslinkit ja hinta.
 h1: Teoriakokeen varaaminen ja koepaikat 2027
 crumb: Varaaminen ja koepaikat
-lead: Teoriakokeita järjestää 4.1.2027 alkaen kolme palveluntuottajaa uusissa palvelupisteissä. Ajan varaat suoraan siltä, joka järjestää kokeen haluamallasi paikkakunnalla.
+lead: Teoriakokeet järjestää 4.1.2027 alkaen CityKuljettajat tai DEKRA Ajolupa sen mukaan, millä paikkakunnalla teet kokeen. Ajan varaat suoraan järjestäjältä.
 published: 2026-12-08
-updated: 2026-12-30
+updated: 2026-12-31
 disclaimer: true
 ctaTitle: Harjoittele ennen koeaikaa
 ctaText: Teoriakoe FI -sovelluksessa on harjoituskoe koerakenteen mukaan ja ilmainen pikatesti joka päivä. Lataaminen on ilmaista, ja Premium avaa kaikki harjoituskokeet.
 sources:
-  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiointipaikat (päivitetty 22.12.2026, tarkistettu 30.12.2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat'
+  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiointipaikat (päivitetty 30.12.2026, tarkistettu 31.12.2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat'
   - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelut uudistuvat – vinkkejä asiointiin (4.12.2026) | https://www.traficom.fi/fi/uutiset/tieliikenteen-tutkinto-ja-lupapalvelut-uudistuvat-vinkkeja-asiointiin'
+  - 'Traficom: Sopimukset tieliikenteen tutkinto- ja lupapalveluista on solmittu (23.6.2026) | https://www.traficom.fi/fi/uutiset/sopimukset-tieliikenteen-tutkinto-ja-lupapalveluista-solmittu'
+  - 'Traficom: Traficom on valinnut palveluntuottajat tieliikenteen tutkinto- ja lupapalveluihin (8.5.2026) | https://www.traficom.fi/fi/uutiset/traficom-valinnut-palveluntuottajat-tieliikenteen-tutkinto-ja-lupapalveluihin'
   - 'Traficom: Henkilöauton ajokortin hankkiminen | https://www.traficom.fi/fi/autoilijat/ajokortit/henkiloauton-ajokortin-hankkiminen'
   - 'Traficom: Kuljettajantutkinto | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto'
   - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat (päivitetty 21.12.2026) | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat'
@@ -20,11 +22,24 @@ sources:
 
 ## Kuka järjestää teoriakokeet vuonna 2027
 
-Traficomin tieliikenteen tutkinto- ja lupapalveluista vastaa maanantaista 4.1.2027 kello 12 alkaen kolme palveluntuottajaa: Ajovarma Oy, CityKuljettajat Oy ja DEKRA Ajolupa. Yhtä lukuun ottamatta kaikki palvelupisteet ovat uusissa paikoissa.
+Teoriakokeita järjestää maanantaista 4.1.2027 kello 12 alkaen kaksi yritystä:
 
-Kaikilla kolmella on oma ajanvarausjärjestelmänsä, joten varmista ensin, kuka järjestää teoriakokeen haluamallasi paikkakunnalla. Palvelupisteet ovat avoinna arkisin kello 8–16.15.
+- **DEKRA Ajolupa:** Helsinki, Espoo, Tampere, Pori, Ikaalinen ja Jämsä.
+- **CityKuljettajat Oy:** muut 37 paikkakuntaa.
+
+Kummallakin on oma ajanvarausjärjestelmänsä, joten varmista ensin, kumpi järjestää teoriakokeen haluamallasi paikkakunnalla. Palvelupisteet ovat avoinna arkisin kello 8–16.15, ja yhtä lukuun ottamatta ne ovat uusissa paikoissa.
 
 Traficomin listassa on 43 paikkakuntaa. Niistä 36:ssa on täyden palvelun palvelupiste, jossa voi tehdä teoria- ja ajokokeen ja hoitaa lupa-asiat. Helsingissä, Espoossa, Tampereella, Porissa, Ikaalisissa ja Jämsässä teoriakokeen ja ajokokeen järjestävät eri yritykset eri osoitteissa. Hyvinkäällä sama palveluntuottaja hoitaa palvelut kahdessa eri palvelupisteessä, ja Vantaalla ajokokeisiin lähdetään kahdesta paikasta.
+
+## Ajovarma 2027: mikä muuttuu
+
+Ajovarma on hoitanut Traficomin kuljettajantutkinnot ja lupapalvelut vuoden 2026 loppuun asti. Vuodesta 2027 alkaen sillä on enää ajokokeita, ja nekin vain kahdella paikkakunnalla:
+
+- **Teoriakoe:** Ajovarma ei järjestä teoriakokeita 4.1.2027 alkaen. Varaa aika DEKRA Ajoluvasta tai CityKuljettajilta paikkakunnan mukaan.
+- **Ajokoe:** Ajovarma järjestää ajokokeet Helsingissä ja Espoossa, CityKuljettajat muilla paikkakunnilla. Lue lisää sivulta [ajokoe 2027](/ajokortti/ajokoe/).
+- **Ajokorttilupa ja muut lupa-asiat:** ne hoidetaan siellä, missä teoriakokeetkin järjestetään. Monen asian voit hoitaa myös Traficomin Oma asiointi -palvelussa.
+
+Muutos ei vaikuta kokeisiin, jotka on jo hyväksytty Ajovarmalla, eikä myönnettyihin ajokorttilupiin: ne ovat voimassa kuten ennenkin.
 
 ## Näin varaat ajan teoriakokeeseen
 
@@ -67,6 +82,10 @@ Lupa-asiat, kuten ajokorttiluvan hakeminen, hoidetaan samassa palvelupisteessä 
 {{koepaikat}}
 
 ## Usein kysytyt kysymykset
+
+### Järjestääkö Ajovarma teoriakokeita vuonna 2027?
+
+Ei järjestä. Ajovarma järjestää 4.1.2027 alkaen vain ajokokeita, ja niitäkin vain Helsingissä ja Espoossa. Teoriakokeen järjestää paikkakunnan mukaan DEKRA Ajolupa tai CityKuljettajat.
 
 ### Voiko teoriakokeen varata Traficomista?
 
