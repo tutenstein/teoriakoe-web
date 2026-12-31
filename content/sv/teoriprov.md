@@ -6,7 +6,7 @@ crumb: Teoriprov
 lead: Hur teoriprovet för kategori B går till, på vilka språk du kan avlägga det, hur tidsbokningen fungerar från januari 2027 och vad provet kostar.
 fi: /teoriakoe/
 published: 2026-12-08
-updated: 2026-12-30
+updated: 2026-12-31
 disclaimer: true
 ctaTitle: Öva på provets upplägg på svenska
 ctaText: Appen Teoriakoe FI har ett provtest med samma tre delar och samma tid på 30 minuter, plus 989 övningsuppgifter. Det är gratis att ladda ned appen. Premium låser upp alla provtest, och från version 1.10.0 är det första gratis.
@@ -61,7 +61,7 @@ För ditt första körkort behöver du också utbildningen för det första kör
 
 ## Tidsbokning från januari 2027
 
-Från och med måndagen 4.1.2027 kl. 12 ordnas förarexamen på nya serviceställen, som tre tjänsteleverantörer ansvarar för: Ajovarma Oy, CityKuljettajat Oy och DEKRA Ajolupa. Var och en har sitt eget tidsbokningssystem och telefonnummer, så kontrollera först vilket företag som ordnar teoriprovet på den ort där du vill avlägga det. Via Traficoms kundservice går det inte att boka tid.
+Från och med måndagen 4.1.2027 kl. 12 ordnas teoriproven på nya serviceställen. DEKRA Ajolupa ordnar dem i Helsingfors, Esbo, Tammerfors, Björneborg, Ikalis och Jämsä, och CityKuljettajat Oy på de övriga 37 orterna. Ajovarma Oy ordnar inte längre teoriprov, bara körprov i Helsingfors och Esbo. Varje företag har sitt eget tidsbokningssystem och telefonnummer, så kontrollera först vilket av dem som ordnar teoriprovet på den ort där du vill avlägga det. Via Traficoms kundservice går det inte att boka tid.
 
 {{palveluntuottajat}}
 

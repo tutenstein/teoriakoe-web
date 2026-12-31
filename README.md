@@ -473,7 +473,7 @@ amends 1337/2025 and is valid until 31.12.2027.
 `/teoriakoe/` and `/ajokortti/ajokoe/` show them one place at a time. All read
 `data/service-points-2027.json`, copied from Traficom's
 [list of service points](https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat)
-and checked against it row by row on 30.12.2026. To update it, compare the page with the JSON,
+and checked against it row by row on 31.12.2026. To update it, compare the page with the JSON,
 change the rows that differ and set `checked` to the date of the check.
 
 `/ajokortti/ajokoe/` is about the driving test: the finder, what changes in 2027, booking, the

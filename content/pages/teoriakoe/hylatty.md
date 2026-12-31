@@ -5,11 +5,12 @@ h1: Teoriakoe hylätty – mitä seuraavaksi?
 crumb: Teoriakoe hylätty
 lead: Hylätty teoriakoe ei ole harvinaista, eikä se estä saamasta ajokorttia. Palautteesta näet tarkalleen, missä osassa pisteet jäivät vajaiksi, ja sen avulla seuraava yritys on helpompi.
 published: 2026-11-05
-updated: 2026-12-30
+updated: 2026-12-31
 disclaimer: true
 sources:
   - Traficom: Kuljettajantutkinto | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto
   - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelut uudistuvat – vinkkejä asiointiin (4.12.2026) | https://www.traficom.fi/fi/uutiset/tieliikenteen-tutkinto-ja-lupapalvelut-uudistuvat-vinkkeja-asiointiin'
+  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiointipaikat (tarkistettu 31.12.2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat'
   - Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat
 ---
 
@@ -33,7 +34,7 @@ Puhu myös autokouluopettajasi tai opetuslupaopettajasi kanssa. Traficom neuvoo 
 
 Traficomin ohjeen mukaan hylätyn kokeen jälkeen kerrataan opetusmateriaalit ja varataan aika uuteen teoriakokeeseen. Uusintakoe maksaa saman verran kuin ensimmäinen, ja hinnat ovat sivulla [teoriakokeen hinta](/teoriakoe/hinta/).
 
-Uusi aika varataan suoraan palveluntuottajalta. Kokeita järjestää 4.1.2027 alkaen kolme palveluntuottajaa uusissa palvelupisteissä. Jos koe hylättiin vanhassa palvelupisteessä, voit jatkaa missä tahansa uudessa pisteessä, jossa teoriakokeita järjestetään. Paikkakunnat ja ajanvaraukset on koottu sivulle [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).
+Uusi aika varataan suoraan palveluntuottajalta. Teoriakokeet järjestää 4.1.2027 alkaen DEKRA Ajolupa tai CityKuljettajat paikkakunnan mukaan, eikä Ajovarma järjestä niitä enää. Jos koe hylättiin vanhassa palvelupisteessä, voit jatkaa missä tahansa uudessa pisteessä, jossa teoriakokeita järjestetään. Paikkakunnat ja ajanvaraukset on koottu sivulle [teoriakokeen varaaminen ja koepaikat 2027](/teoriakoe/varaaminen/).
 
 Varmista ennen uutta koetta, että ajokorttilupasi on yhä voimassa. Ensimmäistä ajokorttia varten myönnetty ajokorttilupa on voimassa kolme vuotta.
 

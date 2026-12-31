@@ -6,7 +6,7 @@ crumb: Theory test
 lead: What the category B theory test looks like, which languages you can take it in, how booking works from January 2027 and what the test costs.
 fi: /teoriakoe/
 published: 2026-12-08
-updated: 2026-12-30
+updated: 2026-12-31
 disclaimer: true
 ctaTitle: Practise the test format in English
 ctaText: The Teoriakoe FI app has a mock exam with the same three parts and the same 30-minute limit, plus 989 practice tasks. Downloading it is free. Premium unlocks every mock exam, and from version 1.10.0 the first one is free.
@@ -63,7 +63,7 @@ All the steps from the permit to the driving test are on the page [Driving licen
 
 ## Booking from January 2027
 
-From Monday 4 January 2027 at 12 noon, theory and driving tests are run at new service points by three service providers: Ajovarma Oy, CityKuljettajat Oy and DEKRA Ajolupa. Each provider has its own booking system and phone number, so first check which company runs the theory test where you want to take it. Traficom's customer service cannot book a test for you.
+From Monday 4 January 2027 at 12 noon, theory tests are held at new service points. DEKRA Ajolupa runs them in Helsinki, Espoo, Tampere, Pori, Ikaalinen and Jämsä, and CityKuljettajat Oy in the other 37 municipalities. Ajovarma Oy no longer runs theory tests, only driving tests in Helsinki and Espoo. Each company has its own booking system and phone number, so first check which one runs the theory test where you want to take it. Traficom's customer service cannot book a test for you.
 
 {{palveluntuottajat}}
 

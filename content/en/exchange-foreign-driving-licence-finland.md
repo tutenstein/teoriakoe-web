@@ -6,7 +6,7 @@ crumb: Licence exchange
 lead: The country that issued your licence decides how long you can drive on it in Finland and how you exchange it for a Finnish one. Below are Traficom's rules for each group of countries, the documents you need and when you have to take a test.
 campaign: en-licence-exchange
 published: 2026-12-08
-updated: 2026-12-30
+updated: 2026-12-31
 disclaimer: true
 ctaTitle: If you need to take the theory test
 ctaText: The Teoriakoe FI app prepares you for the theory test in English, Finnish or Swedish, and a translated question can also show its original Finnish text. Downloading it is free.
@@ -91,7 +91,7 @@ You need a translation only if your licence does not clearly show its date of is
 
 ## Booking and fees
 
-Book an appointment at a service point that offers licensing services. From January 2027 the service points are run by three companies, Ajovarma Oy, CityKuljettajat Oy and DEKRA Ajolupa, and you book directly with the company. Licence matters are handled at the same service points as theory tests, and our page [Koepaikat ja varaaminen 2027](/teoriakoe/varaaminen/) (in Finnish) lists them by municipality, with the company that runs each one.
+Book an appointment at a service point that offers licensing services. From 4 January 2027 these service points are run by two companies, CityKuljettajat Oy and DEKRA Ajolupa, and you book directly with the company. Ajovarma Oy runs only driving tests in 2027. Licence matters are handled at the same service points as theory tests, and our page [Koepaikat ja varaaminen 2027](/teoriakoe/varaaminen/) (in Finnish) lists them by municipality, with the company that runs each one.
 
 Traficom's fees in 2027:
 
