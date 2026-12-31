@@ -412,13 +412,13 @@ export function hubRoute(ctx, content) {
       const cards = g.signs
         .map((s) => {
           const terms = [s.code, s.nameFi, s.nameSv, s.nameEn].join(' ');
-          return `<li data-search="${esc(terms.toLowerCase())}">${signCard(s, { lazy: eager-- <= 0 })}</li>`;
+          return `<li data-search="${esc(terms.toLowerCase())}">${signCard(s, { desc: true, lazy: eager-- <= 0 })}</li>`;
         })
         .join('');
       return `<section data-group-section id="ryhma-${g.id.toLowerCase()}" aria-labelledby="otsikko-${g.id.toLowerCase()}">
 <div class="group-head"><h2 id="otsikko-${g.id.toLowerCase()}">${esc(g.id)} ${esc(g.fi)} <span class="meta">(${g.signs.length})</span></h2></div>
 <p>${esc(g.dfi)} <a href="${g.url}">Lue lisää: ${esc(g.fi.toLowerCase())}</a></p>
-<ul class="sign-grid">${cards}</ul>
+<ul class="sign-grid wide rows" data-shared>${cards}</ul>
 </section>`;
     })
     .join('');

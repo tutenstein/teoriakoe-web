@@ -72,7 +72,8 @@ npm run share-images # redraw the sign pictures for search and shared links, see
   or hreflang links that point to a missing page or one in another language, lack the link
   back, leave out the page itself or send `x-default` anywhere but the Finnish version (or the
   page itself when it has no Finnish version)
-- two indexed pages sharing more than 30 % of their sentences (headings, CTA boxes and notices excluded)
+- two indexed pages sharing more than 30 % of their sentences (headings, CTA boxes, notices and the
+  explanations in the sign list excluded)
 
 ## Layout
 

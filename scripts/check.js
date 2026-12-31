@@ -61,6 +61,7 @@ function uniqueText(html) {
       .replace(/<aside[^>]*data-shared[^>]*>[\s\S]*?<\/aside>/g, ' ')
       .replace(/<div[^>]*data-shared[^>]*>[\s\S]*?<\/div>/g, ' ')
       .replace(/<p[^>]*data-shared[^>]*>[\s\S]*?<\/p>/g, ' ')
+      .replace(/<ul[^>]*data-shared[^>]*>[\s\S]*?<\/ul>/g, ' ')
       .replace(/<table class="compare"[\s\S]*?<\/table>/g, ' ')
       .replace(/<nav[\s\S]*?<\/nav>/g, ' ')
       .replace(/<h[1-6][^>]*>[\s\S]*?<\/h[1-6]>/g, ' ')
