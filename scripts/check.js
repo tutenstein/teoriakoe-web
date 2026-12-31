@@ -216,6 +216,17 @@ async function main() {
     if (size && size !== stated) err(url, `og:image ${ref} is ${size}, the page says ${stated}`);
   }
 
+  // A page from an earlier release asks for CSS and script files whose hash has
+  // changed since: firebase.json must send those to the copy without a hash.
+  const { rewrites } = JSON.parse(await fs.readFile(path.join(root, 'firebase.json'), 'utf8')).hosting;
+  for (const file of Object.keys(report.assets)) {
+    const [, name, ext] = file.match(/^(.+)\.[0-9a-f]{10}\.(css|js|json)$/) || [];
+    if (!name) continue;
+    const copy = `/assets/${name}.${ext}`;
+    if (!rewrites.some((r) => r.source === `/assets/${name}.*.${ext}` && r.destination === copy)) err('firebase.json', `no rewrite for older versions of ${copy}`);
+    await fs.access(path.join(dist, copy)).catch(() => err('assets', `missing file ${copy}`));
+  }
+
   // Banned names anywhere in the sources or output, including file names.
   const scanDirs = ['content', 'templates', 'src', 'scripts', 'static', 'data'].map((d) => path.join(root, d)).concat(dist);
   for (const dir of scanDirs) {

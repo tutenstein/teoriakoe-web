@@ -136,6 +136,16 @@ async function copyStatic() {
   await fs.copyFile(path.join(root, 'static/img/icon-512.png'), path.join(dist, 'kuvat/teoriakoe-fi.png'));
 }
 
+// The CSS and script files again without the hash in their names. A browser that
+// still holds the page of an earlier release (a restored tab, for example) asks
+// for file names that no longer exist, and firebase.json answers with these.
+async function writeUnhashedCopies(assets) {
+  for (const file of Object.keys(assets.sizes)) {
+    const name = file.replace(/\.[0-9a-f]{10}(?=\.(css|js|json)$)/, '');
+    if (name !== file) await fs.copyFile(path.join(dist, 'assets', file), path.join(dist, 'assets', name));
+  }
+}
+
 function faqLd(faq) {
   return {
     '@type': 'FAQPage',
@@ -403,6 +413,7 @@ async function main() {
     await fs.writeFile(file, html);
   }
 
+  await writeUnhashedCopies(assets);
   const sitemapCounts = await writeSitemaps(routes, shareImages);
   await fs.writeFile(
     path.join(dist, '.build-report.json'),

@@ -63,6 +63,7 @@ npm run share-images # redraw the sign pictures for search and shared links, see
 - broken internal links or anchors, external links without `rel="noopener"`
 - missing image files, also those named in the image sitemaps and in `og:image`, or an `og:image`
   PNG whose size differs from the size the page states
+- a CSS, script or data file without a rewrite for its older names in `firebase.json`
 - indexed pages missing from the sitemaps, or `noindex` pages listed in them
 - an indexed sign page with fewer than 200 words, CSS over 30 KB
 - banned names anywhere in the repo or output, or mentions of AI tooling in page text
@@ -555,6 +556,12 @@ Taps on Safari's Smart App Banner (`apple-itunes-app` meta tag) carry no campaig
 
 `main` deploys to the live site; every pull request gets a Firebase preview channel (14 days)
 with its link posted on the PR. Both workflows build and run `npm run check` first.
+
+CSS, script and data files carry a hash in their names, and a release holds only its own files. A
+browser that still has a page from an earlier release (a restored tab, for example) would find no
+stylesheet. The build therefore also writes each file without the hash (`/assets/site.css`), and the
+`rewrites` in `firebase.json` answer requests for older names with it. Add a rewrite when a new
+script or data file is added.
 
 ### One-time setup (owner, in web consoles)
 
