@@ -203,6 +203,10 @@ async function main() {
     assetRefs.add(image);
     if (image.endsWith('.png')) shareImages.set(`${image} ${og(':width')}x${og(':height')}`, url);
   }
+  // Pictures of the practice test's later rounds are named only in its data.
+  for (const file of Object.keys(report.assets).filter((name) => name.startsWith('practice-data.'))) {
+    for (const m of (await fs.readFile(path.join(dist, 'assets', file), 'utf8')).matchAll(/src=\\"([^"\\]+)/g)) assetRefs.add(m[1]);
+  }
   for (const ref of assetRefs) {
     try {
       await fs.access(path.join(dist, ref));

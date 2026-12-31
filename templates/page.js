@@ -1,5 +1,6 @@
-// Markdown-driven pages: articles, legal pages and the sign quiz page, in
-// Finnish (content/pages/), Swedish (content/sv/) and English (content/en/).
+// Markdown-driven pages: articles, legal pages, the sign quiz and the practice
+// test, in Finnish (content/pages/), Swedish (content/sv/) and English
+// (content/en/).
 //
 // Article pages (layout "article", the default) get the article template
 // (README, "Article template"): a line with the update date and the source
@@ -11,6 +12,7 @@
 import { esc, stripTags } from '../scripts/lib/text.js';
 import { adSlot, appStoreUrl, breadcrumb, checkCampaign, cta, notice, ogImage as ogImageFor, playUrl, searchForm, signImage, sources, storePages } from './components.js';
 import { ui } from './i18n.js';
+import { practiceSection } from './practice.js';
 import { drivingTestPlaces, providerTable, serviceFinder, servicePointTables } from './service-points.js';
 
 const DEFAULT_CTA = {
@@ -108,8 +110,9 @@ function keyPoints(points, T) {
 }
 
 // The minitest works without JavaScript: the answer and its reason are in a
-// <details> under each question. src/js/minitest.js enables the buttons.
-function minitestSection(questions, T) {
+// <details> under each question. src/js/minitest.js enables the buttons. Under
+// the questions a link leads to the practice test, in the languages that have it.
+function minitestSection(questions, T, ctx) {
   const m = T.minitest;
   const items = questions
     .map((q, qi) => {
@@ -121,11 +124,13 @@ function minitestSection(questions, T) {
     })
     .join('');
   const texts = ['progress', 'pending', 'result', 'right', 'wrong'].map((key) => ` data-${key}="${esc(m[key])}"`).join('');
+  const more = m.more && ctx.routes.has(m.more[1]) ? `<a class="more" href="${m.more[1]}">${m.more[0]}</a>` : '';
   return `<section class="minitest" aria-labelledby="minitesti" data-minitest${texts}>
 <div class="mt-head"><h2 id="minitesti" tabindex="-1">${m.title(questions.length)}</h2><p class="mt-progress" data-count>${m.count(questions.length)}</p></div>
 <p class="meta">${m.intro}</p>
 ${items}
 <div class="mt-foot"><p class="mt-score" data-score>${m.noScript}</p><button class="btn btn-ghost" type="button" data-reset hidden>${m.reset}</button></div>
+${more}
 </section>`;
 }
 
@@ -178,6 +183,7 @@ export function pageRoute(page, ctx) {
       QUIZ.replace('QUIZ_SRC', ctx.urls.quizData)
         .replace('GROUP_OPTIONS', ctx.signData.groups.map((g) => `<option value="${g.id}">${esc(g.id)} ${esc(g.fi)} (${g.signs.length})</option>`).join(''))
         .replace('RESULT_APP', () => resultApp(ctx, url)),
+    harjoitus: () => practiceSection(ctx, url),
     disclaimer: () => notice(T.disclaimer),
     haku: () => searchForm(ctx, 'haku-sivu'),
     koepaikat: () => servicePointTables(ctx.servicePoints),
@@ -198,7 +204,7 @@ export function pageRoute(page, ctx) {
   const ogImage = ogImageFor(ctx, url);
   const rules = isArticle && data.topic ? rulesParts(page, ctx, T) : null;
   const points = isArticle ? keyPoints(data.keyPoints, T) : '';
-  const test = rendered.minitest ? minitestSection(rendered.minitest, T) : '';
+  const test = rendered.minitest ? minitestSection(rendered.minitest, T, ctx) : '';
   // The contents list the key points, the text's sections and the minitest.
   const contents = isArticle ? toc(points + html + test, T, rules?.hub || '') : '';
   const classes = ['article', contents && 'has-toc', contents && rules && 'has-rail'].filter(Boolean).join(' ');
@@ -262,6 +268,7 @@ ${rules ? rules.pager : ''}
     ogType: isArticle ? 'article' : 'website',
     scripts: [
       ...(data.layout === 'quiz' ? ['quiz'] : []),
+      ...(html.includes('data-practice') ? ['practice'] : []),
       ...(test ? ['minitest'] : []),
       ...(html.includes('data-calc') ? ['calculator'] : []),
       ...(html.includes('data-finder') ? ['finder'] : []),

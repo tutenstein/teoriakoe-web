@@ -86,11 +86,13 @@ content/
     index.md             sign hub text
     ryhmat/<A-I>.md      sign group pages
     merkit/<CODE>.md     long sign texts (e.g. C37.md); a sign without a file gets a noindex page
+  harjoitus/             questions of the practice test, one file per topic
 data/                    copied from the app by `npm run sync` (signs, tips, theory topics only),
                          plus service-points-2027.json (from Traficom, by hand; see below)
                          and share-images.json (written by `npm run share-images`)
 static/                  fonts (WOFF2 subsets), images, sign images, store badges;
-                         share/ holds the pictures drawn by `npm run share-images`
+                         share/ holds the pictures drawn by `npm run share-images`,
+                         situations/ the drawings of the practice test
 src/css, src/js          one stylesheet; small scripts loaded only where needed
 templates/               page templates (plain JS functions returning HTML)
 scripts/                 build, dev server, check, sync, font subsetting
@@ -107,24 +109,26 @@ custom properties only in `site.css`: a script or template that used one by name
 ### Pictures for search engines and shared links
 
 Pages about road signs name a picture of their own signs in `og:image`, in the structured data
-(`primaryImageOfPage`, or `image` for articles) and in the image sitemap. All other pages use the
-app banner (`static/img/og-*.jpg`). `scripts/share-images.js` draws the pictures from
-`static/signs/` and lists them by page in `data/share-images.json`:
+(`primaryImageOfPage`, or `image` for articles) and in the image sitemap. The practice test names
+two of its drawings in `og:image` and in the image sitemap. All other pages use the app banner
+(`static/img/og-*.jpg`). `scripts/share-images.js` draws the pictures from `static/signs/` and lists
+them by page in `data/share-images.json`:
 
 - each sign with a text of its own: the sign alone, 1200 × 1200 px, in a file named after it
   (`liikennemerkki-c28-ohituskielto.png`)
 - the sign lists, the sign test, `/liikennesaannot/`, the nine groups and the traffic rule articles
   with `signs:`: up to eight signs, 1200 × 630 px
+- the practice test: two drawings from `static/situations/`, 1200 × 630 px
 
-They hold nothing but signs, because Google's
+They hold nothing but signs or drawings, because Google's
 [image guide](https://developers.google.com/search/docs/appearance/google-images) advises against
 generic pictures and pictures with text. The build copies them to `/kuvat/liikennemerkit/`.
 In the pages, `signImage()` puts the PNG in `src`, which search engines read, and the SVG in
 `srcset`, which browsers draw.
 
-Run `npm run share-images` after changing a sign image, adding a sign text or changing an article's
-`signs:`; the build stops when a sign page has no picture. A page's `lastmod` in the sitemap is the
-later of its `updated` and the day its picture changed.
+Run `npm run share-images` after changing a sign image or a drawing, adding a sign text or changing
+an article's `signs:`; the build stops when a sign page has no picture. A page's `lastmod` in the
+sitemap is the later of its `updated` and the day its picture changed.
 
 ## Writing content
 
@@ -138,14 +142,14 @@ Frontmatter (between `---` lines):
 | `crumb` | short name in breadcrumbs |
 | `published`, `updated` | `YYYY-MM-DD`; `updated` is shown as "Päivitetty" and used as sitemap `lastmod` |
 | `sources` | list of `Title \| https://url` lines, shown as "Lähteet" |
-| `layout` | `article` (default), `plain`, `quiz`, `home`, `hub` (the theory test hub, `/teoriakoe/`), `sign-list` (the English sign list) |
+| `layout` | `article` (default), `plain`, `quiz`, `practice` (the practice test), `home`, `hub` (the theory test hub, `/teoriakoe/`), `sign-list` (the English sign list) |
 | `topic` | Traffic rule articles: the id of the app's theory topic the article explains (`data/theory-topics.json`, e.g. `parking`); the topic card on `/liikennesaannot/` links to it |
 | `signs` | Traffic rule articles: sign codes the article explains, e.g. `[C37, C38]`; those sign pages link back to the article, and the article's side column lists them |
 | `keyPoints` | Articles: a `- item` list shown as the "Pääkohdat" box above the text; each item names its section of the law |
 | `fi` | Swedish and English pages only: the URL of the Finnish version, e.g. `fi: /teoriakoe/`; all versions then name each other in hreflang |
-| `disclaimer: true` | shows the independence notice at the top (all pages about the theory test) |
+| `disclaimer: true` | shows the independence notice at the top (all pages about the theory test; the practice test has it under its questions, `{{disclaimer}}`) |
 | `ctaTitle`, `ctaText`, `cta: false` | the app box at the end of the page |
-| `stickyCta: false` | no mobile download bar (the sign test and `/lataa/`) |
+| `stickyCta: false` | no mobile download bar (the sign test, the practice test and `/lataa/`) |
 | `storeRedirect: true` | `/lataa/` only: phones go straight on to their store, see "Download page and QR code" |
 | `campaign` | campaign name for the page's store links, when its path is longer than 36 characters or the page needs its own name (`/lataa/`: `qr`) |
 | `noindex: true`, `draft: true` | keep a page out of search / out of the build |
@@ -159,7 +163,7 @@ its text has at least 200 words; otherwise it is built with `noindex,follow` and
 sitemap. Group F–I pages are expanded in batches of 10–20 the same way.
 
 In Markdown, `[C38](merkki:C38)` links to a sign page. A paragraph that holds only `{{ad}}`
-places an ad slot. Other paragraph-only components: `{{quiz}}`, `{{search}}`, `{{groups}}` and
+places an ad slot. Other paragraph-only components: `{{quiz}}`, `{{harjoitus}}` (the practice test), `{{search}}`, `{{groups}}` and
 `{{signs}}` (sign pages), `{{screens}}` and `{{compare}}` (app screenshots, free vs Premium),
 `{{disclaimer}}` (independence notice), `{{laskuri}}` (pass calculator), `{{koepaikat}}` and
 `{{palveluntuottajat}}` (2027 service points and providers' bookings; with `:ajokoe` only the
@@ -229,15 +233,52 @@ site from the law; never copy them from the app or from the official test. `src/
 is loaded only on pages with a minitest: it shows the answer and explanation after each click,
 counts the answers ("2/3 vastattu") and gives the score with "Tee uudelleen". Nothing is
 stored. Without JavaScript the option buttons stay disabled and every question has a
-"Näytä vastaus" box with the answer.
+"Näytä vastaus" box with the answer. Under the questions a link leads to the practice test
+(`minitest.more` in `templates/i18n.js`; Finnish only).
+
+### Practice test (`/teoriakoe/harjoitus/`)
+
+Thirty questions in the browser, one at a time, with the reason after every answer. The page text is
+in `content/pages/teoriakoe/harjoitus.md`, the test in `templates/practice.js` and
+`src/js/practice.js`, its words in `templates/i18n.js` (`practice`).
+
+- **Questions:** `content/harjoitus/*.md`, one file per topic. `topic` is the id of the theory topic
+  (or `signs`) and `perRound` how many of its questions one round has; together they make 30. After
+  a file's own questions come the three of the topic's minitest, so there are 102 in all: 60 written
+  for the test and 42 from the articles. The build stops when a topic has too few questions for
+  three rounds without a repeat, because the page promises that.
+- **Writing one:** as in a minitest, with three options and the section in the explanation. The rule
+  must already be in an article or on a sign page of this site, with its source. Write questions
+  from the law; never copy them from the app or from the official test. Spread the right answers
+  over A, B and C, and do not let the longest option always be the right one.
+- **Pictures** stand on their own line between the question and the options:
+  `![Kolmio kärki alaspäin](merkki:B5)` shows a sign and `![…](tilanne:oikealta)` the drawing
+  `static/situations/oikealta.svg`. The description says what the picture shows, never what the
+  sign means.
+- **Drawings** are plain SVG files seen from above, 360 × 270. The reader always drives the blue car
+  (`#4f46e5`), the other car is yellow (`#f2a900`), a cyclist orange (`#c2410c`). Centre lines have
+  line and gap 1:3, as in annex 4.1. Arrows show the direction only: an arrow that ends where one of
+  the two has to wait gives the answer away. The build copies them to `/kuvat/liikennetilanteet/`,
+  where they keep their names, so change a drawing under a new name if its meaning changes.
+- **First round:** always the same, the first questions of every file, and part of the page itself.
+  It can be read without JavaScript, and search engines see the text. Later rounds are drawn at
+  random from `practice-data.json`, which the browser fetches with the first result. A question
+  comes again only after its whole topic has been out.
+- **Result:** the score, then the app box, the topics with mistakes (weakest first) and the questions
+  that went wrong. From the tenth question on the reader can stop and see the result. It gives a
+  percentage and the pass mark of the picture questions, never "passed" or "failed". Nothing is
+  stored or sent.
+- **App box:** one button, on the first screen of the result even on a small phone. `src/js/site.js`
+  points it at the visitor's own store, on a computer it opens `/lataa/` and the QR code shows
+  beside it. Its campaign is `teoriakoe-harjoitus-tulos`. The page never opens a store by itself.
 
 ### Harjoittele
 
-`/harjoittele/` (`content/pages/harjoittele.md`) gathers the practice tools: the sign quiz, the
-minitests by topic (`{{minitestit}}`, sorted by topic), the pass calculator and the app's mock
-exam. In the Finnish menu "Harjoittele" took the place of "Merkkitesti"; it is also marked as
-the current section on `/liikennemerkkitesti/`. The Finnish footer links it in the Teoriakoe
-column. The Swedish and English menus are unchanged.
+`/harjoittele/` (`content/pages/harjoittele.md`) gathers the practice tools: the practice test, the
+sign quiz, the minitests by topic (`{{minitestit}}`, sorted by topic), the pass calculator and the
+app's mock exam. In the Finnish menu "Harjoittele" took the place of "Merkkitesti"; it is also
+marked as the current section on `/liikennemerkkitesti/`. The Finnish footer links it in the
+Teoriakoe column. The Swedish and English menus are unchanged.
 
 Facts about the driving licence, the theory test, prices and age limits come only from
 traficom.fi and Finlex, and every article lists its sources; the providers' own pages are linked
@@ -526,9 +567,10 @@ of store link or campaign rule is made in one place. The names follow the app re
   `merkki-<code>` for sign pages (`merkki-c37`, `merkki-a1-1`) and `ryhma-<letter>`
   for group pages. The build stops on names over 36 characters (`ct` may have 40); set
   `campaign` in the frontmatter of such a page.
-- **Two names of their own:** `qr` for `/lataa/`, the page the QR code opens, and
-  `liikennemerkkitesti-tulos` for the app row under the sign test's result, so those downloads
-  show apart from the test page's app box (`liikennemerkkitesti`).
+- **Three names of their own:** `qr` for `/lataa/`, the page the QR code opens,
+  `liikennemerkkitesti-tulos` for the app row under the sign test's result and
+  `teoriakoe-harjoitus-tulos` for the app box under the practice test's result, so those downloads
+  show apart from the app boxes at the end of the same pages.
 
 Taps on Safari's Smart App Banner (`apple-itunes-app` meta tag) carry no campaign.
 

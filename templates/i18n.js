@@ -55,7 +55,26 @@ export const UI = {
       result: 'Tulos: %c/%n oikein',
       right: 'Oikein!',
       wrong: 'Ei aivan. Oikea vastaus on %k.',
-      reset: 'Tee uudelleen'
+      reset: 'Tee uudelleen',
+      more: ['Tee 30 harjoituskysymystä', '/teoriakoe/harjoitus/']
+    },
+    // The practice test (templates/practice.js), Finnish only for now.
+    // %a question number, %n questions, %c correct, %p per cent, %w wrong.
+    practice: {
+      count: (n) => `${n} kysymystä`,
+      progress: 'Kysymys %a/%n',
+      score: 'Oikein %c',
+      next: 'Seuraava kysymys',
+      last: 'Näytä tulos',
+      stop: 'Lopeta ja katso tulos',
+      result: 'Tuloksesi',
+      verdict: 'Sait %p\u00a0% oikein. Oikeassa kokeessa kuvakysymysten raja on 43/50 eli 86\u00a0%.',
+      appTitle: 'Seuraavaksi koko harjoituskoe',
+      appText: 'Teoriakoe FI -sovelluksen koe on samassa muodossa kuin oikea: 70 tehtävää ja 30 minuuttia. Ensimmäinen harjoituskoe on ilmainen.',
+      revise: 'Kertaa nämä aiheet',
+      wrongList: 'Näytä väärin menneet kysymykset (%w)',
+      again: (n) => `Uudet ${n} kysymystä`,
+      failed: 'Uusia kysymyksiä ei voitu ladata. Tarkista verkkoyhteys ja yritä uudelleen.'
     },
     rules: {
       chip: (n, total) => `Liikennesäännöt · aihe ${n}/${total}`,

@@ -5,8 +5,9 @@ description: Teoriakokeen rakenne, pisterajat, koepaikat 2027 ja hinnat sekä li
 h1: Ajokortin teoria ja liikennesäännöt selkeästi
 eyebrow: Ajokortin teoriaopas · tiedot tarkistettu joulukuussa 2026
 lead: Teoriakokeen rakenne, koepaikat ja hinnat sekä liikennesäännöt pykälineen. Tiedot tarkistetaan Traficomin ja Finlexin lähteistä.
-updated: 2026-12-30
+updated: 2026-12-31
 quick:
+  - 30 harjoituskysymystä | /teoriakoe/harjoitus/
   - Pisterajat | /teoriakoe/kysymykset/#montako-virhetta-teoriakokeessa-saa-olla
   - Koepaikat 2027 | /teoriakoe/varaaminen/
   - Ajokoe 2027 | /ajokortti/ajokoe/
