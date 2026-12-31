@@ -28,6 +28,8 @@ Kokeen jälkeen saat osakohtaisen palautteen tabletilta ja sähköpostiisi. Siin
 
 **Jos riskientunnistaminen jäi alle rajan**, virheitä on varaa tehdä vain yksi. Keskity ennakointiin: mistä voi tulla jalankulkija, mikä auto saattaa kääntyä eteesi, missä näkyvyys on rajoitettu. Hyvä keino on käydä harjoitustilanteet läpi ja selittää ääneen, mitä seuraavaksi voi tapahtua.
 
+Jos et muista, mitkä aiheet jäivät heikoiksi, tee selaimessa [30 harjoituskysymystä](/teoriakoe/harjoitus/). Lopuksi näet aiheet, joissa tuli virheitä, ja linkit niiden sivuille.
+
 Puhu myös autokouluopettajasi tai opetuslupaopettajasi kanssa. Traficom neuvoo valmistautumaan kokeeseen heidän ohjeidensa mukaan.
 
 ## Uuden kokeen varaaminen

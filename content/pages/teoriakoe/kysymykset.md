@@ -5,7 +5,7 @@ h1: Teoriakokeen kysymykset ja rakenne
 crumb: Kysymykset ja rakenne
 lead: B-luokan teoriakokeessa on 70 kysymystä kolmessa osassa ja 30 minuuttia aikaa. Jokainen osa arvioidaan erikseen, joten kokeen läpäisy riippuu heikoimmasta osasta.
 published: 2026-11-05
-updated: 2026-12-08
+updated: 2026-12-31
 disclaimer: true
 sources:
   - 'Traficom: Kuljettajantutkinto (teoriakokeen kysymysmäärät ja pisterajat, tarkistettu 8.12.2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto'
@@ -50,7 +50,7 @@ Kysymykset perustuvat tieliikenne- ja ajoneuvolainsäädäntöön ja niiden noja
 
 ## Miten valmistautua
 
-Kertaa ensin säännöt ja merkit järjestyksessä, ja harjoittele sitten kuvatehtäviä, koska niitä on eniten ja niiden raja on tiukka. Liikennemerkit voit käydä läpi [liikennemerkkien sivulla](/liikennemerkit/) ja testata [liikennemerkkitestillä](/liikennemerkkitesti/). [Etuajo-oikeus- ja väistämismerkit](/liikennemerkit/etuajo-oikeus-ja-vaistamismerkit/) kannattaa osata erityisen hyvin.
+Kertaa ensin säännöt ja merkit järjestyksessä, ja harjoittele sitten kuvatehtäviä, koska niitä on eniten ja niiden raja on tiukka. Liikennemerkit voit käydä läpi [liikennemerkkien sivulla](/liikennemerkit/) ja testata [liikennemerkkitestillä](/liikennemerkkitesti/). [Etuajo-oikeus- ja väistämismerkit](/liikennemerkit/etuajo-oikeus-ja-vaistamismerkit/) kannattaa osata erityisen hyvin. Kaikkia aiheita voit kokeilla kerralla [30 harjoituskysymyksellä](/teoriakoe/harjoitus/), joissa näet jokaisen vastauksen perustelun heti.
 
 Harjoittele myös ajan käyttöä. 70 kysymykseen on 30 minuuttia, eli keskimäärin noin 25 sekuntia kysymystä kohden. Älä jää jumiin yhteen kysymykseen.
 

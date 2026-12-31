@@ -5,12 +5,15 @@
 //   alone, square, in a file named after it: liikennemerkki-c28-ohituskielto.png.
 // - The sign lists, the nine groups and the traffic rule articles with `signs:`
 //   get a wide picture of up to eight signs.
+// - The practice test gets two of its drawings side by side.
 //
-// The pictures hold nothing but the signs: Google's image guide advises against
-// generic pictures and pictures with text as a page's preferred image.
+// The pictures hold nothing but the signs or drawings: Google's image guide
+// advises against generic pictures and pictures with text as a page's preferred
+// image.
 //
-// Run after a sign image, a sign text or an article's `signs:` list changes:
-// `npm run share-images`. The outputs are committed, so CI never needs sharp.
+// Run after a sign image, a sign text, an article's `signs:` list or a drawing
+// changes: `npm run share-images`. The outputs are committed, so CI never needs
+// sharp.
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -45,6 +48,8 @@ const ALL_SIGNS = {
   signs: ['A20.1', 'B6', 'C32', 'C38', 'B1', 'D5', 'E1', 'E2'],
   urls: ['/liikennemerkit/', '/liikennemerkkitesti/', '/liikennesaannot/', '/sv/vagmarken/', '/en/finnish-road-signs/']
 };
+const PRACTICE = { file: 'teoriakoe-harjoitus', scenes: ['oikealta', 'vasemmalle'], urls: ['/teoriakoe/harjoitus/'] };
+const SCENE_GAP = 12;
 
 const readJson = async (rel) => JSON.parse(await fs.readFile(path.join(root, rel), 'utf8'));
 
@@ -87,6 +92,22 @@ async function draw(size, signs) {
   return onWhite(size, layers);
 }
 
+// Drawings from static/situations/ next to each other, each cut to its middle.
+async function drawScenes(size, names) {
+  const width = Math.round((size.width - SCENE_GAP * (names.length - 1)) / names.length);
+  const layers = await Promise.all(
+    names.map(async (name, i) => ({
+      input: await sharp(path.join(root, 'static/situations', `${name}.svg`), { density: 300 })
+        .resize({ width, height: size.height, fit: 'cover' })
+        .png()
+        .toBuffer(),
+      left: i * (width + SCENE_GAP),
+      top: 0
+    }))
+  );
+  return onWhite(size, layers);
+}
+
 async function main() {
   const { groups, signs, byCode } = prepareSigns(await readJson('data/signs.json'), await readJson('data/sign-images.json'));
   const pick = (codes, where) =>
@@ -110,6 +131,8 @@ async function main() {
     if (data.signs) jobs.push({ file: `liikennemerkit-${slug}`, size: SET, signs: pick([].concat(data.signs), name), urls: [`/liikennesaannot/${slug}/`] });
   }
 
+  jobs.push({ ...PRACTICE, size: SET });
+
   // `updated` is the day a page's picture last changed; the sitemap uses it.
   const before = await readJson('data/share-images.json').catch(() => ({}));
   const today = new Date().toISOString().slice(0, 10);
@@ -124,7 +147,7 @@ async function main() {
       for (let job = work.shift(); job; job = work.shift()) {
         const file = `${job.file}.png`;
         const target = path.join(outDir, file);
-        const data = await draw(job.size, job.signs);
+        const data = job.scenes ? await drawScenes(job.size, job.scenes) : await draw(job.size, job.signs);
         const same = (await fs.readFile(target).catch(() => null))?.equals(data) || false;
         if (!same) {
           await fs.writeFile(target, data);

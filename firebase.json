@@ -12,9 +12,11 @@
       { "source": "/assets/sign-check.*.js", "destination": "/assets/sign-check.js" },
       { "source": "/assets/calculator.*.js", "destination": "/assets/calculator.js" },
       { "source": "/assets/minitest.*.js", "destination": "/assets/minitest.js" },
+      { "source": "/assets/practice.*.js", "destination": "/assets/practice.js" },
       { "source": "/assets/finder.*.js", "destination": "/assets/finder.js" },
       { "source": "/assets/search-index.*.json", "destination": "/assets/search-index.json" },
-      { "source": "/assets/quiz-data.*.json", "destination": "/assets/quiz-data.json" }
+      { "source": "/assets/quiz-data.*.json", "destination": "/assets/quiz-data.json" },
+      { "source": "/assets/practice-data.*.json", "destination": "/assets/practice-data.json" }
     ],
     "headers": [
       {

@@ -38,6 +38,7 @@ const FOOTER = {
   fi: [
     ['Teoriakoe', [
       ['/teoriakoe/', 'Teoriakoe'],
+      ['/teoriakoe/harjoitus/', '30 harjoituskysymystä'],
       ['/harjoittele/', 'Harjoittele teoriakokeeseen'],
       ['/teoriakoe/kysymykset/', 'Kysymykset ja pisterajat'],
       ['/teoriakoe/varaaminen/', 'Koepaikat ja varaaminen 2027'],

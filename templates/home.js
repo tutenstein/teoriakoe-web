@@ -45,6 +45,7 @@ const TEXT = {
     quizTile: ['Liikennemerkkitesti', '10 merkkiä, tulos heti', '/liikennemerkkitesti/'],
     toolsTitle: 'Testaa itsesi selaimessa',
     tools: [
+      [ICON_QUIZ, '30 harjoituskysymystä', 'Kysymyksiä kaikista aiheista, osa piirroksista ja merkeistä. Näet heti, menikö vastaus oikein ja miksi.', 'Aloita harjoitus', '/teoriakoe/harjoitus/'],
       [ICON_QUIZ, 'Liikennemerkkitesti', 'Kymmenen merkkiä ja neljä vaihtoehtoa. Oikea vastaus näkyy heti, eikä vastauksia tallenneta.', 'Aloita testi', '/liikennemerkkitesti/'],
       [ICON_CALC, 'Pääsisinkö läpi?', 'Kirjoita oikeiden vastausten määrä osioittain ja katso, ylittyykö jokainen kolmesta pisterajasta.', 'Avaa laskuri', '/teoriakoe/kysymykset/#paasisinko-lapi-laske-osioiden-tulos']
     ],

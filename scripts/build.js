@@ -13,6 +13,7 @@ import { layout } from '../templates/layout.js';
 import { langOf, ui } from '../templates/i18n.js';
 import { prepareSigns, signRoute, groupRoute, hubRoute, signListRoute, HUB_URL } from '../templates/signs.js';
 import { pageRoute } from '../templates/page.js';
+import { practiceData } from '../templates/practice.js';
 import { homeRoute } from '../templates/home.js';
 import { hubPageRoute } from '../templates/hub.js';
 import { notFoundRoute } from '../templates/notfound.js';
@@ -79,7 +80,7 @@ async function buildAssets(assets) {
   for (const weight of [400, 600, 800]) fonts[weight] = await assets.file(`fonts/manrope-${weight}.woff2`);
   const css = await assets.css('css/site.css', { FONT_400: fonts[400], FONT_600: fonts[600], FONT_800: fonts[800] });
   const js = {};
-  const scripts = { site: 'site.js', search: 'search.js', quiz: 'quiz.js', signCheck: 'sign-check.js', calculator: 'calculator.js', minitest: 'minitest.js', finder: 'finder.js' };
+  const scripts = { site: 'site.js', search: 'search.js', quiz: 'quiz.js', signCheck: 'sign-check.js', calculator: 'calculator.js', minitest: 'minitest.js', practice: 'practice.js', finder: 'finder.js' };
   for (const [name, file] of Object.entries(scripts)) {
     js[name] = await assets.js(`js/${file}`);
   }
@@ -131,6 +132,7 @@ async function buildAssets(assets) {
 async function copyStatic() {
   await fs.cp(path.join(root, 'static/signs'), path.join(dist, 'kuvat/merkit'), { recursive: true });
   await fs.cp(path.join(root, 'static/share'), path.join(dist, 'kuvat/liikennemerkit'), { recursive: true });
+  await fs.cp(path.join(root, 'static/situations'), path.join(dist, 'kuvat/liikennetilanteet'), { recursive: true });
   await fs.copyFile(path.join(root, 'static/img/favicon.ico'), path.join(dist, 'favicon.ico'));
   await fs.copyFile(path.join(root, 'static/img/apple-touch-icon.png'), path.join(dist, 'apple-touch-icon.png'));
   await fs.copyFile(path.join(root, 'static/img/icon-512.png'), path.join(dist, 'kuvat/teoriakoe-fi.png'));
@@ -144,6 +146,17 @@ async function writeUnhashedCopies(assets) {
     const name = file.replace(/\.[0-9a-f]{10}(?=\.(css|js|json)$)/, '');
     if (name !== file) await fs.copyFile(path.join(dist, 'assets', file), path.join(dist, 'assets', name));
   }
+}
+
+// A question's picture in the practice test: a sign or a drawing from
+// static/situations/.
+async function practicePicture({ kind, name, alt }, signData) {
+  if (kind === 'merkki') {
+    if (!signData.byCode.has(name)) throw new Error(`unknown sign code ${name}`);
+    return { alt, sign: signData.byCode.get(name) };
+  }
+  if (!(await exists(path.join(root, 'static/situations', `${name}.svg`)))) throw new Error(`no drawing static/situations/${name}.svg`);
+  return { alt, src: `/kuvat/liikennetilanteet/${name}.svg` };
 }
 
 function faqLd(faq) {
@@ -304,6 +317,33 @@ async function main() {
       return href;
     }
   });
+  // The practice test: the questions of content/harjoitus/, one file per topic,
+  // and after them the minitest of the article on the same topic. Road signs
+  // have no article, so their questions link to the sign list.
+  const practice = [];
+  for (const file of await walk(path.join(contentDir, 'harjoitus'))) {
+    const c = await readContent(file);
+    requireFields(c, ['topic', 'perRound']);
+    const { topic, perRound } = c.data;
+    const article = topic === 'signs' ? { url: HUB_URL, title: 'Liikennemerkit' } : topicArticles.get(topic);
+    if (!article) throw new Error(`${c.file}: no article on the topic "${topic}"`);
+    try {
+      const own = render.questions(c.body);
+      for (const q of own) if (q.picture) q.picture = await practicePicture(q.picture, signData);
+      const questions = [...own, ...(pageByUrl.has(article.url) ? render.minitest(pageByUrl.get(article.url).body) : [])];
+      // The page opens with new questions and promises three rounds without
+      // the same question twice.
+      if (own.length < perRound || questions.length < perRound * 3) throw new Error(`${questions.length} questions are too few for ${perRound} per round`);
+      practice.push({ ...article, perRound, questions });
+    } catch (err) {
+      throw new Error(`${c.file}: ${err.message}`);
+    }
+  }
+  practice.flatMap((t) => t.questions).forEach((q, id) => {
+    q.id = id;
+  });
+  urls.practiceData = await assets.json('practice-data', practiceData(practice));
+
   // Templates read the page language from ctx.lang; Swedish and English pages
   // get a copy of ctx with their lang. markdown() uses `this`, so shortcodes see
   // that copy.
@@ -319,6 +359,7 @@ async function main() {
     topicArticles,
     signArticles,
     minitests,
+    practice,
     campaignFor,
     year: new Date().getFullYear(),
     markdown(body, shortcodes = {}) {

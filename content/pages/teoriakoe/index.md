@@ -6,7 +6,7 @@ h1: Teoriakoe
 crumb: Teoriakoe
 lead: Teoriakoe on kuljettajantutkinnon ensimmäinen osa. Tältä sivulta löydät kokeen pisterajat, koepaikat vuodelle 2027 ja oppaat kokeen jokaiseen vaiheeseen.
 published: 2026-11-05
-updated: 2026-12-30
+updated: 2026-12-31
 disclaimer: true
 cta: false
 facts:
@@ -16,6 +16,7 @@ facts:
   - 46 € | kokeen hinta (2027)
   - 1 vuosi | hyväksytty koe voimassa
 guides:
+  - /teoriakoe/harjoitus/ | 30 harjoituskysymystä | Harjoittele ilmaiseksi selaimessa ja näe heti, menikö oikein ja miksi.
   - /teoriakoe/kysymykset/ | Kysymykset ja rakenne | Kolme osiota, montako virhettä saa olla ja millaisia kysymykset ovat.
   - /teoriakoe/varaaminen/ | Koepaikat ja varaaminen 2027 | Kuka järjestää kokeen paikkakunnallasi ja miten aika varataan.
   - /teoriakoe/hinta/ | Teoriakokeen hinta | Koe 46 €, suullinen koe 119 € (2027) ja peruutusmaksu.
@@ -57,7 +58,7 @@ Ajokiellossa olevana et voi osallistua kokeeseen. Jos sinulla on ikäpoikkeuslup
 
 Näet tuloksen ja osakohtaisen palautteen tabletilta heti kokeen jälkeen, ja palaute lähetetään myös sähköpostiisi. Hyväksytyn kokeen jälkeen voit varata ajan ajokokeeseen. Jos koe hylätään, kertaa ne osat, joissa pisteet jäivät vajaiksi, ja varaa uusi koeaika. Lue lisää sivulta [teoriakoe hylätty – mitä seuraavaksi](/teoriakoe/hylatty/).
 
-Teoriakokeeseen valmistaudut parhaiten kertaamalla [liikennesäännöt aiheittain](/liikennesaannot/) ja [liikennemerkit](/liikennemerkit/). [Harjoittele-sivulla](/harjoittele/) on selaimessa toimivat testit, joilla voit kokeilla, mitkä aiheet ovat jo hallussa.
+Teoriakokeeseen valmistaudut parhaiten kertaamalla [liikennesäännöt aiheittain](/liikennesaannot/) ja [liikennemerkit](/liikennemerkit/). Kokeile sitten [30 harjoituskysymyksellä](/teoriakoe/harjoitus/), mitkä aiheet ovat jo hallussa. Muut selaimessa toimivat testit ovat [Harjoittele-sivulla](/harjoittele/).
 
 ## Usein kysytyt kysymykset
 
