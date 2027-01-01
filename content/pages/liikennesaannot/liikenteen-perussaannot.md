@@ -13,11 +13,11 @@ topic: rules
 signs: [C47]
 campaign: saannot-perussaannot
 published: 2026-12-14
-updated: 2026-12-14
+updated: 2027-01-01
 ctaTitle: Harjoittele perussääntöjä tilanteissa
 ctaText: Teoriakoe FI -sovelluksen teoriaosiossa on aihe Liikenteen perussäännöt, ja Pelaa ja opi -kaupungissa harjoittelet muun muassa suuntamerkin antamista ja turvaväliä liukkaalla kadulla. Lataaminen on ilmaista.
 sources:
-  - 'Tieliikennelaki 729/2018, 2–5 §, 18–20 §, 35 §, 47–49 §, 90 §, 94–95 §, 98 §, 160 §, 166–167 §, 171 § ja liite 3 (Finlex, tarkistettu 14.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Tieliikennelaki 729/2018, 2–5 §, 13 §, 18–20 §, 35 §, 47–49 §, 90 §, 94–95 §, 98 §, 160 §, 163–164 §, 166–167 §, 171 § ja liite 3 (Finlex, tarkistettu 1.1.2027) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
 ---
 
 ## Huolellisuus ja varovaisuus
@@ -45,6 +45,14 @@ Ajoneuvolla ajetaan ajoradalla (18 §). Ajorata on ajoneuvoliikenteelle tarkoite
 Kaksisuuntaisella ajoradalla pysyt niin lähellä ajoradan oikeaa reunaa kuin muu liikenne ja olosuhteet huomioon ottaen turvallisesti voit. Ajosuunnat erottava koroke tai muu vastaava laite sivuutetaan sen oikealta puolelta (19 §). Muulla kuin ajoneuvolle tarkoitetulla tien osalla saa ajaa vain tilapäisesti, kun erityiset olosuhteet sitä vaativat eikä siitä aiheudu vaaraa tai huomattavaa haittaa (18 §).
 
 Kun samaan suuntaan on useita ajokaistoja, kaistan valinnasta kerrotaan sivulla [Ohittaminen ja kaistan käyttö](/liikennesaannot/ohittaminen-ja-kaistan-kaytto/).
+
+## Kummalla puolella tietä kävellään ja pyöräillään?
+
+Jalankulkijan paikka on jalkakäytävällä tai pientareella. Jos kumpaakaan ei ole tai niillä ei pääse kunnolla kulkemaan, kävellään pyörätien tai ajoradan reunaa. Ajoradalla kuljetaan **vasenta reunaa**, jolloin näet vastaan tulevat autot. Oikeaa reunaa saa käyttää, jos se on reitin tai muun syyn vuoksi turvallisempaa, ja aina silloin, kun talutat pyörää tai mopoa (13 §).
+
+Pyöräilijä ajaa **oikealla**: pientareella, jos siellä voi ajaa haitatta, ja muuten lähellä ajoradan oikeaa reunaa (18 ja 19 §). Jos ajosuuntaasi on osoitettu [pyörätie](merkki:D5), pyöräillään sitä pitkin. Tien vasemmalla puolella olevaa pyörätietä käytetään, kun se on kaksisuuntainen. Jos muuta pyörätietä ei ole, saat kuitenkin ajaa oikealla pientareella tai ajoradan oikeassa reunassa, kun se on kulkureitin tai muun syyn vuoksi turvallisempaa (liite 3.4). Jalkakäytävällä saa pyöräillä vain alle 12-vuotias, jos siitä ei ole huomattavaa haittaa jalankulkijoille (18 §).
+
+Väärällä puolella kulkemisesta voidaan määrätä liikennevirhemaksu: jalankulkijalle 20 euroa ja pyöräilijälle 60 euroa (163 ja 164 §).
 
 ## Turvaväli edellä ajavaan
 

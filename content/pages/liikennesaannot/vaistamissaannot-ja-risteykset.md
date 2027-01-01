@@ -8,16 +8,16 @@ keyPoints:
   - Ensin noudatetaan liikenteenohjaajaa, sitten liikennevaloja, liikennemerkkejä ja tiemerkintöjä (8 §).
   - Kun valot, merkit tai liikenteenohjaaja eivät ratkaise, väistetään oikealta tulevaa (24 §).
   - Pihasta, pysäköintipaikalta tai huoltoasemalta tielle tuleva väistää kaikkia muita (24 §).
-  - Stop-merkin kohdalla pysähdytään aina, vaikka risteys näyttäisi tyhjältä (liite 3).
+  - Stop-merkin kohdalla pysähdytään aina, vaikka risteys näyttäisi tyhjältä, elleivät liikennevalot ohjaa risteystä (8 § ja liite 3).
 topic: priority
-signs: [B1, B2, B3, B4, B5, B6, B7]
+signs: [B1, B2, B3, B4, B5, B6, B7, H22.1, H23.1, H27]
 campaign: saannot-vaistaminen
 published: 2026-12-08
-updated: 2026-12-14
+updated: 2027-01-01
 ctaTitle: Harjoittele väistämissääntöjä tilanteissa
 ctaText: Teoriakoe FI -sovelluksen teoriaosiossa on aihe Väistämissäännöt ja risteykset, ja Pelaa ja opi -kaupungissa ratkaiset etuajo-oikeustilanteita risteyksissä. Lataaminen on ilmaista.
 sources:
-  - 'Tieliikennelaki 729/2018, 8 §, 10–11 §, 21 §, 24–28 §, 30 §, 48 § ja liite 3 (Finlex, tarkistettu 14.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Tieliikennelaki 729/2018, 8 §, 10–11 §, 21 §, 24–28 §, 30 §, 48 §, 64 § ja liitteet 2–3 (Finlex, tarkistettu 1.1.2027) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
 ---
 
 ## Mikä ratkaisee ensin
@@ -54,6 +54,8 @@ Merkki [B4 Väistämisvelvollisuus kohdattaessa](merkki:B4) velvoittaa antamaan 
 
 > [!MUISTA]
 > kärkikolmio velvoittaa väistämään, ei pysähtymään. Jos risteävällä tiellä ei ole ketään väistettävää, kärkikolmion kohdalta saa jatkaa pysähtymättä. Stop-merkin kohdalla ajoneuvo pysäytetään joka kerta (liite 3).
+
+Merkin alla voi olla lisäkilpi, joka kertoo, ketä väistetään. [H22.1](merkki:H22.1) näyttää paksulla viivalla, mihin suuntaan etuajo-oikeutettu liikenne kulkee, [H23.1](merkki:H23.1) varoittaa kaksisuuntaisesta pyörätiestä ja [H27](merkki:H27) jalkakäytävästä, joka jatkuu sivukadun suun yli.
 
 Väistämisvelvollisuus näytetään muille ajoissa: hidastamalla selvästi tai pysähtymällä (25 §).
 
@@ -111,11 +113,11 @@ Kun valot, merkit tai liikenteenohjaaja eivät ratkaise etuajo-oikeutta, oikealt
 
 ### Pitääkö stop-merkillä pysähtyä, vaikka risteyksessä ei näy ketään?
 
-Pitää. Stop-merkki B6 velvoittaa aina pysäyttämään ajoneuvon pysäytysviivan kohdalle tai, jos viivaa ei ole, ennen risteystä kohtaan, josta näkee risteävään suuntaan.
+Pitää. Stop-merkki B6 velvoittaa aina pysäyttämään ajoneuvon pysäytysviivan kohdalle tai, jos viivaa ei ole, ennen risteystä kohtaan, josta näkee risteävään suuntaan. Toiminnassa olevat liikennevalot menevät kuitenkin merkin edelle (8 §).
 
-### Kumpaa noudatetaan, liikennevaloja vai kärkikolmiota?
+### Kumpaa noudatetaan, liikennevaloja vai stop-merkkiä?
 
-Liikennevaloja. Laki tekee valo-opasteesta ensisijaisen väistämisvelvollisuutta osoittavaan merkkiin nähden. Kun valot eivät ole toiminnassa, noudatetaan merkkiä.
+Liikennevaloja, kun ne toimivat. Vihreällä valolla ajat stop-merkin tai kärkikolmion ohi pysähtymättä, mutta kääntyessäsi väistät yhä esimerkiksi tietä ylittäviä. Kun valot ovat pimeinä tai vilkkuvat keltaisina, merkki ratkaisee: kärkikolmiolla väistät, stop-merkillä pysähdyt ja väistät (8 § sekä liitteet 2 ja 3.2).
 
 ### Kuka väistää liikenneympyrässä?
 
@@ -125,9 +127,17 @@ Ympyrään tuleva väistää ympyrässä jo ajavia, koska tulosuunnissa on kärk
 
 Väistää aina. Kiinteistön pihasta, pysäköintipaikalta tai huoltoasemalta tielle tulevan on väistettävä kaikkia muita tienkäyttäjiä.
 
+### Ketä väistän, kun käännyn oikealle etuajo-oikeutetulta tieltä?
+
+Jalankulkijoita, pyöräilijöitä ja mopoilijoita, jotka ylittävät tietä, jolle käännyt (24 §). Etuajo-oikeus koskee risteävältä tieltä tulevia ajoneuvoja. Se ei poista kääntyvän omaa väistämisvelvollisuutta.
+
 ### Väistääkö vasemmalle kääntyvä vastaantulevaa?
 
 Väistää. Vasemmalle kääntyvän on väistettävä vastaantulevaa liikennettä sekä tietä, jolle hän kääntyy, ylittäviä jalankulkijoita, polkupyöräilijöitä ja mopoilijoita.
+
+### Onko raitiovaunulla aina etuajo-oikeus?
+
+Ei aivan aina. Lähtökohta on, että raitiovaunu pääsee ensin, tuli se oikealta tai vasemmalta (11 §). Jos raitiovaunulla on edessään punainen valo, kärkikolmio tai stop-merkki, se odottaa. Suojatiellä senkin on annettava jalankulkijalle esteetön kulku (64 §).
 
 ### Kuka väistää, kun pyörätieltä tullaan ajoradalle?
 

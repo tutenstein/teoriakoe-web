@@ -10,14 +10,14 @@ keyPoints:
   - Suojatielle ja viiden metrin matkalle ennen sitä ei saa pysäyttää eikä pysäköidä (37 §).
   - Kiekolla aika lasketaan seuraavasta puoli- tai tasatunnista (liite 3).
 topic: parking
-signs: [C37, C38, C39, C40, E2, H18, H19.1, H19.2, H20]
+signs: [C37, C38, C39, C40, E2, H18, H19.1, H19.2, H20, H21, H9.2, H10, H11, H12.7, H17.1, H17.2, H17.3]
 campaign: saannot-pysakointi
 published: 2026-12-08
-updated: 2026-12-14
+updated: 2027-01-01
 ctaTitle: Harjoittele pysäköinnin sääntöjä
 ctaText: Teoriakoe FI -sovelluksessa on teoria-aihe Pysäyttäminen ja pysäköinti, ja Pelaa ja opi -kaupungissa ratkaiset myös pysäköintitilanteita. Lataaminen on ilmaista.
 sources:
-  - 'Tieliikennelaki 729/2018, 2 §, 36–39 §, 42 § ja liite 3 (Finlex, tarkistettu 14.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Tieliikennelaki 729/2018, 2 §, 36–39 §, 42 § ja liite 3 (Finlex, tarkistettu 1.1.2027) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
 ---
 
 ## Pysäyttäminen vai pysäköinti
@@ -78,7 +78,7 @@ Pysäköinnille laki asettaa vielä lisäkieltoja (38 §). Ajoneuvoa ei saa pys�
 
 ## Merkit ja niiden vaikutusalue
 
-Pysäyttämiskielto ja pysäköintikielto ovat voimassa merkin puolella tietä seuraavaan maantien tai kadun risteykseen, seuraavaan merkkiin C37–C44 tai merkillä E2 tai E3 osoitettuun pysäköintipaikkaan asti, ellei lisäkilpi osoita lyhyempää vaikutusaluetta (liite 3).
+Pysäyttämiskielto ja pysäköintikielto ovat voimassa merkin puolella tietä seuraavaan maantien tai kadun risteykseen, seuraavaan merkkiin C37–C44 tai merkillä E2 tai E3 osoitettuun pysäköintipaikkaan asti, ellei lisäkilpi osoita lyhyempää vaikutusaluetta (liite 3). Kilven nuoli näyttää, millä puolella merkkiä kielto on voimassa: [nuolet ylös ja alas H9.2](merkki:H9.2) kummallakin puolella, [nuoli sivulle H10](merkki:H10) nuolen suunnassa, ja [nuoli alaspäin H11](merkki:H11) kertoo kiellon päättyvän.
 
 Pysäyttämiskielto ei koske sitä pysäyttämistä jalkakäytävälle, pyörätielle, linja-auton pysäkille tai raitiovaunun pysäkille, jonka laki muuten sallii. Pysäköintikielto ei koske polkupyörien ja mopojen pysäköintiä jalkakäytävälle ja pyörätielle.
 
@@ -88,14 +88,15 @@ Pysäyttämiskielto ei koske sitä pysäyttämistä jalkakäytävälle, pyörät
 
 Lisäkilpi tarkentaa, milloin ja millä ehdoilla kielto tai pysäköintipaikka on voimassa:
 
-- **Voimassaoloaika (H17).** Kellonajat ilmoitetaan erikseen arkipäiville maanantaista perjantaihin, arkilauantaille sekä sunnuntaille ja juhlapäiville.
+- **Voimassaoloaika H17.** Kellonajat ilmoitetaan erikseen arkipäiville maanantaista perjantaihin ([ilman sulkuja](merkki:H17.1)), arkilauantaille ([suluissa](merkki:H17.2)) sekä sunnuntaille ja juhlapäiville ([punaisella](merkki:H17.3)).
 - **[Aikarajoitus H18](merkki:H18).** Pysäköintikiellon C38 yhteydessä kilvessä ilmoitettua aikaa pidempi pysäköinti on kielletty. Pysäköintipaikan E2 yhteydessä kilpi kertoo pisimmän sallitun pysäköintiajan.
 - **[Pysäköintiajan alkamisen osoittaminen H19](merkki:H19.1).** Moottorikäyttöisessä ajoneuvossa, joka ei ole mopo eikä moottoripyörä, on osoitettava pysäköinnin alkamisaika, käytännössä pysäköintikiekolla. Aikarajoitus lasketaan alkavaksi pysäköinnin alkamista seuraavasta puoli- tai tasatunnista.
 - **[Maksullinen pysäköinti H20](merkki:H20).** Pysäköintikiellon yhteydessä kilpi sallii pysäköinnin, kun maksu on suoritettu, ja pysäköintipaikan yhteydessä se osoittaa paikan maksulliseksi. Jos maksat muualla kuin paikan omaan pysäköintimittariin, pysäköintilippu tai maksulaite asetetaan näkyville tuulilasin tai sivulasin sisäpuolelle. Sähköisesti maksettaessa tätä ei vaadita.
+- **[Latauspaikka H21](merkki:H21).** Pistokkeen kuva pysäköintipaikan merkin alla osoittaa paikan sähkökäyttöisen ajoneuvon lataamista varten.
 
 ## Liikkumisesteisen pysäköintitunnus
 
-Ajoneuvon, jossa on liikkumisesteisen pysäköintitunnus, saa pysäköidä liikennemerkin kiellosta tai rajoituksesta huolimatta maksulliselle paikalle maksamatta, pysäköintikiellon C38 tai pysäköintikieltoalueen C39 kohdalle ja rajoitusta pidemmäksi ajaksi paikalle, jonka enimmäisaikaa on rajoitettu. Pysäköinnin alkamisaikaa ei silloin tarvitse osoittaa. Tunnus ei kuitenkaan oikeuta pysäköimään paikalle, joka on merkitty vain tietyille ajoneuvoille, ja se asetetaan tuulilasin sisäpuolelle niin, että sen voi lukea ulkoa (39 §).
+Ajoneuvon, jossa on liikkumisesteisen pysäköintitunnus, saa pysäköidä liikennemerkin kiellosta tai rajoituksesta huolimatta maksulliselle paikalle maksamatta, pysäköintikiellon C38 tai pysäköintikieltoalueen C39 kohdalle ja rajoitusta pidemmäksi ajaksi paikalle, jonka enimmäisaikaa on rajoitettu. Pysäköinnin alkamisaikaa ei silloin tarvitse osoittaa. Tunnus ei kuitenkaan oikeuta pysäköimään paikalle, joka on merkitty vain tietyille ajoneuvoille, ja se asetetaan tuulilasin sisäpuolelle niin, että sen voi lukea ulkoa (39 §). Tunnuksen haltijoille varatun paikan tunnistat [pyörätuolin kuvasta H12.7](merkki:H12.7).
 
 Muut lisäkilvet ovat ryhmäsivulla [Lisäkilvet](/liikennemerkit/lisakilvet/). Pihakadulla ja kävelykadulla pysäköinnille on omat sääntönsä, joista kerrotaan sivulla [Pihakatu, pyöräkatu ja kävelykatu](/liikennesaannot/pihakatu-pyorakatu-ja-kavelykatu/).
 
@@ -108,6 +109,14 @@ Saa. Lyhytaikainen seisahdus ajoneuvoon nousemista, siitä poistumista tai kuorm
 ### Kuinka lähelle suojatietä saa pysäköidä?
 
 Viiden metrin matkalle ennen suojatietä ei saa pysäyttää eikä pysäköidä. Suojatielle itselleen ei saa jättää ajoneuvoa lainkaan.
+
+### Saako heti suojatien jälkeen pysäköidä?
+
+Saa, jos mikään muu kielto ei estä sitä. Laki kieltää pysäköinnin suojatiellä ja viiden metrin matkalla ennen sitä, mutta suojatien jälkeiselle osuudelle ei ole säädetty etäisyyttä. Kun suojatie on risteyksessä, muista toinen raja: risteävän ajoradan reunaan jätetään vähintään viisi metriä (37 §).
+
+### Kuinka lähelle tasoristeystä saa pysäköidä?
+
+Rautatien tasoristeykseen jätetään vähintään 30 metriä, ja matka lasketaan radan kummallakin puolella (38 §). Lyhyt seisahdus matkustajan jättämistä varten ei ole pysäköintiä, mutta sekään ei saa haitata kiskoliikennettä eikä vaarantaa turvallisuutta (37 §).
 
 ### Mihin asti pysäköintikieltomerkki on voimassa?
 

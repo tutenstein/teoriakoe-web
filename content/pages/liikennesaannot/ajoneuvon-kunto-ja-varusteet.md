@@ -1,6 +1,6 @@
 ---
 title: 'Ajoneuvon kunto ja varusteet: katsastus, kuorma ja hinaus'
-description: Kuka vastaa auton kunnosta, mitä varusteita autossa on oltava, milloin henkilöauto katsastetaan sekä miten kuorma varmistetaan ja autoa hinataan.
+description: Auton pakolliset varusteet, katsastusvälit, ajoneuvon suurimmat sallitut mitat, kuorman ylitys ja hinaaminen ajoneuvolain ja tieliikennelain mukaan.
 h1: Ajoneuvon kunto ja varusteet
 crumb: Ajoneuvon kunto ja varusteet
 lead: Ajoneuvon on oltava liikennekelpoinen joka kerta, kun sillä ajetaan, ja vastuu siitä on myös kuljettajalla. Tällä sivulla ovat ajoneuvolain ja tieliikennelain säännöt varusteista, katsastuksesta, kuormaamisesta ja hinaamisesta.
@@ -12,12 +12,12 @@ keyPoints:
 topic: vehicle
 campaign: saannot-ajoneuvo
 published: 2026-12-15
-updated: 2026-12-15
+updated: 2027-01-01
 ctaTitle: Kertaa ajoneuvoa koskevat säännöt
 ctaText: Teoriakoe FI -sovelluksen teoriaosiossa on aihe Ajoneuvon kunto ja varusteet, ja jokaisesta sovelluksen 14 teoria-aiheesta on tiivis yhteenveto. Lataaminen on ilmaista.
 sources:
   - 'Ajoneuvolaki 82/2021, 12–13 §, 44 §, 149–151 §, 159 § ja 198 § (Finlex, tarkistettu 15.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2021/82'
-  - 'Tieliikennelaki 729/2018, 6 §, 13 §, 56–57 §, 101 §, 107–110 § ja 182 § (Finlex, tarkistettu 15.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Tieliikennelaki 729/2018, 6 §, 13 §, 56–57 §, 101 §, 107–110 §, 125–126 §, 168 §, 182 § ja liitteet 3.9 ja 7.1–7.2 (Finlex, tarkistettu 1.1.2027) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
   - 'Traficom: Katsastusajankohdat ajoneuvoluokittain (sivu päivitetty 10.2.2026, tarkistettu 15.12.2026) | https://www.traficom.fi/fi/autoilijat/katsastus/katsastusajankohdat-ajoneuvoluokittain'
 ---
 
@@ -89,6 +89,27 @@ Jos kuorma ulottuu eteen ajoneuvon ääriviivan ulkopuolelle tai taakse yli metr
 
 Keskiakseliperävaunu kuormataan niin, että se painaa vetoauton kytkentälaitetta alaspäin. Voima saa olla enintään 10 prosenttia perävaunun akseleille sallitusta massasta tai 1 000 kg, sen mukaan kumpi on pienempi (108 §). Perävaunun kanssa sallitut nopeudet ovat sivulla [Nopeusrajoitukset](/liikennesaannot/nopeusrajoitukset/).
 
+Kuormausvirheestä voidaan määrätä 140 euron liikennevirhemaksu, kun rikkomus on vähäinen (168 §).
+
+## Ajoneuvon suurimmat sallitut mitat
+
+Auto ja perävaunu saavat olla enintään 4,40 metriä korkeita. Henkilöauton ja linja-auton suurin leveys on 2,55 metriä, muiden autojen ja perävaunujen 2,60 metriä. Pituus riippuu ajoneuvosta ja yhdistelmästä (125–126 § ja liitteet 7.1–7.2):
+
+| Ajoneuvo tai yhdistelmä | Pituus enintään |
+| --- | --- |
+| Henkilö-, paketti- ja kuorma-auto | 13,00 m |
+| Linja-auto | 13,50 m, vähintään kolmiakselisena 15,00 m |
+| Nivelbussi, jossa on yksi nivel | 18,75 m |
+| Henkilö- tai pakettiauto ja muu perävaunu kuin puoliperävaunu | 18,75 m |
+| Kuorma-auto ja keskiakseliperävaunu | 20,75 m |
+| Henkilö-, paketti- tai kevyempi kuorma-auto (N2-luokka) ja puoliperävaunu | 16,50 m |
+| Raskas kuorma-auto (N3-luokka) ja puoliperävaunu | 23,00 m |
+| Kuorma-auto ja yksi tai useampi muu perävaunu | 34,50 m |
+
+Yli 22 metriä pitkä yhdistelmä saa olla vain 2,55 metriä leveä, ellei se ole lämpöeristetty. Eteen tai taakse ulottuva kuorma ei saa venyttää ajoneuvoa yli sallitun pituuden (107 §).
+
+Este, jonka alikulkukorkeus on alle 4,4 metriä, merkitään [korkeusmerkillä I8](merkki:I8). Tiekohtaiset rajat näet merkeistä [C21 leveys](merkki:C21), [C22 korkeus](merkki:C22) ja [C23 pituus](merkki:C23).
+
 ## Hinaaminen
 
 > [!SÄÄNTÖ] 56 §
@@ -128,6 +149,14 @@ Saa. Kun määräaika on umpeutunut, auto on käyttökiellossa, mutta katsastuks
 ### Mistä näen, milloin autoni on katsastettava?
 
 Traficomin mukaan seuraavan katsastuksen ajankohta näkyy katsastustodistuksessa, rekisteröintitodistuksen teknisessä osassa ja Traficomin Oma asiointi -palvelussa.
+
+### Kuinka paljon kuorma saa ylittää auton?
+
+Edessä enintään metrin ja takana enintään kaksi metriä auton uloimmasta osasta. Sivuille kuorma ei yleensä saa ulottua korin tai kuormatilan ulkopuolelle. Kun kuorma ulottuu auton eteen tai yli metrin taakse, sen päähän kiinnitetään vähintään 30 × 30 cm:n kokoinen punainen tai punakeltainen lippu. Pimeällä ja hämärässä tarvitaan lisäksi valaisin ja heijastin (107 ja 110 §).
+
+### Mikä on ajoneuvon suurin sallittu korkeus?
+
+4,40 metriä. Raja on sama henkilöautolla, kuorma-autolla, linja-autolla ja perävaunulla (126 § ja liite 7.2).
 
 ### Kuinka pitkällä köydellä autoa saa hinata?
 

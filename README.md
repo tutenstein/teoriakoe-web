@@ -315,18 +315,18 @@ now has an article:
 
 | Article | Topic | Sections | Signs that link to it |
 |---|---|---|---|
-| `/liikennesaannot/vaistamissaannot-ja-risteykset/` | `priority` | 8, 10–11, 21, 24–28, 30, 48 § and annex 3 | B1–B7 |
-| `/liikennesaannot/pysayttaminen-ja-pysakointi/` | `parking` | 2, 36–39, 42 § and annex 3 | C37–C40, E2, H18, H19.1, H19.2, H20 |
-| `/liikennesaannot/pihakatu-pyorakatu-ja-kavelykatu/` | `vulnerable` | 2, 14, 24, 43–45, 64 § and annex 3 | E24–E29 |
-| `/liikennesaannot/liikenteen-perussaannot/` | `rules` | 2–5, 18–20, 35, 47–49, 90, 94–95, 98, 160, 166–167, 171 § and annex 3 | C47 |
-| `/liikennesaannot/nopeusrajoitukset/` | `speed` | 2, 5, 9, 20, 58, 99, 101–102, 160, 165 §, annex 3 and annexes 5.1–5.2 | C32–C35, D10, D11, E22, E23 |
-| `/liikennesaannot/ohittaminen-ja-kaistan-kaytto/` | `overtaking` | 19–21, 27, 31–33, 35, 47–48, 61 §, annex 3 and annex 4.1 | C28–C31, E30, F8.1, F8.2 |
+| `/liikennesaannot/vaistamissaannot-ja-risteykset/` | `priority` | 8, 10–11, 21, 24–28, 30, 48, 64 § and annexes 2–3 | B1–B7, H22.1, H23.1, H27 |
+| `/liikennesaannot/pysayttaminen-ja-pysakointi/` | `parking` | 2, 36–39, 42 § and annex 3 | C37–C40, E2, H9.2, H10, H11, H12.7, H17.1–H17.3, H18–H21 |
+| `/liikennesaannot/pihakatu-pyorakatu-ja-kavelykatu/` | `vulnerable` | 2, 14, 24, 43–45, 64 § and annexes 3.5 and 3.8 | E24–E29, H25 |
+| `/liikennesaannot/liikenteen-perussaannot/` | `rules` | 2–5, 13, 18–20, 35, 47–49, 90, 94–95, 98, 160, 163–164, 166–167, 171 § and annex 3 | C47 |
+| `/liikennesaannot/nopeusrajoitukset/` | `speed` | 2, 5, 9, 20, 58, 99, 101–102, 104, 160, 165 §, annex 3 and annexes 5.1–5.2, plus two Liikenneturva pages on wet roads and tyres | C32–C35, D10, D11, E22, E23 |
+| `/liikennesaannot/ohittaminen-ja-kaistan-kaytto/` | `overtaking` | 19–21, 27, 31–33, 35, 37, 47–48, 61, 166 §, annex 3 and annex 4.1 | C28–C31, E9.1, E9.2, E30, F8.1, F8.2 |
 | `/liikennesaannot/moottoritie-ja-moottoriliikennetie/` | `motorway` | 2, 4, 9, 25, 35, 37, 48, 51, 57–62, 163 §, annex 3 and annex 5.1 | E15–E18, E21 |
-| `/liikennesaannot/liikennevalot-ja-liikenteenohjaus/` | `signals` | 2, 5, 8, 10–11, 24, 65, 69, 74 §, annexes 1–3 and annex 4.2 | A23 |
+| `/liikennesaannot/liikennevalot-ja-liikenteenohjaus/` | `signals` | 2, 5, 8, 10–11, 24, 29, 65, 69, 74, 156 §, annexes 1–3 and annex 4.2 | A23 |
 | `/liikennesaannot/tiemerkinnat/` | `markings` | 2, 8, 35, 37, 84–87, 160, 164, 166, 195 § and annexes 4.1–4.3 | none |
 | `/liikennesaannot/talviajo/` | `winter` | 5, 49, 104–106 § and annex 3, plus two Traficom pages on tyres | A13, C48 |
 | `/liikennesaannot/kuljettajan-kunto/` | `fitness` | 6 a, 17, 17 a, 37, 183, 183 a §, Criminal Code chapter 23 sections 3, 4, 8, 9 and 12, Driving Licence Act sections 4, 17, 20–21 and 64 | none |
-| `/liikennesaannot/ajoneuvon-kunto-ja-varusteet/` | `vehicle` | 6, 13, 56–57, 101, 107–110, 182 §, Vehicle Act sections 12–13, 44, 149–151, 159 and 198, plus Traficom's page on inspection intervals | none |
+| `/liikennesaannot/ajoneuvon-kunto-ja-varusteet/` | `vehicle` | 6, 13, 56–57, 101, 107–110, 125–126, 168, 182 § and annexes 3.9 and 7.1–7.2, Vehicle Act sections 12–13, 44, 149–151, 159 and 198, plus Traficom's page on inspection intervals | none |
 | `/liikennesaannot/onnettomuudet-ja-ensiapu/` | `accident` | 7, 51, 57 § and annex 3, Rescue Act section 3, Criminal Code chapter 21 section 15 and chapter 23 section 11, plus five Finnish Red Cross first aid pages | G9, G21, G22, H26 |
 | `/liikennesaannot/ymparisto-ja-taloudellinen-ajo/` | `eco` | 6, 54–55 §, plus Motiva's page on energy-efficient driving | none |
 

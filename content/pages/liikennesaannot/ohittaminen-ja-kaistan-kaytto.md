@@ -10,14 +10,14 @@ keyPoints:
   - Vastaantulevien puolelta ohitettava ei saa lisätä nopeuttaan eikä muuten vaikeuttaa ohitusta (33 §).
   - Useasta kaistasta käytetään oikeanpuoleisinta, eikä kaistaa vaihdeta tarpeettomasti (19 §).
 topic: overtaking
-signs: [C28, C29, C30, C31, E30, F8.1, F8.2]
+signs: [C28, C29, C30, C31, E9.1, E9.2, E30, F8.1, F8.2]
 campaign: saannot-ohittaminen
 published: 2026-12-14
-updated: 2026-12-14
+updated: 2027-01-01
 ctaTitle: Harjoittele ohitus- ja kaistapäätöksiä
 ctaText: Teoriakoe FI -sovelluksen teoriaosiossa on aihe Ohittaminen ja kaistan käyttö, ja Pelaa ja opi -kaupungissa ratkaiset ohitus- ja kaistanvaihtotilanteita. Lataaminen on ilmaista.
 sources:
-  - 'Tieliikennelaki 729/2018, 19–21 §, 27 §, 31–33 §, 35 §, 47–48 §, 61 §, liite 3 ja liite 4.1 (Finlex, tarkistettu 14.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Tieliikennelaki 729/2018, 19–21 §, 27 §, 31–33 §, 35 §, 37 §, 47–48 §, 61 §, 166 §, liite 3 ja liite 4.1 (Finlex, tarkistettu 1.1.2027) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
 ---
 
 ## Ohittaminen tapahtuu vasemmalta
@@ -90,6 +90,23 @@ Kääntymistä varten ryhmityt hyvissä ajoin. Oikealle kääntyessäsi siirryt 
 
 Keskiviiva ja ajokaistaviiva ovat valkoisia katkoviivoja, joiden päällä ei saa ajaa jatkuvasti (liite 4.1).
 
+## Linja-autokaista: kuka saa ajaa ja milloin?
+
+Merkki [E9.1](merkki:E9.1) varaa kaistan linja-autoille. Jos merkissä lukee TAXI ([E9.2](merkki:E9.2)), kaista on avoinna myös takseille (liite 3.5):
+
+| Ajoneuvo | Saako ajaa linja-autokaistalla? |
+| --- | --- |
+| Linja-auto, raitiovaunu, hälytysajoneuvo ja poliisi virkatehtävässä | Saa |
+| Taksi | Saa, jos merkissä lukee TAXI |
+| Polkupyörä ja mopo | Saa, kun kaista on ajoradan oikeassa reunassa |
+| Henkilöauto, pakettiauto ja moottoripyörä | Vain ryhmittyäkseen kääntymistä varten |
+
+{{merkit:E9.1,E9.2}}
+
+Katso myös lisäkilpi. Se voi sallia kaistan muille ajoneuvoille tai rajata ajan, jolloin kaista on varattu. [Aika ilman sulkuja](merkki:H17.1) koskee arkipäiviä maanantaista perjantaihin ja [aika suluissa](merkki:H17.2) arkilauantaita. Kilven aikojen ulkopuolella kaistalla saavat ajaa kaikki. Jos lisäkilpeä ei ole, kaista on varattu koko ajan.
+
+Varaus jatkuu seuraavaan risteykseen, ellei päättymismerkki lopeta sitä aiemmin. Luvattomasta ajamisesta linja-autokaistalla voidaan määrätä 100 euron liikennevirhemaksu (166 §), ja kaistalle pysäyttäminenkin on kielletty (37 §).
+
 ## Kaistanvaihto ja kaistan päättyminen
 
 > [!SÄÄNTÖ] 35 §
@@ -125,6 +142,10 @@ Taajamassa ei risteyksessä eikä juuri ennen sitä. Taajaman ulkopuolella kielt
 ### Mitä vuorottelu tarkoittaa?
 
 Merkin E30 kohdalla kahden yhdistyvän kaistan ajoneuvot siirtyvät vuorotellen jatkuvalle kaistalle.
+
+### Saako henkilöautolla ajaa linja-autokaistalla?
+
+Vain ryhmittyäkseen kääntymistä varten tai silloin, kun lisäkilven osoittama aika ei ole voimassa. Ruuhkan ohittaminen linja-autokaistaa pitkin on kielletty.
 
 ### Saako ohitettava kiihdyttää?
 

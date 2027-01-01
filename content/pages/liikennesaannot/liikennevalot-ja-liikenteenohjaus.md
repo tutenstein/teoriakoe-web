@@ -13,11 +13,11 @@ topic: signals
 signs: [A23]
 campaign: saannot-liikennevalot
 published: 2026-12-14
-updated: 2026-12-14
+updated: 2027-01-01
 ctaTitle: Harjoittele liikennevalotilanteita
 ctaText: Teoriakoe FI -sovelluksen teoriaosiossa on aihe Liikennevalot ja liikenteenohjaus, ja Pelaa ja opi -kaupungissa ratkaiset tilanteita keltaisen ja vilkkuvan keltaisen valon kanssa. Lataaminen on ilmaista.
 sources:
-  - 'Tieliikennelaki 729/2018, 2 §, 5 §, 8 §, 10–11 §, 24 §, 65 §, 69 §, 74 §, liitteet 1–3 ja liite 4.2 (Finlex, tarkistettu 14.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Tieliikennelaki 729/2018, 2 §, 5 §, 8 §, 10–11 §, 24 §, 29 §, 65 §, 69 §, 74 §, 156 §, liitteet 1–3 ja liite 4.2 (Finlex, tarkistettu 1.1.2027) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
 ---
 
 ## Kuka saa ohjata liikennettä
@@ -89,6 +89,21 @@ Kaistojen yläpuolisissa opastimissa valot tarkoittavat seuraavaa (liite 2):
 
 Kun raitiovaunu- ja linja-autoliikennettä ohjataan muusta liikenteestä erillään, voidaan käyttää valkoista valoa näyttävää joukkoliikenneopastinta. Sen S-kirjain vastaa punaista, vaakaviiva keltaista ja nuoli vihreää valoa (liite 2).
 
+## Keltainen vilkkuvalo ajoneuvon katolla
+
+Katolla vilkkuva keltainen valo varoittaa ajoneuvosta, joka liikkuu hitaasti, on tavallista leveämpi tai tekee työtä tiellä. Hidasta, katso, mitä ajoneuvo on tekemässä, ja ohita vasta, kun se on turvallista. Keltainen valo ei anna etuajo-oikeutta, joten tavalliset väistämissäännöt ovat voimassa.
+
+Laki kutsuu valoa ruskeankeltaiseksi varoitusvalaisimeksi. Sitä on käytettävä (156 §):
+
+- hinausautossa, kun ajoneuvon nostaminen tai vetäminen voi vaarantaa muuta liikennettä
+- tienpitoon käytettävässä autossa, traktorissa ja moottorityökoneessa, esimerkiksi aura-autossa
+- tiellä tehtävässä työssä traktorissa ja moottorityökoneessa
+- traktorissa, jossa on yli kolme metriä leveä hinattava ajoneuvo tai työväline.
+
+Valoa saa käyttää tarvittaessa myös esimerkiksi tiepalvelun ajoneuvossa, yli kolme metriä leveässä traktorin perävaunussa, koulukuljetuksessa oppilaiden noustessa kyytiin tai poistuessa sekä ajoneuvossa, joka on pysäytetty kuormausta varten niin, että sen ohi pääsee vain vastaantulevien kaistaa pitkin (156 §). Pysäytettyä koulukuljetusautoa lähestytään erityisen varovasti (29 §).
+
+Sininen vilkkuvalo on eri asia. Sitä käyttävät hälytysajoneuvot ja viranomaiset, kuten poliisi, Tulli ja Rajavartiolaitos (156 §).
+
 ## Hälytysajoneuvo ja tasoristeys
 
 Hälytysajoneuvolle, joka antaa hälytysääni- ja -valomerkkejä, on annettava esteetön kulku myös valo-ohjatussa risteyksessä (10 §). Tilanne on kuvattu tarkemmin sivulla [Väistämissäännöt ja risteykset](/liikennesaannot/vaistamissaannot-ja-risteykset/).
@@ -115,9 +130,9 @@ Vain, jos olet valon vaihtuessa niin lähellä, ettei ajoneuvoa voi enää pysä
 
 Valo vaihtuu pian vihreäksi. Punainen palaa kuitenkin yhä, joten pysäytysviivan ohi ei vielä saa ajaa.
 
-### Kumpaa noudatetaan, poliisia vai liikennevaloja?
+### Kumpaa noudatetaan valo-ohjatussa risteyksessä, poliisin käsimerkkejä vai liikennevaloja?
 
-Poliisia. Liikenteenvalvojan ja muun liikenteenohjaajan merkkiä noudatetaan ensisijaisesti.
+Poliisin käsimerkkejä. Kohotettu käsi pysäyttää, vaikka valo olisi vihreä, ja viittova käsi antaa luvan jatkaa, vaikka valo olisi punainen. Suojatiellä olevalle tai sinne menevälle jalankulkijalle annat silloinkin esteettömän kulun. Kääntyessäsi väistät lisäksi risteävän tien ylittäjiä ja vasemmalle kääntyessäsi myös vastaan tulevia (8 § ja liite 1).
 
 ### Saako punaisella valolla kääntyä oikealle?
 
@@ -126,6 +141,10 @@ Ei. Punainen valo kieltää ajamasta pääopastimen ja pysäytysviivan ohi kää
 ### Mitä vilkkuva keltainen valo tarkoittaa?
 
 Erityistä varovaisuutta. Etuajo-oikeus ratkeaa silloin liikennemerkkien ja yleisten väistämissääntöjen mukaan.
+
+### Mitä keltainen vilkkuvalo ajoneuvon katolla tarkoittaa?
+
+Se varoittaa esimerkiksi hinausautosta, aura-autosta, tietyökoneesta tai yli kolme metriä leveästä traktorin työvälineestä. Hidasta ja ohita varovasti. Etuajo-oikeutta keltainen valo ei anna.
 
 ### Mitä jalankulkijan vilkkuva vihreä valo tarkoittaa?
 

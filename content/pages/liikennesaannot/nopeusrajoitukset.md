@@ -13,11 +13,13 @@ topic: speed
 signs: [C32, C33, C34, C35, D10, D11, E22, E23]
 campaign: saannot-nopeus
 published: 2026-12-14
-updated: 2026-12-14
+updated: 2027-01-01
 ctaTitle: Opettele nopeusrajoitukset ja merkit
 ctaText: Teoriakoe FI -sovelluksen teoriaosiossa on aihe Nopeusrajoitukset, ja nopeusrajoitusmerkit löytyvät sovelluksen kaikkien 373 merkin muistikorteista. Lataaminen on ilmaista.
 sources:
-  - 'Tieliikennelaki 729/2018, 2 §, 5 §, 9 §, 20 §, 58 §, 99 §, 101–102 §, 160 §, 165 §, liite 3 ja liitteet 5.1–5.2 (Finlex, tarkistettu 14.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Tieliikennelaki 729/2018, 2 §, 5 §, 9 §, 20 §, 58 §, 99 §, 101–102 §, 104 §, 160 §, 165 §, liite 3 ja liitteet 5.1–5.2 (Finlex, tarkistettu 1.1.2027) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Liikenneturva: Vaikeat ajo-olosuhteet (tarkistettu 1.1.2027) | https://www.liikenneturva.fi/liikenteessa/poikkeustilanteet/liukkaus-ja-talvikeli/vaikeat-ajo-olosuhteet/'
+  - 'Liikenneturva: Auton renkaiden vaihtovinkit (tarkistettu 1.1.2027) | https://www.liikenneturva.fi/liikenteessa/poikkeustilanteet/ajoneuvon-kunto-ja-varusteet/auton-renkaiden-vaihtovinkit/'
 ---
 
 ## Yleisrajoitukset 50 ja 80 km/h
@@ -68,6 +70,16 @@ Rajoitus on yläraja. Nopeus ja etäisyys muihin on sovitettava tien kuntoon, s�
 > liian suuri nopeus voi olla myös rajoitusta pienempi. Jos et pystyisi pysäyttämään ajoneuvoa näkemälläsi tieosuudella, ajat tilanteeseen nähden liian lujaa (5 §).
 
 Toisaalta laki kieltää ajamasta aiheettoman hitaasti (20 §). Hitaampi nopeus tarvitsee siis syyn, kuten huonon kelin, heikon näkyvyyden tai ajoneuvon oman enimmäisnopeuden.
+
+## Märkä tie ja vesiliirto
+
+Vesiliirrossa rengas nousee vesikerroksen päälle ja menettää otteen tiestä, eikä auto enää tottele rattia. Vaara kasvaa, kun vettä on paljon, vauhti on kova tai renkaat ovat kuluneet. Näin toimit Liikenneturvan ohjeiden mukaan:
+
+- **Ennen liirtoa:** aja hiljempaa ja vältä ajamista urissa. Älä aja vesilammikkoon tai vedellä täyttyneeseen ajouraan kovalla vauhdilla.
+- **Liirron aikana:** nosta jalka kaasulta ja odota, että vauhti laskee. Älä käännä rattia voimakkaasti.
+- **Renkaat:** kesärenkaan urasyvyyden on oltava vähintään 1,6 millimetriä (104 §), mutta pito vesikelillä heikkenee jo ennen tätä rajaa.
+
+Laissa ei ole erillistä nopeusrajaa märälle tielle. Kuljettaja arvioi sopivan nopeuden itse, ja se voi olla selvästi rajoitusta pienempi (5 §).
 
 ## Vähimmäisnopeus
 
@@ -120,6 +132,10 @@ Taajamamerkin E22 jälkeen ajetaan enintään 50 km/h ja taajaman ulkopuolella e
 ### Kuinka pitkään nopeusrajoitusmerkki on voimassa?
 
 Rajoitus koskee tietä, jolle merkki on asetettu, kunnes seuraava merkki lopettaa sen. Tällainen on uusi rajoitus, rajoituksen päättyminen, nopeusrajoitusalue, taajaman alku tai loppu sekä pihakadun tai kävelykadun merkki.
+
+### Mikä on sivutien nopeusrajoitus, kun päätiellä saa ajaa 100 km/h?
+
+Päätien rajoitus ei seuraa sinua sivutielle, sillä merkki C32 koskee vain tietä, jolle se on asetettu. Jos sivutiellä ei ole omaa merkkiä eikä se kuulu [nopeusrajoitusalueeseen C34](merkki:C34), taajaman ulkopuolella ajetaan enintään 80 km/h ja taajamassa enintään 50 km/h (9 § ja liite 3.3).
 
 ### Saako henkilöautolla ja peräkärryllä ajaa 100 km/h?
 

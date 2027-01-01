@@ -1,11 +1,11 @@
 ---
 title: Muut liikenteenohjausmerkit – sulkulaitteet ja reunamerkit
-description: Muut liikenteenohjausmerkit (I): sulkuaidat ja -pylväät, kaarteen suuntamerkit, reunapaalut, korkeusmerkit ja automaattisen liikennevalvonnan merkki.
+description: Mitä sulkupuomin vilkkuva valo ja mutkan mustakeltaiset nuolet tarkoittavat? Ryhmän I merkit: sulkuaidat, reunapaalut, korkeusmerkit ja liikennevalvonta.
 h1: Muut liikenteenohjausmerkit
 lead: Ryhmän I merkit ohjaavat ajolinjaa ja tehostavat esteiden näkyvyyttä. Mukana on myös merkkejä, jotka kertovat valvonnasta, poronhoitoalueesta ja Suomen yleisistä nopeusrajoituksista.
-updated: 2026-11-05
+updated: 2027-01-01
 sources:
-  - Tieliikennelaki 729/2018, 83 § ja liite 3.9 (Finlex) | https://www.finlex.fi/fi/lainsaadanto/2018/729
+  - Tieliikennelaki 729/2018, 5 §, 11 §, 83 § ja liite 3.9 (Finlex, tarkistettu 1.1.2027) | https://www.finlex.fi/fi/lainsaadanto/2018/729
 ---
 
 ## Mitä ryhmän merkit tarkoittavat
@@ -14,9 +14,27 @@ Tieliikennelain 83 §:n mukaan muiden liikenteenohjaukseen tarkoitettujen merkki
 
 ## Sulkulaitteet ja ajolinjan ohjaus
 
-[Sulkuaidoilla](merkki:I2.1), [sulkupylväillä](merkki:I3.1) ja [sulkukartioilla](merkki:I4) suljetaan tie tai sen osa tai ohjataan liikenne halutulle ajolinjalle. Tielle asetettavat sulkulaitteet ovat punakeltaisia, ja niissä voi olla vilkkuva tai kiinteä keltainen valo. Jos tie on suljettu ajoneuvoliikenteeltä, laitteissa voidaan käyttää kiinteää punaista valoa. Esimerkiksi tietyömaalla sulkulaitteet kertovat, mitä kautta ohi ajetaan, ja niitä on noudatettava.
+[Sulkuaidoilla](merkki:I2.1), [sulkupylväillä](merkki:I3.1) ja [sulkukartioilla](merkki:I4) suljetaan tie tai sen osa tai ohjataan liikenne halutulle ajolinjalle. Tielle asetettavat sulkulaitteet ovat punakeltaisia. Esimerkiksi tietyömaalla ne kertovat, mitä kautta ohi ajetaan, ja niitä on noudatettava.
 
-Kiinteiden esteiden ja kaarteiden merkit ovat mustakeltaisia. [Taustamerkki I5](merkki:I5) osoittaa poikkeuksellisen jyrkän kaarteen, yllättävän suunnanmuutoksen tai T-risteyksen, ja [kaarteen suuntamerkkiä I6](merkki:I6) käytetään kaarteessa, joka jyrkkenee loppua kohti. [Korkeusmerkki I8](merkki:I8) varoittaa esteestä, jonka alikulkukorkeus on alle 4,4 metriä.
+Kiinteät esteet merkitään mustakeltaisella. [Korkeusmerkki I8](merkki:I8) varoittaa esteestä, jonka alikulkukorkeus on alle 4,4 metriä.
+
+## Vilkkuva valo sulkupuomissa tai sulkuaidassa
+
+Sulkulaitteessa voi olla keltainen tai punainen valo (liite 3.9):
+
+- **Keltainen valo** varoittaa sulkulaitteesta. Se voi vilkkua tai palaa tasaisesti. Hidasta ja seuraa laitteiden osoittamaa ajolinjaa. Jos laite sulkee koko tien, valitse toinen reitti, vaikka valo olisi keltainen.
+- **Kiinteä punainen valo** tarkoittaa, että tie on suljettu ajoneuvoliikenteeltä. Etsi toinen reitti.
+
+Tasoristeyksen puomi on eri asia. Kun puomi on alhaalla tai liikkuu tai valo-opaste käskee pysähtyä, odotat turvallisella etäisyydellä radasta (11 §).
+
+## Mustakeltaiset nuolet mutkassa
+
+Mutkan ulkoreunassa olevat nuolenkärjet osoittavat, mihin suuntaan tie kääntyy. Kilpiä on kahdenlaisia:
+
+- **[Taustamerkki I5](merkki:I5)** on leveä kilpi, jossa on monta nuolenkärkeä vierekkäin. Se varoittaa poikkeuksellisen jyrkästä kaarteesta tai yllättävästä suunnanmuutoksesta. T-risteyksessä sama kilpi voi olla vastapäätä päättyvää tietä.
+- **[Kaarteen suuntamerkki I6](merkki:I6)** on kilpi, jossa on yksi nuolenkärki. Sitä käytetään kaarteessa, joka jyrkkenee loppua kohti.
+
+Nuolet eivät määrää nopeutta, mutta ne kertovat, että vauhtia on syytä laskea jo ennen mutkaa (5 §). Tilapäisissä liikennejärjestelyissä nuolet ovat punakeltaisia.
 
 ## Valvontaa ja tiedotusta koskevat merkit
 

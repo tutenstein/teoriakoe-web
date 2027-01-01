@@ -1,6 +1,6 @@
 ---
 title: 'Pihakatu, pyöräkatu ja kävelykatu: kuka väistää?'
-description: Pihakadulla, kävelykadulla ja pyöräkadulla on omat sääntönsä nopeudesta, väistämisestä ja pysäköinnistä. Katso erot taulukosta tieliikennelain mukaan.
+description: Pihakadun ja kävelykadun nopeusrajoitus on 20 km/h, ja pyöräkadulla ajetaan pyöräilijöiden vauhtia. Katso taulukosta, kuka väistää ja minne saa pysäköidä.
 h1: Pihakatu, pyöräkatu ja kävelykatu
 crumb: Pihakatu, pyöräkatu ja kävelykatu
 lead: Kolme katutyyppiä, joilla autoilija on vieraana. Tältä sivulta näet, kuka väistää, kuinka lujaa saa ajaa ja minne saa pysäköidä.
@@ -10,14 +10,14 @@ keyPoints:
   - Pihakadulla ja pyöräkadulla pysäköidään pääsääntöisesti vain merkitylle paikalle (43 ja 45 §).
   - Pihakadulta tai kävelykadulta tielle tuleva väistää kaikkia muita (24 §).
 topic: vulnerable
-signs: [E24, E25, E26, E27, E28, E29]
+signs: [E24, E25, E26, E27, E28, E29, H25]
 campaign: saannot-pihakatu
 published: 2026-12-08
-updated: 2026-12-14
+updated: 2027-01-01
 ctaTitle: Harjoittele jalankulkijoita ja pyöräilijöitä koskevia sääntöjä
 ctaText: Teoriakoe FI -sovelluksen teoriaosiossa on aihe Jalankulkijat ja pyöräilijät, ja Pelaa ja opi -kaupungissa ratkaiset tilanteita jalankulkijoiden ja pyöräilijöiden kanssa. Lataaminen on ilmaista.
 sources:
-  - 'Tieliikennelaki 729/2018, 2 §, 14 §, 24 §, 43–45 §, 64 § ja liite 3 (Finlex, tarkistettu 14.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Tieliikennelaki 729/2018, 2 §, 14 §, 24 §, 43–45 §, 64 § ja liitteet 3.5 ja 3.8 (Finlex, tarkistettu 1.1.2027) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
 ---
 
 ## Kolme katua, kolme sääntökokonaisuutta
@@ -48,7 +48,7 @@ Pysäköinti on sallittu vain merkityllä pysäköintipaikalla. Polkupyörän ja
 
 ## Kävelykatu
 
-Kävelykadullakin jalankulkija saa kulkea kaikkialla (14 §), ja ajoneuvon on annettava hänelle esteetön kulku. Moottoriajoneuvolla kävelykadulle saa ajaa vain kadun varrella olevalle kiinteistölle silloin, kun sinne ei ole muuta ajokelpoista yhteyttä. Kadun ylittäminen on sallittu, ja huoltoajo on sallittu, jos se on liikennemerkillä osoitettu (44 §). Huoltoajo osoitetaan lisäkilvellä [H25 Huoltoajo sallittu](merkki:H25).
+Kävelykadullakin jalankulkija saa kulkea kaikkialla (14 §), ja ajoneuvon on annettava hänelle esteetön kulku. Moottoriajoneuvolla kävelykadulle saa ajaa vain kadun varrella olevalle kiinteistölle silloin, kun sinne ei ole muuta ajokelpoista yhteyttä. Kadun ylittäminen on sallittu, ja huoltoajo on sallittu, jos se on liikennemerkillä osoitettu (44 §). Huoltoajo osoitetaan lisäkilvellä [H25 Huoltoajo sallittu](merkki:H25), ja lain liitteessä 3.8 luetellaan ajot, jotka kilpi sallii.
 
 Nopeus on sovitettava jalankulun mukaiseksi, ja se saa olla enintään 20 kilometriä tunnissa. Moottoriajoneuvoa tai sen perävaunua ei saa pysäyttää eikä pysäköidä kävelykadulle. Pysähtyä saa vain pakollisen liikenne-esteen, väistämisvelvollisuuden tai hätätilanteen vuoksi, ja sallitussa huoltoajossa ajoneuvon saa pysäyttää huoltoajon vaatimaksi ajaksi (44 §).
 
@@ -105,6 +105,10 @@ Vain kadun varrella olevalle kiinteistölle, jos sinne ei pääse muuta kautta, 
 ### Saako kävelykadulla pyöräillä?
 
 Saa. Kävelykadun ajamista koskevat rajoitukset koskevat moottorikäyttöisiä ajoneuvoja. Pyöräilijän on kuitenkin annettava jalankulkijoille esteetön kulku ja ajettava jalankulun vauhtia, enintään 20 kilometriä tunnissa.
+
+### Mikä on kävelykadun nopeusrajoitus?
+
+Enintään 20 km/h. Ajonopeus on lisäksi sovitettava jalankulun mukaiseksi, joten ihmisten keskellä ajetaan kävelyvauhtia (44 §). Sama raja on pihakadulla, ja se koskee autojen lisäksi polkupyöriä, mopoja ja sähköpotkulautoja.
 
 ### Mikä on pyöräkadun nopeusrajoitus?
 
