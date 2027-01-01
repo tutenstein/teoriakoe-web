@@ -140,6 +140,32 @@ export function signCards(ctx, arg) {
   return `<ul class="sign-grid">${items.join('')}</ul>`;
 }
 
+// {{yhdistelma:C38,H17.1|text;C38,H17.1,H17.2|text}}: a sign with its additional
+// panels under it, as they stand on the post, and what the whole means.
+export function signCombos(ctx, arg) {
+  const items = String(arg || '').split(';').map((part) => {
+    const [codes, text] = part.split('|');
+    const signs = codes.split(',').map((code) => ctx.signData.byCode.get(code.trim()));
+    if (signs.includes(undefined) || !text) throw new Error(`{{yhdistelma}}: cannot read "${part}"`);
+    const alt = signs.map((s) => s.nameFi).join(' + ');
+    const images = signs.map((s, i) => signImage(s, { alt: i ? '' : alt, svgOnly: true })).join('');
+    return `<li class="sign-card"><span class="combo">${images}</span><span class="name">${esc(text)}</span></li>`;
+  });
+  return `<ul class="sign-grid">${items.join('')}</ul>`;
+}
+
+// {{merkinnat:K1,K2}} in an article: drawings of road markings
+// (static/markings/) with the texts of data/road-markings.json. K3 has three
+// drawings, so an id may carry an ending after the marking's code: K3-oma.
+export function markingCards(ctx, arg) {
+  const items = String(arg || '').split(',').map((id) => {
+    const m = ctx.roadMarkings[id.trim()];
+    if (!m) throw new Error(`{{merkinnat}}: unknown marking "${id}"`);
+    return `<li class="sign-card"><img class="drawing" src="/kuvat/tiemerkinnat/${m.file}.svg" width="240" height="180" alt="${esc(m.alt)}" loading="lazy" decoding="async"><span class="code">${id.trim().split('-')[0]}</span><span class="name">${esc(m.name)}</span><span class="desc">${esc(m.text)}</span></li>`;
+  });
+  return `<ul class="sign-grid">${items.join('')}</ul>`;
+}
+
 // {{minitestit}} on /harjoittele/: every article with a minitest, in the
 // order of the theory topics (ctx.minitests, built by scripts/build.js).
 export function minitestList(ctx) {

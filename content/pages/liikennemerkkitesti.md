@@ -5,7 +5,7 @@ description: Ilmainen liikennemerkkitesti selaimessa: 10 kuvakysymystä Suomen l
 h1: Liikennemerkkitesti
 lead: Tunnistatko Suomen liikennemerkit? Saat kymmenen merkkiä, ja jokaiseen on neljä vastausvaihtoehtoa. Testi toimii selaimessa, eikä vastauksiasi tallenneta.
 crumb: Liikennemerkkitesti
-updated: 2026-11-05
+updated: 2027-01-01
 ctaTitle: Merkkien jälkeen koko teoria
 ctaText: Teoriakoe FI -sovelluksessa on 989 harjoitustehtävää, harjoituskoe ja kaikki 373 merkkiä muistikortteina. Lataaminen on ilmaista, Premium on vapaaehtoinen.
 stickyCta: false
@@ -15,7 +15,7 @@ stickyCta: false
 
 ## Näin liikennemerkkitesti toimii
 
-Testi arpoo kymmenen merkkiä valitsemastasi ryhmästä tai kaikista 373 merkistä. Väärät vaihtoehdot haetaan mahdollisuuksien mukaan samasta ryhmästä, joten vaihtoehdot muistuttavat toisiaan ja merkki pitää todella tunnistaa. Vastattuasi näet oikean nimen, lyhyen selityksen ja linkin merkin omalle sivulle.
+Testi arpoo enintään kymmenen merkkiä valitsemastasi ryhmästä tai kaikista ryhmistä. Väärät vaihtoehdot haetaan mahdollisuuksien mukaan samasta ryhmästä, joten vaihtoehdot muistuttavat toisiaan ja merkki pitää todella tunnistaa. Vastattuasi näet oikean nimen, lyhyen selityksen ja linkin merkin omalle sivulle.
 
 Lopuksi saat pistemäärän ja listan merkeistä, joihin vastasit väärin. Uuden kierroksen voi aloittaa heti, ja kysymykset arvotaan joka kerta uudelleen.
 
@@ -37,4 +37,4 @@ Eivät. Tämä testi harjoittaa merkkien tunnistamista kuvasta. Varsinaisen teor
 
 ### Mitä merkkejä testissä voi tulla vastaan?
 
-Kaikki 373 merkkiä ryhmistä A–I. Valitsemalla ryhmän rajaat kysymykset esimerkiksi pelkkiin varoitusmerkkeihin.
+Kaikki voimassa olevat merkit ryhmistä A–I. Kumotut lisäkilvet H14 ja H15 on jätetty pois. Valitsemalla ryhmän rajaat kysymykset esimerkiksi pelkkiin varoitusmerkkeihin.

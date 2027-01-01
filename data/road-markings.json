@@ -1,0 +1,110 @@
+{
+ "K1": {
+  "file": "keskiviiva-k1",
+  "name": "Keskiviiva",
+  "text": "Erottaa vastakkaiset ajosuunnat. Yli saa ajaa, kun se on turvallista.",
+  "alt": "Kaksisuuntainen tie, jonka keskellä on lyhyitä viivoja ja pitkiä välejä; autot ajavat vastakkaisiin suuntiin"
+ },
+ "K2": {
+  "file": "ajokaistaviiva-k2",
+  "name": "Ajokaistaviiva",
+  "text": "Erottaa samansuuntaiset kaistat. Kaistaa saa vaihtaa, kun se on turvallista.",
+  "alt": "Kaksi samansuuntaista kaistaa, joiden välissä on katkoviiva"
+ },
+ "K4": {
+  "file": "varoitusviiva-k4",
+  "name": "Varoitusviiva",
+  "text": "Pitkät viivat, lyhyet välit: sulkuviiva alkaa pian.",
+  "alt": "Pitkiä viivoja ja lyhyitä välejä, ja edempänä alkaa kaksoissulkuviiva"
+ },
+ "K3": {
+  "file": "kaksoissulkuviiva-k3",
+  "name": "Kaksoissulkuviiva",
+  "text": "Kumpikaan suunta ei saa ylittää.",
+  "alt": "Kaksi rinnakkaista yhtenäistä viivaa vastakkaisten ajosuuntien välissä"
+ },
+ "K3-oma": {
+  "file": "sulkuviiva-omalla-puolella-k3",
+  "name": "Sulkuviiva sinun puolellasi",
+  "text": "Et saa ylittää, vaikka toisella puolella on katkoviiva.",
+  "alt": "Yhtenäinen viiva on sinisen auton puolella, ja punainen rasti kieltää ylittämisen"
+ },
+ "K3-vastaan": {
+  "file": "sulkuviiva-vastakkaiselle-suunnalle-k3",
+  "name": "Katkoviiva sinun puolellasi",
+  "text": "Saat ylittää, kun se on turvallista ja muuten sallittua.",
+  "alt": "Katkoviiva on sinisen auton puolella, ja nuoli ylittää viivat"
+ },
+ "K5": {
+  "file": "sulkualue-k5",
+  "name": "Sulkualue",
+  "text": "Ei ajamista, pysäyttämistä eikä pysäköintiä.",
+  "alt": "Vinoviivoitettu alue ajosuuntien välissä"
+ },
+ "K6": {
+  "file": "reunaviiva-k6",
+  "name": "Reunaviiva",
+  "text": "Osoittaa ajoradan reunan.",
+  "alt": "Yhtenäiset valkoiset viivat ajoradan kummassakin reunassa"
+ },
+ "L1": {
+  "file": "pysaytysviiva-l1",
+  "name": "Pysäytysviiva",
+  "text": "Pysähdy ennen viivaa, kun merkki tai valo käskee pysähtyä.",
+  "alt": "Leveä valkoinen viiva kaistan poikki ennen risteystä"
+ },
+ "L2": {
+  "file": "vaistamisviiva-l2",
+  "name": "Väistämisviiva",
+  "text": "Tehostaa merkkiä, joka velvoittaa väistämään.",
+  "alt": "Rivi valkoisia kolmioita kaistan poikki ennen risteystä"
+ },
+ "L3": {
+  "file": "suojatie-l3",
+  "name": "Suojatie",
+  "text": "Tien suuntaiset valkoiset raidat.",
+  "alt": "Valkoiset raidat ajoradan poikki ja jalankulkija reunalla"
+ },
+ "L4": {
+  "file": "pyoratien-jatke-l4",
+  "name": "Pyörätien jatke",
+  "text": "Kaksi katkoviivaa ajoradan poikki.",
+  "alt": "Kaksi riviä valkoisia neliöitä ajoradan poikki ja pyöräilijä pyörätiellä"
+ },
+ "L5": {
+  "file": "toyssy-l5",
+  "name": "Töyssy",
+  "text": "Valkoinen ruutukuvio: hidasta ajoissa.",
+  "alt": "Valkoinen ruutukuvio ajoradan poikki"
+ },
+ "L6": {
+  "file": "herateraidat-l6",
+  "name": "Heräteraidat",
+  "text": "Ole tarkkana ja katso nopeuttasi.",
+  "alt": "Kaksi ryhmää kapeita valkoisia poikkiviivoja kaistalla"
+ },
+ "M1": {
+  "file": "ajokaistanuoli-m1",
+  "name": "Ajokaistanuoli",
+  "text": "Näyttää, mihin suuntaan kaistalta saa ajaa.",
+  "alt": "Vasemman kaistan nuoli osoittaa vasemmalle, oikean suoraan ja oikealle"
+ },
+ "M2": {
+  "file": "ajokaistan-vaihtamisnuoli-m2",
+  "name": "Ajokaistan vaihtamisnuoli",
+  "text": "Kaista päättyy, vaihda nuolen suuntaan.",
+  "alt": "Kaista kapenee, ja vino nuoli osoittaa viereiselle kaistalle"
+ },
+ "M4": {
+  "file": "keltainen-reunamerkinta-m4",
+  "name": "Keltainen reunamerkintä",
+  "text": "Pysäyttämisrajoitus pysäkillä tai kiellon selvennys.",
+  "alt": "Keltainen viiva ajoradan oikeassa reunassa"
+ },
+ "M18": {
+  "file": "risteysruudutus-m18",
+  "name": "Risteysruudutus",
+  "text": "Älä pysähdy ruudutuksen päälle.",
+  "alt": "Keltainen ruudukko risteyksen keskellä ja auto odottamassa ennen sitä"
+ }
+}

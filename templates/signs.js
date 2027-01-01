@@ -1,11 +1,16 @@
 // Road sign hub, group pages and the 373 sign pages.
-import { esc, slugify, signCodeSlug, stripTags, wordCount } from '../scripts/lib/text.js';
+import { esc, fiDate, slugify, signCodeSlug, stripTags, wordCount } from '../scripts/lib/text.js';
 import { adSlot, breadcrumb, cta, ogImage, signCard, signImage, sources, SIGN_CREDIT } from './components.js';
+import { ui } from './i18n.js';
 
 export const HUB_URL = '/liikennemerkit/';
 export const MIN_SIGN_WORDS = 200;
 const HUB_CRUMB = { name: 'Liikennemerkit', url: HUB_URL };
 const HOME_CRUMB = { name: 'Etusivu', url: '/' };
+// Signs that the law no longer has, with their last day in force.
+// data/signs.json follows the app's list, which still has them: the pages mark
+// them as repealed, and they are left out of questions and related signs.
+const REPEALED = { H14: '2025-02-28', H15: '2025-02-28' };
 
 // Deterministic pseudo-random order, so rebuilding never changes a page by itself.
 function seeded(seedText) {
@@ -51,8 +56,10 @@ export function prepareSigns(signsJson, images, shareImages = new Map()) {
   const signs = signsJson.signs.map((s) => {
     const image = images[s.code];
     if (!image) throw new Error(`No image for sign ${s.code}; run npm run sync`);
+    const repealed = REPEALED[s.code];
     const sign = {
       ...s,
+      ...(repealed && { repealed, descFi: `Kumottu lisäkilpi, joka oli voimassa ${fiDate(repealed)} saakka.` }),
       group: byGroup.get(s.category),
       url: `${HUB_URL}${signCodeSlug(s.code)}-${slugify(s.nameFi, 48)}/`,
       img: { src: `/kuvat/merkit/${image.file}`, width: image.width, height: image.height }
@@ -71,7 +78,7 @@ export function prepareSigns(signsJson, images, shareImages = new Map()) {
 }
 
 function neighbours(sign, count = 4) {
-  const list = sign.group.signs;
+  const list = sign.group.signs.filter((s) => s === sign || !s.repealed);
   const i = list.indexOf(sign);
   const out = [];
   for (let d = 1; out.length < count && d < list.length; d++) {
@@ -93,7 +100,7 @@ function signCheck(sign, data, byCode) {
   const target = confused.find(renamed) || neighbours(sign, sign.group.signs.length).find(renamed);
   if (!target) return '';
   const pool = shuffle(
-    sign.group.signs.filter((s) => s !== sign && s !== target && s.nameFi !== target.nameFi),
+    sign.group.signs.filter((s) => s !== sign && s !== target && s.nameFi !== target.nameFi && !s.repealed),
     sign.code + 'pool'
   );
   const extra = pool.length >= 2 ? pool.slice(0, 2) : shuffle([...byCode.values()].filter((s) => s !== sign && s.nameFi !== target.nameFi), sign.code).slice(0, 2);
@@ -129,6 +136,7 @@ export function signRoute(sign, ctx, content) {
   const { byCode } = ctx.signData;
   const data = content?.data || {};
   const group = sign.group;
+  const kind = group.id === 'H' ? 'Lisäkilpi' : 'Liikennemerkki';
   const rendered = content ? ctx.markdown(content.body) : null;
   const words = rendered ? wordCount(stripTags(rendered.html)) : 0;
   const indexable = words >= MIN_SIGN_WORDS && data.noindex !== true;
@@ -165,11 +173,11 @@ export function signRoute(sign, ctx, content) {
 ${breadcrumb(crumbs)}
 <article>
 <header class="page-head">
-<p class="meta">Liikennemerkki ${esc(sign.code)} · <a href="${group.url}">${esc(group.fi)}</a></p>
+<p class="meta">${kind} ${esc(sign.code)} · <a href="${group.url}">${esc(group.fi)}</a></p>
 <h1>${esc(sign.nameFi)} (${esc(sign.code)})</h1>
 </header>
 <div class="sign-hero">
-<figure><span class="tile">${signImage(sign, { lazy: false, priority: true, alt: `Liikennemerkki ${sign.code} ${sign.nameFi}` })}</span><figcaption>${SIGN_CREDIT}</figcaption></figure>
+<figure><span class="tile">${signImage(sign, { lazy: false, priority: true, alt: `${kind} ${sign.code} ${sign.nameFi}` })}</span><figcaption>${SIGN_CREDIT}</figcaption></figure>
 <div>
 <table class="names">
 <tr><th scope="row">Tunnus</th><td>${esc(sign.code)}</td></tr>
@@ -223,7 +231,7 @@ ${pager}
         width: picture.width,
         height: picture.height,
         name: sign.nameFi,
-        caption: `Liikennemerkki ${sign.code} ${sign.nameFi}`,
+        caption: `${kind} ${sign.code} ${sign.nameFi}`,
         creditText: 'Väylävirasto',
         creator: { '@type': 'Organization', name: 'Väylävirasto' }
       }
@@ -307,6 +315,7 @@ const LIST_TEXT = {
     idPrefix: 'grupp',
     headingPrefix: 'rubrik',
     inFinnish: 'På finska:',
+    repealed: 'Upphävd, gällde till',
     jump: 'Märkesgrupper',
     label: 'Sök ett märke på namn eller kod',
     placeholder: 't.ex. C37 eller parkering',
@@ -323,6 +332,7 @@ const LIST_TEXT = {
     idPrefix: 'group',
     headingPrefix: 'heading',
     inFinnish: 'In Finnish:',
+    repealed: 'Repealed, in force until',
     jump: 'Sign groups',
     label: 'Search for a sign by name or code',
     placeholder: 'e.g. C37 or parking',
@@ -334,8 +344,8 @@ const LIST_TEXT = {
 };
 const NAME_LANG = { nameFi: 'fi', nameSv: 'sv', nameEn: 'en' };
 
-function listCard(sign, t, lazy) {
-  const others = t.others.map((key) => `<span lang="${NAME_LANG[key]}">${esc(sign[key])}</span>`).join(' · ');
+function listCard(sign, t, lang, lazy) {
+  const others = t.others.map((key) => `<span lang="${NAME_LANG[key]}">${esc(sign[key])}</span>`).join(' · ') + (sign.repealed ? ` · ${t.repealed} ${ui(lang).date(sign.repealed)}` : '');
   return `<a class="sign-card" href="${sign.url}" hreflang="fi"><span class="tile">${signImage(sign, { lazy, alt: sign[t.name] })}</span><span class="code">${esc(sign.code)}</span><span class="name">${esc(sign[t.name])}</span><span class="desc">${others}</span></a>`;
 }
 
@@ -353,7 +363,7 @@ export function signListRoute(page, ctx) {
       const cards = g.signs
         .map((s) => {
           const terms = [s.code, s[t.name], ...t.others.map((key) => s[key])].join(' ');
-          return `<li data-search="${esc(terms.toLowerCase())}">${listCard(s, t, eager-- <= 0)}</li>`;
+          return `<li data-search="${esc(terms.toLowerCase())}">${listCard(s, t, lang, eager-- <= 0)}</li>`;
         })
         .join('');
       return `<section data-group-section id="${t.idPrefix}-${id}" aria-labelledby="${t.headingPrefix}-${id}">

@@ -1,6 +1,6 @@
 ---
 title: Tiemerkinnät ja niiden merkitys – kaistaviivat ja sulkuviiva
-description: Mitä keskiviiva, ajokaistaviiva, sulkuviiva, varoitusviiva ja keltaiset tiemerkinnät tarkoittavat? Katso, minkä kaistaviivan yli saa ajaa ja minkä ei.
+description: Tiemerkinnät kuvina: keskiviiva, varoitusviiva, sulkuviiva, suojatie, pyörätien jatke ja keltaiset merkinnät. Katso, minkä viivan yli saa ajaa.
 h1: Tiemerkinnät ja niiden merkitys
 crumb: Tiemerkinnät
 lead: Tiemerkinnät ohjaavat liikennettä yksin tai yhdessä liikennemerkkien kanssa. Tärkeimpiä ovat kaistaviivat eli keskiviiva, ajokaistaviiva, varoitusviiva ja sulkuviiva, sillä niistä näet, milloin viivan yli saa ajaa.
@@ -12,23 +12,20 @@ keyPoints:
 topic: markings
 campaign: saannot-tiemerkinnat
 published: 2026-12-14
-updated: 2026-12-31
+updated: 2027-01-01
 ctaTitle: Kertaa tiemerkinnät
 ctaText: Teoriakoe FI -sovelluksen teoriaosiossa on aihe Tiemerkinnät, ja Pelaa ja opi -kaupungissa ratkaiset myös tilanteita, joissa keskiviiva tai pysäytysviiva vaikuttaa ratkaisuun. Lataaminen on ilmaista.
 sources:
-  - 'Tieliikennelaki 729/2018, 2 §, 8 §, 35 §, 37 §, 84–87 §, 195 § ja liitteet 4.1–4.3 (Finlex, tarkistettu 31.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Tieliikennelaki 729/2018, 2 §, 8 §, 35 §, 37 §, 84–87 §, 160 §, 164 §, 166 §, 195 § ja liitteet 4.1–4.3 (Finlex, tarkistettu 1.1.2027) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
 ---
 
 ## Kaistaviivat ja niiden ylittäminen
 
-| Kaistaviiva | Saako yli ajaa? |
-|---|---|
-| **Keskiviiva (K1):** katkoviiva vastakkaisten ajosuuntien välissä, välit viivoja pidempiä | Saa, kun se on turvallista |
-| **Ajokaistaviiva (K2):** samanlainen katkoviiva ajokaistojen välissä | Saa, kun kaistaa voi vaihtaa turvallisesti |
-| **Varoitusviiva (K4):** katkoviiva, jossa viivat ovat välejä pidempiä | Kieltoa ei ole, mutta sulkuviiva alkaa pian |
-| **Sulkuviiva (K3):** yhtenäinen viiva | Ei saa, jos se on tarkoitettu sinun ajosuunnallesi |
+Kuvissa sininen auto on sinun autosi, ja ajat ylöspäin.
 
-Kaikki neljä ovat valkoisia. Jos kaistaviiva on keltainen, kyse on tilapäisestä liikennejärjestelystä, ja keltainen viiva menee valkoisen edelle (85 §).
+{{merkinnat:K1,K2,K4,K3,K3-oma,K3-vastaan}}
+
+Pysyvät kaistaviivat ovat valkoisia. Jos viiva on keltainen, kyse on tilapäisestä liikennejärjestelystä, ja keltainen viiva menee valkoisen edelle (85 §).
 
 ## Mikä tiemerkintä on
 
@@ -68,19 +65,22 @@ Jos kaistan kummallakin puolella on kaksoisvaroitusviiva, kaista on vaihtuvasuun
 
 ## Sulkualue ja reunaviiva
 
+{{merkinnat:K5,K6}}
+
 - **Sulkualue (K5)** on sulkuviivalla rajattu valkoinen viivoitus, joka voi rajautua myös reunaviivaan tai reunakiveen. Viivoituksen tilalla voi olla osittain tai kokonaan yhtenäinen valkoinen merkintä. Sulkualueella ei saa ajaa, eikä sille saa pysäyttää tai pysäköidä.
 - **Reunaviiva (K6)** on yhtenäinen valkoinen viiva, joka osoittaa ajoradan reunan. Risteyksen kohdalla reunaviivan jatkeena voi olla valkoinen katkoviiva, kun sivusuunnan ajoneuvoille on merkillä osoitettu väistämisvelvollisuus tai risteys on valo-ohjattu. Katkoviivaa voidaan käyttää myös ajoradasta erotettujen pysäkkien kohdalla.
 
 ## Poikkisuuntaiset merkinnät
 
+{{merkinnat:L1,L2,L3,L4,L5,L6}}
+
 Poikkisuuntaisilla merkinnöillä tehostetaan muulla liikenteenohjauslaitteella osoitettua väistämisvelvollisuutta ja osoitetaan suojatie tai kohta, jossa on oltava erityisen tarkkaavainen (86 §):
 
-- **Pysäytysviiva (L1)** on yhtenäinen valkoinen poikkiviiva. Se osoittaa paikan, jota ennen ajoneuvo pysäytetään liikennemerkin tai liikennevalon mukaan.
-- **Väistämisviiva (L2)** muodostuu pienistä valkoisista kolmioista. Se tehostaa merkillä [B4](merkki:B4), [B5](merkki:B5) tai [B7](merkki:B7) osoitettua väistämisvelvollisuutta.
-- **Suojatie (L3)** merkitään valkoisella tien suuntaisella juovituksella.
-- **Pyörätien jatke (L4)** merkitään kahdella valkoisella katkoviivalla. Se merkitään vain, jos väistämisvelvollisuus ylityspaikalla on osoitettu merkillä B5, B6 tai B7.
-- **Töyssy (L5)** merkitään valkoisella ruutumerkinnällä, myös korotetun suojatien yhteydessä.
-- **Heräteraidat (L6)** ovat poikittaisia valkoisia viivoja kohdassa, jossa on oltava erityisen tarkkaavainen ja kiinnitettävä huomiota nopeuteen. Niiden tehosteena käytetään ääntä tai tärinää aiheuttavia rakenteita.
+- **Pysäytysviiva (L1)** ei yksin käske pysähtymään, vaan näyttää paikan, johon liikennemerkki tai liikennevalo pysäyttää.
+- **Väistämisviiva (L2)** tehostaa merkillä [B4](merkki:B4), [B5](merkki:B5) tai [B7](merkki:B7) osoitettua väistämisvelvollisuutta.
+- **Pyörätien jatke (L4)** merkitään vain, jos väistämisvelvollisuus ylityspaikalla on osoitettu merkillä B5, B6 tai B7.
+- **Ruutukuvio (L5)** merkitsee töyssyn tai korotetun suojatien.
+- **Heräteraidoissa (L6)** on ääntä tai tärinää aiheuttavia rakenteita, joten tunnet ne ajaessasi yli.
 
 Suojatien ja pyörätien jatkeen väistämissäännöt ovat sivulla [Väistämissäännöt ja risteykset](/liikennesaannot/vaistamissaannot-ja-risteykset/), ja pysäytysviivan merkitys valo-ohjatussa risteyksessä sivulla [Liikennevalot ja liikenteenohjaus](/liikennesaannot/liikennevalot-ja-liikenteenohjaus/).
 
@@ -89,7 +89,9 @@ Suojatien ja pyörätien jatkeen väistämissäännöt ovat sivulla [Väistämis
 > [!SÄÄNTÖ] 85 §
 > Tilapäisissä liikennejärjestelyissä käytettävät pituussuuntaiset merkinnät ovat keltaisia. Jos samanaikaisesti on näkyvissä keltaisia ja valkoisia pituussuuntaisia merkintöjä, on noudatettava keltaisia merkintöjä.
 
-Keltainen pituussuuntainen viiva kertoo siis tilapäisestä järjestelystä, ja se menee valkoisen viivan edelle. Lisäksi kolme pysäyttämiseen liittyvää merkintää on keltaisia (liite 4.3):
+{{merkinnat:M4,M18}}
+
+Myös kolme pysäyttämiseen liittyvää merkintää on keltaisia, eivätkä ne ole tilapäisiä (liite 4.3):
 
 - **Keltainen reunamerkintä (M4)** reunakivessä tai reunaviivan päällä osoittaa linja-auton tai raitiovaunun pysäkkiin liittyvän pysäyttämisrajoituksen. Sillä voidaan myös selventää pysäyttämis- tai pysäköintikieltoa.
 - **Pysäyttämisrajoitus (M5)** tehostaa merkillä osoitettua pysäyttämiskieltoa, joka ei koske kaikkia ajoneuvoryhmiä.
@@ -98,6 +100,8 @@ Keltainen pituussuuntainen viiva kertoo siis tilapäisestä järjestelystä, ja 
 Vanhan tieliikenneasetuksen mukaisia tiemerkintöjä saa käyttää seitsemän vuoden ajan uuden lain voimaantulosta 1.6.2020. Sulkuviivat, sulkualueet ja varoitusviivat piti kuitenkin merkitä uuden lain mukaisiksi kolmen vuoden kuluessa (195 §). Siksi tiellä voi vielä nähdä merkintöjä, jotka poikkeavat tällä sivulla kuvatuista.
 
 ## Nuolet ja muut merkinnät
+
+{{merkinnat:M1,M2}}
 
 Muihin tiemerkintöihin kuuluvat nuolet, symbolit ja tekstit (87 § ja liite 4.3):
 
@@ -116,13 +120,21 @@ Muihin tiemerkintöihin kuuluvat nuolet, symbolit ja tekstit (87 § ja liite 4.3
 
 Ei, jos viiva on tarkoitettu sinun ajosuunnallesi eli sen vieressä ei ole sinun puolellasi katkoviivaa. Sulkuviivan päällä ei myöskään saa ajaa.
 
+### Mikä on sulkuviivan ylittämisen sakko?
+
+Sulkuviivan ylittämisestä voidaan määrätä 100 euron liikennevirhemaksu, mopoilijalle 70 euroa ja pyöräilijälle 60 euroa (164 ja 166 §). Jos samaa tekoa epäillään rikokseksi, virhemaksua ei määrätä, vaan asia käsitellään rikosasiana (160 §).
+
 ### Mitä tarkoittaa yhtenäinen viiva, jonka vieressä on katkoviiva?
 
 Yhtenäinen viiva koskee sitä ajosuuntaa, jonka puolella katkoviivaa ei ole. Jos katkoviiva on sinun puolellasi, saat ylittää viivat, kun ohitus on muuten sallittua ja turvallista.
 
+### Mistä erotan suojatien pyörätien jatkeesta?
+
+Suojatiessä on leveitä tien suuntaisia raitoja, pyörätien jatkeessa kaksi katkoviivaa ajoradan poikki. Suojatie on jalankulkijoille, pyörätien jatke pyöräilijöille ja mopoilijoille. Ne voivat olla myös vierekkäin, ja silloin katkoviiva voi puuttua suojatien puolelta (liite 4.2).
+
 ### Mitä keltainen viiva tiellä tarkoittaa?
 
-Keltaiset pituussuuntaiset viivat kuuluvat tilapäiseen liikennejärjestelyyn. Jos näet samaan aikaan keltaisia ja valkoisia viivoja, noudatat keltaisia.
+Kaistojen välissä keltainen viiva kuuluu tilapäiseen liikennejärjestelyyn, ja sitä noudatetaan valkoisen sijaan. Tilapäisessä järjestelyssä, esimerkiksi tietyömaalla, myös ajoradan reunaviiva on keltainen (85 §). Muuten yhtenäinen keltainen viiva ajoradan reunassa kertoo pysäyttämis- tai pysäköintikiellosta (liite 4.3).
 
 ### Mikä ero on keskiviivalla ja varoitusviivalla?
 

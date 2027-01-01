@@ -3,9 +3,9 @@ title: Kaikki liikennemerkit ja selitykset – 373 merkkiä kuvineen
 description: Suomen kaikki 373 liikennemerkkiä kuvineen ryhmissä A–I ja lyhyt selitys tärkeimmille. Hae merkkiä nimellä tai tunnuksella ja katso, mitä se tarkoittaa.
 h1: Kaikki liikennemerkit ja niiden selitykset
 lead: Suomen liikennemerkit tieliikennelain 729/2018 mukaan, yhteensä 373 merkkiä yhdeksässä ryhmässä. Jokaisesta näet kuvan, tunnuksen ja nimen, ja ryhmien A–E merkeistä myös lyhyen selityksen.
-updated: 2026-12-31
+updated: 2027-01-01
 sources:
-  - Tieliikennelaki 729/2018, 75–83 § ja liite 3 (Finlex) | https://www.finlex.fi/fi/lainsaadanto/2018/729
+  - Tieliikennelaki 729/2018, 75–83 §, 195 § ja liite 3 (Finlex, tarkistettu 1.1.2027) | https://www.finlex.fi/fi/lainsaadanto/2018/729
   - Väylävirasto | https://vayla.fi/
 ---
 
@@ -38,7 +38,7 @@ Kun ryhmät alkavat sujua, kokeile [liikennemerkkitestiä](/liikennemerkkitesti/
 
 ### Montako liikennemerkkiä Suomessa on?
 
-Tällä sivulla on 373 merkkiä ja merkin muunnelmaa yhdeksässä ryhmässä A–I. Lukumäärä riippuu siitä, lasketaanko saman merkin versiot, kuten vasemmalle ja oikealle kääntyvä mutka, erikseen.
+Tällä sivulla on 373 merkkiä ja merkin muunnelmaa yhdeksässä ryhmässä A–I. Lukumäärä riippuu siitä, lasketaanko saman merkin versiot, kuten vasemmalle ja oikealle kääntyvä mutka, erikseen. Mukana ovat myös kumotut lisäkilvet H14 ja H15, jotta tunnistat ne vanhasta oppimateriaalista.
 
 ### Mitä merkin tunnus, esimerkiksi C37, tarkoittaa?
 

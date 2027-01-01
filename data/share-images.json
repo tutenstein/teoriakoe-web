@@ -983,6 +983,108 @@
   "height": 1200,
   "updated": "2026-12-31"
  },
+ "/liikennemerkit/h9-2-vaikutusalue-molempiin-suuntiin/": {
+  "file": "lisakilpi-h9-2-vaikutusalue-molempiin-suuntiin.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h10-vaikutusalue-nuolen-suuntaan/": {
+  "file": "lisakilpi-h10-vaikutusalue-nuolen-suuntaan.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h11-vaikutusalue-paattyy/": {
+  "file": "lisakilpi-h11-vaikutusalue-paattyy.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h12-2-linja-auto/": {
+  "file": "lisakilpi-h12-2-linja-auto.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h12-7-invalidin-ajoneuvo/": {
+  "file": "lisakilpi-h12-7-invalidin-ajoneuvo.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h12-10-polkupyora/": {
+  "file": "lisakilpi-h12-10-polkupyora.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h17-1-voimassaoloaika-arkisin/": {
+  "file": "lisakilpi-h17-1-voimassaoloaika-arkisin.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h17-2-voimassaoloaika-lauantaisin/": {
+  "file": "lisakilpi-h17-2-voimassaoloaika-lauantaisin.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h17-3-voimassaoloaika-sunnuntaisin-ja-pyhina/": {
+  "file": "lisakilpi-h17-3-voimassaoloaika-sunnuntaisin-ja-pyhina.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h18-aikarajoitus/": {
+  "file": "lisakilpi-h18-aikarajoitus.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h19-1-pysakointiajan-alkamisen-osoittamisvelvollisuus/": {
+  "file": "lisakilpi-h19-1-pysakointiajan-alkamisen-osoittamisvelvollisuus.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h20-maksullinen-pysakointi/": {
+  "file": "lisakilpi-h20-maksullinen-pysakointi.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h21-latauspaikka/": {
+  "file": "lisakilpi-h21-latauspaikka.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h22-1-etuajo-oikeutetun-liikenteen-suunta/": {
+  "file": "lisakilpi-h22-1-etuajo-oikeutetun-liikenteen-suunta.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h23-1-kaksisuuntainen-pyoratie/": {
+  "file": "lisakilpi-h23-1-kaksisuuntainen-pyoratie.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h25-huoltoajo-sallittu/": {
+  "file": "lisakilpi-h25-huoltoajo-sallittu.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
+ "/liikennemerkit/h27-ylijatkettu-jalkakaytava/": {
+  "file": "lisakilpi-h27-ylijatkettu-jalkakaytava.png",
+  "width": 1200,
+  "height": 1200,
+  "updated": "2027-01-01"
+ },
  "/liikennemerkit/varoitusmerkit/": {
   "file": "liikennemerkit-varoitusmerkit.png",
   "width": 1200,
@@ -1132,5 +1234,11 @@
   "width": 1200,
   "height": 630,
   "updated": "2026-12-31"
+ },
+ "/liikennesaannot/tiemerkinnat/": {
+  "file": "tiemerkinnat-keskiviiva-sulkuviiva-varoitusviiva.png",
+  "width": 1200,
+  "height": 630,
+  "updated": "2027-01-01"
  }
 }

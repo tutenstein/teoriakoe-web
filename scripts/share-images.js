@@ -2,10 +2,12 @@
 // about road signs: static/share/*.png, listed by page in data/share-images.json.
 //
 // - A sign with a text of its own (content/liikennemerkit/merkit/) gets the sign
-//   alone, square, in a file named after it: liikennemerkki-c28-ohituskielto.png.
+//   alone, square, in a file named after it: liikennemerkki-c28-ohituskielto.png
+//   (additional panels: lisakilpi-h25-huoltoajo-sallittu.png).
 // - The sign lists, the nine groups and the traffic rule articles with `signs:`
 //   get a wide picture of up to eight signs.
-// - The practice test gets two of its drawings side by side.
+// - The practice test and the road markings article get some of their drawings
+//   side by side.
 //
 // The pictures hold nothing but the signs or drawings: Google's image guide
 // advises against generic pictures and pictures with text as a page's preferred
@@ -48,8 +50,20 @@ const ALL_SIGNS = {
   signs: ['A20.1', 'B6', 'C32', 'C38', 'B1', 'D5', 'E1', 'E2'],
   urls: ['/liikennemerkit/', '/liikennemerkkitesti/', '/liikennesaannot/', '/sv/vagmarken/', '/en/finnish-road-signs/']
 };
-const PRACTICE = { file: 'teoriakoe-harjoitus', scenes: ['oikealta', 'vasemmalle'], urls: ['/teoriakoe/harjoitus/'] };
-const SCENE_GAP = 12;
+// Pages shown by their drawings (files in static/, without .svg), set apart by a
+// white band. Between pieces of road a narrow white band would look like a lane
+// line, so the markings get a wide one in the colour of their ground, all round.
+// The best known marking stands in the middle, where a square crop keeps it whole.
+const DRAWINGS = [
+  { file: 'teoriakoe-harjoitus', drawings: ['situations/oikealta', 'situations/vasemmalle'], urls: ['/teoriakoe/harjoitus/'] },
+  {
+    file: 'tiemerkinnat-keskiviiva-sulkuviiva-varoitusviiva',
+    drawings: ['markings/keskiviiva-k1', 'markings/kaksoissulkuviiva-k3', 'markings/varoitusviiva-k4'],
+    band: { width: 30, edge: 30, color: '#e6ebe3' },
+    urls: ['/liikennesaannot/tiemerkinnat/']
+  }
+];
+const BAND = { width: 12, edge: 0, color: '#ffffff' };
 
 const readJson = async (rel) => JSON.parse(await fs.readFile(path.join(root, rel), 'utf8'));
 
@@ -64,8 +78,8 @@ async function drawSign(sign, size) {
     .toBuffer({ resolveWithObject: true });
 }
 
-function onWhite(size, layers) {
-  return sharp({ create: { ...size, channels: 3, background: '#ffffff' } })
+function compose(size, layers, background = '#ffffff') {
+  return sharp({ create: { ...size, channels: 3, background } })
     .composite(layers)
     .png({ palette: true, colors: 64, compressionLevel: 9, effort: 10 })
     .toBuffer();
@@ -89,23 +103,24 @@ async function draw(size, signs) {
       };
     })
   );
-  return onWhite(size, layers);
+  return compose(size, layers);
 }
 
-// Drawings from static/situations/ next to each other, each cut to its middle.
-async function drawScenes(size, names) {
-  const width = Math.round((size.width - SCENE_GAP * (names.length - 1)) / names.length);
+// Drawings next to each other, each cut to its middle.
+async function drawDrawings(size, names, band = BAND) {
+  const width = Math.round((size.width - 2 * band.edge - band.width * (names.length - 1)) / names.length);
+  const height = size.height - 2 * band.edge;
   const layers = await Promise.all(
     names.map(async (name, i) => ({
-      input: await sharp(path.join(root, 'static/situations', `${name}.svg`), { density: 300 })
-        .resize({ width, height: size.height, fit: 'cover' })
+      input: await sharp(path.join(root, 'static', `${name}.svg`), { density: 300 })
+        .resize({ width, height, fit: 'cover' })
         .png()
         .toBuffer(),
-      left: i * (width + SCENE_GAP),
-      top: 0
+      left: band.edge + i * (width + band.width),
+      top: band.edge
     }))
   );
-  return onWhite(size, layers);
+  return compose(size, layers, band.color);
 }
 
 async function main() {
@@ -120,7 +135,9 @@ async function main() {
   const jobs = [];
   const texts = new Set((await fs.readdir(path.join(root, 'content/liikennemerkit/merkit'))).map((name) => name.replace(/\.md$/, '')));
   for (const sign of signs) {
-    if (texts.has(sign.code)) jobs.push({ file: `liikennemerkki-${signCodeSlug(sign.code)}-${slugify(sign.nameFi, 48)}`, size: ONE, signs: [sign], urls: [sign.url] });
+    if (!texts.has(sign.code)) continue;
+    const kind = sign.group.id === 'H' ? 'lisakilpi' : 'liikennemerkki';
+    jobs.push({ file: `${kind}-${signCodeSlug(sign.code)}-${slugify(sign.nameFi, 48)}`, size: ONE, signs: [sign], urls: [sign.url] });
   }
   for (const group of groups) jobs.push({ file: `liikennemerkit-${group.slug}`, size: SET, signs: pick(GROUP_SIGNS[group.id], group.id), urls: [group.url] });
   jobs.push({ ...ALL_SIGNS, size: SET, signs: pick(ALL_SIGNS.signs, ALL_SIGNS.file) });
@@ -131,7 +148,7 @@ async function main() {
     if (data.signs) jobs.push({ file: `liikennemerkit-${slug}`, size: SET, signs: pick([].concat(data.signs), name), urls: [`/liikennesaannot/${slug}/`] });
   }
 
-  jobs.push({ ...PRACTICE, size: SET });
+  jobs.push(...DRAWINGS.map((job) => ({ ...job, size: SET })));
 
   // `updated` is the day a page's picture last changed; the sitemap uses it.
   const before = await readJson('data/share-images.json').catch(() => ({}));
@@ -147,7 +164,7 @@ async function main() {
       for (let job = work.shift(); job; job = work.shift()) {
         const file = `${job.file}.png`;
         const target = path.join(outDir, file);
-        const data = job.scenes ? await drawScenes(job.size, job.scenes) : await draw(job.size, job.signs);
+        const data = job.drawings ? await drawDrawings(job.size, job.drawings, job.band) : await draw(job.size, job.signs);
         const same = (await fs.readFile(target).catch(() => null))?.equals(data) || false;
         if (!same) {
           await fs.writeFile(target, data);

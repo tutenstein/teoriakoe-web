@@ -5,7 +5,7 @@ h1: Harjoittele teoriakokeeseen
 crumb: Harjoittele
 lead: Sivuston harjoitukset yhdessä paikassa. Ne toimivat selaimessa ilman kirjautumista, eikä vastauksiasi tallenneta.
 layout: plain
-updated: 2026-12-31
+updated: 2027-01-01
 ctaTitle: Harjoituskoe samassa muodossa kuin teoriakoe
 ctaText: Teoriakoe FI -sovelluksen harjoituskoe noudattaa B-luokan teoriakokeen rakennetta – 15 monivalintakysymystä, 50 kuvakysymystä ja 5 riskientunnistuksen tehtävää 30 minuutissa. Lataaminen on ilmaista.
 ---
@@ -20,7 +20,7 @@ Harjoituksessa on kysymyksiä kaikista liikennesääntöjen aiheista ja liikenne
 
 ## Liikennemerkkitesti
 
-Liikennemerkkitestissä tunnistat kymmenen merkkiä kuvasta neljän vaihtoehdon joukosta. Voit rajata kysymykset yhteen merkkiryhmään, kuten varoitusmerkkeihin, tai ottaa mukaan kaikki 373 merkkiä. Lopuksi näet listan merkeistä, jotka menivät väärin, joten tiedät, mitä kannattaa kerrata.
+Liikennemerkkitestissä tunnistat kymmenen merkkiä kuvasta neljän vaihtoehdon joukosta. Voit rajata kysymykset yhteen merkkiryhmään, kuten varoitusmerkkeihin, tai ottaa mukaan merkit kaikista ryhmistä. Lopuksi näet listan merkeistä, jotka menivät väärin, joten tiedät, mitä kannattaa kerrata.
 
 [Aloita liikennemerkkitesti](/liikennemerkkitesti/)
 

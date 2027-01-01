@@ -6,9 +6,9 @@ crumb: Road signs
 lead: Every road sign in the Finnish Road Traffic Act 729/2018, with its official code and its name in English, Finnish and Swedish.
 layout: sign-list
 fi: /liikennemerkit/
-updated: 2026-12-08
+updated: 2027-01-01
 sources:
-  - 'Road Traffic Act 729/2018, sections 75–83 and annex 3 (Finlex, in Finnish) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
+  - 'Road Traffic Act 729/2018, sections 75–83 and 195 and annex 3 (Finlex, in Finnish, checked 1 January 2027) | https://www.finlex.fi/fi/lainsaadanto/2018/729'
   - 'Väylävirasto: All road signs | https://vayla.fi/en/transport-network/road-signs/all-road-signs'
 ---
 
@@ -32,7 +32,7 @@ Most warning signs (A) are easy to recognise: they are triangles with a yellow b
 
 ### How many road signs are there in Finland?
 
-This list has 373 signs and sign variants in the nine groups A–I. The total depends on whether you count variants of the same sign, such as the bends to the left and to the right, separately.
+This list has 373 signs and sign variants in the nine groups A–I. The total depends on whether you count variants of the same sign, such as the bends to the left and to the right, separately. The additional panels H14 and H15 are in the list, but they were valid only until 28 February 2025.
 
 ### What does a sign code such as C37 mean?
 

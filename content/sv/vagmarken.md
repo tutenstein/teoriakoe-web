@@ -6,9 +6,9 @@ crumb: Vägmärken
 lead: Alla vägmärken i vägtrafiklagen 729/2018, med officiell kod och namn på svenska, finska och engelska.
 layout: sign-list
 fi: /liikennemerkit/
-updated: 2026-12-08
+updated: 2027-01-01
 sources:
-  - 'Vägtrafiklag 729/2018, 75–83 § och bilaga 3 (Finlex) | https://www.finlex.fi/sv/lagstiftning/2018/729'
+  - 'Vägtrafiklag 729/2018, 75–83 §, 195 § och bilaga 3 (Finlex, kontrollerad 1.1.2027) | https://www.finlex.fi/sv/lagstiftning/2018/729'
   - 'Trafikledsverket (Väylävirasto) | https://vayla.fi/'
 ---
 
@@ -32,7 +32,7 @@ De flesta varningsmärken (A) är lätta att känna igen: de är trianglar med g
 
 ### Hur många vägmärken finns det i Finland?
 
-Den här listan har 373 märken och märkesvarianter i de nio grupperna A–I. Antalet beror på om man räknar varianter av samma märke, till exempel kurvan till vänster och kurvan till höger, separat.
+Den här listan har 373 märken och märkesvarianter i de nio grupperna A–I. Antalet beror på om man räknar varianter av samma märke, till exempel kurvan till vänster och kurvan till höger, separat. Tilläggsskyltarna H14 och H15 finns med i listan, men de gällde bara till den 28 februari 2025.
 
 ### Vad betyder en märkeskod som C37?
 

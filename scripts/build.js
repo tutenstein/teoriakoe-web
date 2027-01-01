@@ -7,7 +7,7 @@ import config from '../site.config.js';
 import { Assets } from './lib/assets.js';
 import { parseFrontmatter } from './lib/frontmatter.js';
 import { countMinitest, createMarkdown } from './lib/markdown.js';
-import { adSlot, campaignSlug, checkCampaign, compareTable, minitestList, passCalculator, screenshots, signCards, topicList } from '../templates/components.js';
+import { adSlot, campaignSlug, checkCampaign, compareTable, markingCards, minitestList, passCalculator, screenshots, signCards, signCombos, topicList } from '../templates/components.js';
 import { signCodeSlug } from './lib/text.js';
 import { layout } from '../templates/layout.js';
 import { langOf, ui } from '../templates/i18n.js';
@@ -133,6 +133,7 @@ async function copyStatic() {
   await fs.cp(path.join(root, 'static/signs'), path.join(dist, 'kuvat/merkit'), { recursive: true });
   await fs.cp(path.join(root, 'static/share'), path.join(dist, 'kuvat/liikennemerkit'), { recursive: true });
   await fs.cp(path.join(root, 'static/situations'), path.join(dist, 'kuvat/liikennetilanteet'), { recursive: true });
+  await fs.cp(path.join(root, 'static/markings'), path.join(dist, 'kuvat/tiemerkinnat'), { recursive: true });
   await fs.copyFile(path.join(root, 'static/img/favicon.ico'), path.join(dist, 'favicon.ico'));
   await fs.copyFile(path.join(root, 'static/img/apple-touch-icon.png'), path.join(dist, 'apple-touch-icon.png'));
   await fs.copyFile(path.join(root, 'static/img/icon-512.png'), path.join(dist, 'kuvat/teoriakoe-fi.png'));
@@ -225,7 +226,7 @@ async function main() {
     'quiz-data',
     {
       groups: Object.fromEntries(signData.groups.map((g) => [g.id, g.fi])),
-      signs: signData.signs.map((s) => [s.code, s.nameFi, s.img.src, s.img.width, s.img.height, s.category, s.descFi || '', s.url])
+      signs: signData.signs.filter((s) => !s.repealed).map((s) => [s.code, s.nameFi, s.img.src, s.img.width, s.img.height, s.category, s.descFi || '', s.url])
     }
   );
 
@@ -355,6 +356,7 @@ async function main() {
     signData,
     shareImages,
     servicePoints: await readJson('data/service-points-2027.json'),
+    roadMarkings: await readJson('data/road-markings.json'),
     theoryTopics,
     topicArticles,
     signArticles,
@@ -372,6 +374,8 @@ async function main() {
           aiheet: () => topicList(this),
           laskuri: () => passCalculator(),
           merkit: (codes) => signCards(this, codes),
+          yhdistelma: (signs) => signCombos(this, signs),
+          merkinnat: (ids) => markingCards(this, ids),
           minitestit: () => minitestList(this),
           ...shortcodes
         },

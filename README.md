@@ -88,11 +88,13 @@ content/
     merkit/<CODE>.md     long sign texts (e.g. C37.md); a sign without a file gets a noindex page
   harjoitus/             questions of the practice test, one file per topic
 data/                    copied from the app by `npm run sync` (signs, tips, theory topics only),
-                         plus service-points-2027.json (from Traficom, by hand; see below)
-                         and share-images.json (written by `npm run share-images`)
+                         plus service-points-2027.json (from Traficom, by hand; see below),
+                         road-markings.json (names, texts and alt texts of the road marking
+                         drawings) and share-images.json (written by `npm run share-images`)
 static/                  fonts (WOFF2 subsets), images, sign images, store badges;
                          share/ holds the pictures drawn by `npm run share-images`,
-                         situations/ the drawings of the practice test
+                         situations/ the drawings of the practice test and
+                         markings/ those of the road markings
 src/css, src/js          one stylesheet; small scripts loaded only where needed
 templates/               page templates (plain JS functions returning HTML)
 scripts/                 build, dev server, check, sync, font subsetting
@@ -109,16 +111,17 @@ custom properties only in `site.css`: a script or template that used one by name
 ### Pictures for search engines and shared links
 
 Pages about road signs name a picture of their own signs in `og:image`, in the structured data
-(`primaryImageOfPage`, or `image` for articles) and in the image sitemap. The practice test names
-two of its drawings in `og:image` and in the image sitemap. All other pages use the app banner
+(`primaryImageOfPage`, or `image` for articles) and in the image sitemap. The practice test and
+the article on road markings name a picture of their own drawings. All other pages use the app banner
 (`static/img/og-*.jpg`). `scripts/share-images.js` draws the pictures from `static/signs/` and lists
 them by page in `data/share-images.json`:
 
 - each sign with a text of its own: the sign alone, 1200 × 1200 px, in a file named after it
-  (`liikennemerkki-c28-ohituskielto.png`)
+  (`liikennemerkki-c28-ohituskielto.png`, additional panels `lisakilpi-h25-huoltoajo-sallittu.png`)
 - the sign lists, the sign test, `/liikennesaannot/`, the nine groups and the traffic rule articles
   with `signs:`: up to eight signs, 1200 × 630 px
-- the practice test: two drawings from `static/situations/`, 1200 × 630 px
+- the practice test: two drawings from `static/situations/`, and the article on road markings:
+  three from `static/markings/`, 1200 × 630 px (`DRAWINGS` in the script)
 
 They hold nothing but signs or drawings, because Google's
 [image guide](https://developers.google.com/search/docs/appearance/google-images) advises against
@@ -160,7 +163,13 @@ Frontmatter (between `---` lines):
 Sign texts (`content/liikennemerkit/merkit/C37.md`) also take `summary`, `confused: [C38]`
 (drives the "Testaa itsesi" question) and `related: [C38, C39]`. A sign page is indexed only when
 its text has at least 200 words; otherwise it is built with `noindex,follow` and left out of the
-sitemap. Group F–I pages are expanded in batches of 10–20 the same way.
+sitemap. Groups A–E all have a text; groups F–I get theirs in batches of 10–20. The first batch
+(1.1.2027) is 17 additional panels of group H that people search for.
+
+`data/signs.json` still lists the panels H14 and H15, which the law had only until 28.2.2025.
+`REPEALED` in `templates/signs.js` marks them as repealed on their pages and in the lists in all
+three languages, and keeps them out of the sign test, the "Testaa itsesi" questions and the links
+between signs. Add a code there when the law drops another sign.
 
 In Markdown, `[C38](merkki:C38)` links to a sign page. A paragraph that holds only `{{ad}}`
 places an ad slot. Other paragraph-only components: `{{quiz}}`, `{{harjoitus}}` (the practice test), `{{search}}`, `{{groups}}` and
@@ -171,7 +180,11 @@ providers that run driving tests), `{{koepaikkahaku}}` (the place finder with a 
 book), `{{ajokoepaikat:erikseen}}` and `{{ajokoepaikat:yhdessa}}` (the places where the driving
 test has an address of its own, and the others by region), `{{aiheet}}` (the 14
 theory topics on `/liikennesaannot/`), `{{haku}}` (site search, on the search pages),
-`{{merkit:B5,B6}}` (cards for the named signs; an unknown code stops the build) and
+`{{merkit:B5,B6}}` (cards for the named signs; an unknown code stops the build),
+`{{yhdistelma:C38,H17.1|Pysäköinti kielletty arkisin klo 8–17;…}}` (a sign with its additional
+panels below it and a line that says what they mean together; the text holds no straight quotes),
+`{{merkinnat:K1,K3-oma}}` (cards with the drawings of road markings, by the keys of
+`data/road-markings.json`) and
 `{{minitestit}}` (links to every article that has a minitest, on `/harjoittele/`). A section titled
 `## Usein kysytyt kysymykset` (Swedish pages: `## Vanliga frågor`, English pages:
 `## Frequently asked questions`) with `###`
@@ -310,7 +323,7 @@ now has an article:
 | `/liikennesaannot/ohittaminen-ja-kaistan-kaytto/` | `overtaking` | 19–21, 27, 31–33, 35, 47–48, 61 §, annex 3 and annex 4.1 | C28–C31, E30, F8.1, F8.2 |
 | `/liikennesaannot/moottoritie-ja-moottoriliikennetie/` | `motorway` | 2, 4, 9, 25, 35, 37, 48, 51, 57–62, 163 §, annex 3 and annex 5.1 | E15–E18, E21 |
 | `/liikennesaannot/liikennevalot-ja-liikenteenohjaus/` | `signals` | 2, 5, 8, 10–11, 24, 65, 69, 74 §, annexes 1–3 and annex 4.2 | A23 |
-| `/liikennesaannot/tiemerkinnat/` | `markings` | 2, 8, 35, 37, 84–87, 195 § and annexes 4.1–4.3 | none |
+| `/liikennesaannot/tiemerkinnat/` | `markings` | 2, 8, 35, 37, 84–87, 160, 164, 166, 195 § and annexes 4.1–4.3 | none |
 | `/liikennesaannot/talviajo/` | `winter` | 5, 49, 104–106 § and annex 3, plus two Traficom pages on tyres | A13, C48 |
 | `/liikennesaannot/kuljettajan-kunto/` | `fitness` | 6 a, 17, 17 a, 37, 183, 183 a §, Criminal Code chapter 23 sections 3, 4, 8, 9 and 12, Driving Licence Act sections 4, 17, 20–21 and 64 | none |
 | `/liikennesaannot/ajoneuvon-kunto-ja-varusteet/` | `vehicle` | 6, 13, 56–57, 101, 107–110, 182 §, Vehicle Act sections 12–13, 44, 149–151, 159 and 198, plus Traficom's page on inspection intervals | none |
