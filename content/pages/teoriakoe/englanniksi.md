@@ -5,13 +5,14 @@ h1: Teoriakoe englanniksi ja ruotsiksi
 crumb: Englanniksi ja ruotsiksi
 lead: Teoriakokeen kielet ovat suomi, ruotsi ja englanti. Tältä sivulta näet, mitä vaihtoehtoja on, jos mikään niistä ei ole vahva kielesi.
 published: 2026-12-08
-updated: 2026-12-30
+updated: 2027-01-01
 disclaimer: true
 ctaTitle: Harjoittele samalla kielellä kuin teet kokeen
 ctaText: Teoriakoe FI -sovelluksessa voit vaihtaa kielen suomen, ruotsin ja englannin välillä, ja käännetyssä kysymyksessä näet myös alkuperäisen suomenkielisen tekstin. Lataaminen on ilmaista.
 sources:
-  - 'Traficom: Kuljettajantutkinto (tarkistettu 30.12.2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto'
-  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat (päivitetty 21.12.2026) | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat'
+  - 'Traficom: Kuljettajantutkinnon teoriakoe (päivitetty 31.12.2026, tarkistettu 1.1.2027) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinnon-teoriakoe'
+  - 'Traficomin määräys kuljettajantutkinnon teoriakokeesta, voimassa 29.5.2026 alkaen (Finlex) | https://www.finlex.fi/api/media/authority-regulation/922379/mainPdf/main.pdf'
+  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat (päivitetty 1.1.2027) | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat'
 ---
 
 ## Kolme koekieltä
@@ -32,9 +33,16 @@ Suullisen kokeen voi tehdä myös terveydellisistä syistä: jos olet kuuro tai 
 
 ## Tulkki teoriakokeessa
 
-Tulkkia saa käyttää vain suullisessa kokeessa ja vain kahdessa tilanteessa: äidinkielesi on muu kuin suomi, ruotsi tai englanti etkä hallitse hyvin mitään näistä kielistä, tai olet kuuro ja äidinkielesi on viittomakieli.
+Tulkkia saa käyttää kahdessa tilanteessa:
 
-Tulkki osoittaa pätevyytensä oppilaitoksen eli yliopiston, ammattikorkeakoulun tai ammatillisen oppilaitoksen antamalla tutkintotodistuksella. Varmista pätevyys etukäteen, sillä jos sitä ei voida koetilanteessa varmistaa, tulkki ei pääse koetilaisuuteen. Tulkin kustannukset maksaa kokeen suorittaja. Kun tarvitset tulkkia, varaa koeaika puhelimitse.
+- Äidinkielesi on muu kuin suomi, ruotsi tai englanti etkä hallitse hyvin mitään näistä kielistä. Traficomin mukaan tulkki voi silloin olla mukana sekä tavallisessa että suullisessa teoriakokeessa.
+- Olet kuuro ja äidinkielesi on viittomakieli. Silloin tulkkia voi käyttää suullisessa kokeessa.
+
+Lisäksi Traficom voi myöntää poikkeuksen, jos tarvitset tulkkia terveydellisestä syystä.
+
+Kun tulkki on mukana, teet kokeen erillisessä tilassa, jossa ovat lisäksi vain kokeen vastaanottaja ja tulkki.
+
+Tulkki osoittaa pätevyytensä oppilaitoksen eli yliopiston, ammattikorkeakoulun tai ammatillisen oppilaitoksen antamalla tutkintotodistuksella. Määräyksen mukaan pätevyyden osoittaa myös merkintä auktorisoitujen kääntäjien rekisterissä tai oikeustulkkirekisterissä. Varmista pätevyys etukäteen, sillä jos sitä ei voida koetilanteessa varmistaa, tulkki ei pääse koetilaisuuteen. Tulkin kustannukset maksaa kokeen suorittaja. Kun tarvitset tulkkia, varaa koeaika puhelimitse. Jos syynä on kieli, kysy samalla, kumpi koe sinulle varataan: tavallinen koe maksaa 46 euroa ja aikaa on 30 minuuttia, suullinen maksaa 119 euroa ja aikaa on 60 minuuttia.
 
 Vastaanottaja tarkistaa tulkin henkilöllisyyden ennen kokeen alkua. Kokeessa vastaanottaja lukee kysymykset ääneen ja tulkki kääntää ne. Sekä tulkki että kokelas saavat ottaa mukaan painetun sanakirjan, joka tarkastetaan ennen koetta. Jos kokeen aikana herää epäily vilpistä, vastaanottaja poistaa tulkin tilaisuudesta, mutta kokelas saa tehdä kokeen loppuun.
 
@@ -58,7 +66,7 @@ Voi. Traficomin mukaan kokeen kieli voi olla suomi, ruotsi tai englanti.
 
 ### Voiko teoriakokeen tehdä jollain muulla kielellä?
 
-Kokeen kielet ovat suomi, ruotsi ja englanti. Jos äidinkielesi on jokin muu etkä hallitse hyvin mitään näistä kolmesta, voit tehdä suullisen kokeen, jossa pätevä tulkki kääntää vastaanottajan ääneen lukemat kysymykset.
+Kokeen kielet ovat suomi, ruotsi ja englanti. Jos äidinkielesi on jokin muu etkä hallitse hyvin mitään näistä kolmesta, voit ottaa mukaan pätevän tulkin. Vastaanottaja lukee kysymykset ääneen, ja tulkki kääntää ne.
 
 ### Kuka maksaa tulkin?
 

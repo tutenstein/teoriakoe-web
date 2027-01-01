@@ -6,7 +6,7 @@ h1: Teoriakoe
 crumb: Teoriakoe
 lead: Teoriakoe on kuljettajantutkinnon ensimmäinen osa. Tältä sivulta löydät kokeen pisterajat, koepaikat vuodelle 2027 ja oppaat kokeen jokaiseen vaiheeseen.
 published: 2026-11-05
-updated: 2026-12-31
+updated: 2027-01-01
 disclaimer: true
 cta: false
 facts:
@@ -30,7 +30,7 @@ changes:
   - 2027-01-04T12:00 | 4.1.2027 klo 12 alkaen | Uudet palvelupisteet ovat käytössä 43 paikkakunnalla, ja niitä ylläpitää kolme palveluntuottajaa. | /teoriakoe/varaaminen/
   - 2027-01 | Vuoden 2027 alusta | Teoriakoe tehdään valvotussa ryhmätilaisuudessa. Osallistujat aloittavat yhtä aikaa, ja koetilassa on tallentava kameravalvonta. | /teoriakoe/varaaminen/#teoriakoe-ryhmatilaisuutena
 sources:
-  - Traficom: Kuljettajantutkinto | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto
+  - 'Traficom: Kuljettajantutkinnon teoriakoe (päivitetty 31.12.2026, tarkistettu 1.1.2027) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinnon-teoriakoe'
   - Traficom: Henkilöauton ajokortin hankkiminen | https://www.traficom.fi/fi/autoilijat/ajokortit/henkiloauton-ajokortin-hankkiminen
   - Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiointipaikat | https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat
   - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelut uudistuvat – vinkkejä asiointiin (4.12.2026) | https://www.traficom.fi/fi/uutiset/tieliikenteen-tutkinto-ja-lupapalvelut-uudistuvat-vinkkeja-asiointiin'
@@ -52,6 +52,8 @@ Henkilöauton eli B-luokan teoriakokeeseen voit osallistua aikaisintaan kuukautt
 - kuvallisen henkilötodistuksen, kuten passin tai henkilökortin
 - paperisen todistuksen ensimmäisen ajokortin suorittajan koulutuksesta, jos kyseessä on ensimmäinen ajokorttisi.
 
+Tule paikalle viimeistään 15 minuuttia ennen kokeen alkua.
+
 Ajokiellossa olevana et voi osallistua kokeeseen. Jos sinulla on ikäpoikkeuslupa, pääset teoriakokeeseen kuukautta ennen 17-vuotispäivääsi.
 
 ## Kun koe on tehty
@@ -66,9 +68,13 @@ Teoriakokeeseen valmistaudut parhaiten kertaamalla [liikennesäännöt aiheittai
 
 Suomeksi, ruotsiksi tai englanniksi. Suullisessa kokeessa tutkinnon vastaanottaja voi lukea kysymykset ääneen jollakin näistä kielistä. Tietyissä tilanteissa kokeessa voi käyttää tulkkia. Kielistä, suullisesta kokeesta ja tulkin käytöstä kerrotaan tarkemmin sivulla [Teoriakoe englanniksi ja ruotsiksi](/teoriakoe/englanniksi/).
 
+### Mitä teoriakokeeseen pitää ottaa mukaan?
+
+Kuvallinen henkilötodistus ja ensimmäistä ajokorttia varten paperinen todistus koulutuksesta. Alaikäinen tarvitsee lisäksi huoltajan suostumuksen, jos ajokortin voi saada alle 18-vuotiaana. Koko luettelo ja koetilassa kielletyt tavarat ovat kohdassa [Ota nämä mukaan koepäivänä](/teoriakoe/varaaminen/#ota-nama-mukaan-koepaivana).
+
 ### Saako puhelimen viedä koetilaan?
 
-Ei. Matkapuhelimet, kuulokkeet, muut viestintä- ja tallennusvälineet sekä ulkovaatteet jätetään koetilan ulkopuolelle. Vilpistä seuraa kuuden kuukauden kielto osallistua teoriakokeeseen.
+Ei. Matkapuhelimet, kuulokkeet, muut viestintä- ja tallennusvälineet sekä ulkovaatteet ja muut asusteet jätetään koetilan ulkopuolelle. Vilpistä seuraa kuuden kuukauden kielto osallistua teoriakokeeseen.
 
 ### Kuinka kauan hyväksytty teoriakoe on voimassa?
 

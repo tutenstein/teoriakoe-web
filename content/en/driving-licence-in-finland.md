@@ -13,9 +13,10 @@ ctaText: The Teoriakoe FI app has a mock exam in the official format, 989 practi
 sources:
   - 'Traficom: Obtaining a driving licence for a passenger car (checked 30 December 2026) | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/obtaining-driving-licence-passenger-car'
   - 'Traficom: Apply for a driving licence permit for your first driving licence | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/apply-driving-licence-permit-your-first-driving-licence'
-  - 'Traficom: Driving examination | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination'
+  - 'Traficom: The theory test (in Finnish, updated 31 December 2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinnon-teoriakoe'
+  - 'Traficom: The driving test (in Finnish, updated 31 December 2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinnon-ajokoe'
   - 'Traficom: Changes to road transport examination and licensing services – tips for customers (4 December 2026) | https://www.traficom.fi/en/news/changes-road-transport-examination-and-licensing-services-tips-customers'
-  - 'Traficom: Customer prices for road transport examination and licensing services (updated 22 December 2026) | https://www.traficom.fi/en/hinnat/customer-prices-road-transport-examination-and-licensing-services'
+  - 'Traficom: Customer prices for road transport examination and licensing services (updated 1 January 2027) | https://www.traficom.fi/en/hinnat/customer-prices-road-transport-examination-and-licensing-services'
   - 'Ministry of Transport and Communications decree 1292/2026: Traficom fees in 2027 (Finlex, in Finnish) | https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1292'
 ---
 

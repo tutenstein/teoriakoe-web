@@ -11,7 +11,8 @@ sources:
   - Traficom: Henkilöauton ajokortin hankkiminen | https://www.traficom.fi/fi/autoilijat/ajokortit/henkiloauton-ajokortin-hankkiminen
   - Traficom: Hae ajokorttilupaa ensimmäistä ajokorttia varten | https://www.traficom.fi/fi/autoilijat/ajokortit/hae-ajokorttilupaa-ensimmaista-ajokorttia-varten
   - Traficom: Ajokorttilaki uudistuu – mikä muuttuu? | https://www.traficom.fi/fi/autoilijat/ajokortit/ajokorttilaki-uudistuu-mika-muuttuu
-  - Traficom: Kuljettajantutkinto | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto
+  - 'Traficom: Kuljettajantutkinnon teoriakoe (päivitetty 31.12.2026, tarkistettu 1.1.2027) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinnon-teoriakoe'
+  - 'Traficom: Kuljettajantutkinnon ajokoe (päivitetty 31.12.2026, tarkistettu 1.1.2027) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinnon-ajokoe'
   - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelut uudistuvat – vinkkejä asiointiin (4.12.2026) | https://www.traficom.fi/fi/uutiset/tieliikenteen-tutkinto-ja-lupapalvelut-uudistuvat-vinkkeja-asiointiin'
   - Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat
 ---

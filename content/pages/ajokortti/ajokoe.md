@@ -11,11 +11,11 @@ ctaTitle: Kertaa säännöt ennen ajokoetta
 ctaText: Teoriakoe FI -sovelluksessa on tiivis yhteenveto 14 teoria-aiheesta, kaikki 373 liikennemerkkiä ja 140 liikennetilannetta Pelaa ja opi -osiossa. Lataaminen on ilmaista, Premium on vapaaehtoinen.
 sources:
   - 'Traficom: Ajokoeohje, voimassa 1.1.2027 alkaen (annettu 4.12.2026) | https://www.traficom.fi/fi/saadokset/ajokoeohje'
-  - 'Traficom: Kuljettajantutkinto (tarkistettu 30.12.2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto'
+  - 'Traficom: Kuljettajantutkinnon ajokoe (päivitetty 31.12.2026, tarkistettu 1.1.2027) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinnon-ajokoe'
   - 'Traficom: Tutkintoajoneuvojen vaatimukset | https://www.traficom.fi/fi/autoilijat/ajokortit/tutkintoajoneuvojen-vaatimukset'
   - 'Traficom: Henkilöauton ajokortin hankkiminen | https://www.traficom.fi/fi/autoilijat/ajokortit/henkiloauton-ajokortin-hankkiminen'
   - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiointipaikat (päivitetty 22.12.2026, tarkistettu 30.12.2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat'
-  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat (päivitetty 21.12.2026) | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat'
+  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat (päivitetty 1.1.2027) | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat'
   - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelut uudistuvat – vinkkejä asiointiin (4.12.2026) | https://www.traficom.fi/fi/uutiset/tieliikenteen-tutkinto-ja-lupapalvelut-uudistuvat-vinkkeja-asiointiin'
   - 'Traficom: Sopimukset tieliikenteen tutkinto- ja lupapalveluista on solmittu (23.6.2026) | https://www.traficom.fi/fi/uutiset/sopimukset-tieliikenteen-tutkinto-ja-lupapalveluista-solmittu'
   - 'Traficom: Perusteluja palvelupisteverkostoon tulevalla sopimuskaudella (27.1.2026, pdf) | https://www.traficom.fi/files/media/file/Perusteluja%20palvelupisteverkostoon%20tulevalla%20sopimuskaudella%20%2827.1.2026%29%201.pdf'

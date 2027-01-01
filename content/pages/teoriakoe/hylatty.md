@@ -5,10 +5,11 @@ h1: Teoriakoe hylätty – mitä seuraavaksi?
 crumb: Teoriakoe hylätty
 lead: Hylätty teoriakoe ei ole harvinaista, eikä se estä saamasta ajokorttia. Palautteesta näet tarkalleen, missä osassa pisteet jäivät vajaiksi, ja sen avulla seuraava yritys on helpompi.
 published: 2026-11-05
-updated: 2026-12-31
+updated: 2027-01-01
 disclaimer: true
 sources:
-  - Traficom: Kuljettajantutkinto | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto
+  - 'Traficom: Kuljettajantutkinnon teoriakoe (päivitetty 31.12.2026, tarkistettu 1.1.2027) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinnon-teoriakoe'
+  - 'Ajokorttilaki 386/2011, 54 a § (Finlex, tarkistettu 1.1.2027) | https://www.finlex.fi/fi/lainsaadanto/2011/386'
   - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelut uudistuvat – vinkkejä asiointiin (4.12.2026) | https://www.traficom.fi/fi/uutiset/tieliikenteen-tutkinto-ja-lupapalvelut-uudistuvat-vinkkeja-asiointiin'
   - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiointipaikat (tarkistettu 31.12.2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/tieliikenteen-tutkinto-ja-lupapalvelujen-asiointipaikat'
   - Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat
@@ -42,13 +43,13 @@ Varmista ennen uutta koetta, että ajokorttilupasi on yhä voimassa. Ensimmäist
 
 ## Jos et ole tyytyväinen arviointiin
 
-Tutkinnon vastaanottajan päätökseen voi hakea oikaisua Traficomilta. Ohje oikaisuvaatimuksen tekemiseen tulee sähköpostiisi koepalautteen liitteenä, joten lue se huolella ennen kuin teet vaatimuksen. Traficom ei luovuta koekysymyksiä kokeen ulkopuolelle, eikä yksittäisiä kysymyksiä käydä läpi. Lisätietoa on Traficomin [kuljettajantutkintosivulla](https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto).
+Tutkinnon vastaanottajan päätökseen voi hakea oikaisua Traficomilta. Ohje oikaisuvaatimuksen tekemiseen tulee sähköpostiisi koepalautteen liitteenä, joten lue se huolella ennen kuin teet vaatimuksen. Palautteessa kerrotaan aihepiireittäin, montako vastausta oli oikein ja montako väärin. Vastaukset arvioidaan automaattisesti. Lisätietoa on Traficomin [teoriakoesivulla](https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinnon-teoriakoe).
 
 ## Usein kysytyt kysymykset
 
 ### Pitääkö hylätyn kokeen jälkeen odottaa ennen uutta yritystä?
 
-Traficomin kuljettajantutkintosivulla ei mainita odotusaikaa tavallisen hylkäyksen jälkeen, vaan ohjeena on kerrata ja varata uusi aika. Poikkeus on vilppi: vilpistä seuraa kuuden kuukauden kielto osallistua teoriakokeeseen, ja sen jälkeen koe on tehtävä suullisena.
+Traficomin ohjeessa ei mainita odotusaikaa tavallisen hylkäyksen jälkeen, vaan siinä neuvotaan kertaamaan ja varaamaan uusi aika. Poikkeus on vilppi: siitä voi seurata kuuden kuukauden kielto osallistua teoriakokeeseen (ajokorttilaki 54 a §). Aiemmin vilpin jälkeen koe piti tehdä suullisena, mutta tämä vaatimus päättyi 31.12.2026.
 
 ### Täytyykö koko koe tehdä uudelleen, jos vain yksi osa hylättiin?
 

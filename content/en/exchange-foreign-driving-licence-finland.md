@@ -14,7 +14,7 @@ sources:
   - 'Traficom: Exchanging a foreign driving licence for a Finnish driving licence (updated 16 December 2026, checked 30 December 2026) | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/exchanging-foreign-driving-licence-finnish-driving-licence'
   - 'Traficom: Driving in Finland with a foreign driving licence | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-finland-foreign-driving-licence'
   - 'Traficom: Service points for road transport examination and licensing services | https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/service-points-road-transport-examination-and-licensing-services'
-  - 'Traficom: Customer prices for road transport examination and licensing services (updated 22 December 2026) | https://www.traficom.fi/en/hinnat/customer-prices-road-transport-examination-and-licensing-services'
+  - 'Traficom: Customer prices for road transport examination and licensing services (updated 1 January 2027) | https://www.traficom.fi/en/hinnat/customer-prices-road-transport-examination-and-licensing-services'
   - 'Ministry of Transport and Communications decree 1292/2026: Traficom fees in 2027 (Finlex, in Finnish) | https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1292'
 ---
 

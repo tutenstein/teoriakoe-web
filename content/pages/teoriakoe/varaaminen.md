@@ -5,7 +5,7 @@ h1: Teoriakokeen varaaminen ja koepaikat 2027
 crumb: Varaaminen ja koepaikat
 lead: Teoriakokeet järjestää 4.1.2027 alkaen CityKuljettajat tai DEKRA Ajolupa sen mukaan, millä paikkakunnalla teet kokeen. Ajan varaat suoraan järjestäjältä.
 published: 2026-12-08
-updated: 2026-12-31
+updated: 2027-01-01
 disclaimer: true
 ctaTitle: Harjoittele ennen koeaikaa
 ctaText: Teoriakoe FI -sovelluksessa on harjoituskoe koerakenteen mukaan ja ilmainen pikatesti joka päivä. Lataaminen on ilmaista, ja Premium avaa kaikki harjoituskokeet.
@@ -15,8 +15,9 @@ sources:
   - 'Traficom: Sopimukset tieliikenteen tutkinto- ja lupapalveluista on solmittu (23.6.2026) | https://www.traficom.fi/fi/uutiset/sopimukset-tieliikenteen-tutkinto-ja-lupapalveluista-solmittu'
   - 'Traficom: Traficom on valinnut palveluntuottajat tieliikenteen tutkinto- ja lupapalveluihin (8.5.2026) | https://www.traficom.fi/fi/uutiset/traficom-valinnut-palveluntuottajat-tieliikenteen-tutkinto-ja-lupapalveluihin'
   - 'Traficom: Henkilöauton ajokortin hankkiminen | https://www.traficom.fi/fi/autoilijat/ajokortit/henkiloauton-ajokortin-hankkiminen'
-  - 'Traficom: Kuljettajantutkinto | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto'
-  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat (päivitetty 21.12.2026) | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat'
+  - 'Traficom: Kuljettajantutkinnon teoriakoe (päivitetty 31.12.2026, tarkistettu 1.1.2027) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinnon-teoriakoe'
+  - 'Traficomin määräys kuljettajantutkinnon teoriakokeesta, voimassa 29.5.2026 alkaen (Finlex) | https://www.finlex.fi/api/media/authority-regulation/922379/mainPdf/main.pdf'
+  - 'Traficom: Tieliikenteen tutkinto- ja lupapalvelujen asiakashinnat (päivitetty 1.1.2027) | https://www.traficom.fi/fi/hinnat/tieliikenteen-tutkinto-ja-lupapalvelujen-asiakashinnat'
   - 'Liikenne- ja viestintäministeriön asetus 1292/2026: Traficomin maksut vuonna 2027 (Finlex) | https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1292'
 ---
 
@@ -53,15 +54,28 @@ Palveluntuottajien numerot ja linkit on koottu Traficomin asiointipaikkasivulta.
 
 ## Teoriakoe ryhmätilaisuutena
 
-Vuoden 2027 alusta teoriakokeet pidetään valvottuina ryhmäkoetilaisuuksina. Samassa tilassa tekee koetta useampi kokelas, ja kaikki aloittavat yhtä aikaa. Jokainen vastaa omaan kokeeseensa itsenäisesti ja saa lähteä, kun on valmis. Paikalla on aina valvoja, ja tilassa on tallentava kameravalvonta. Traficomin mukaan muutoksella halutaan parantaa kokeiden luotettavuutta.
+Vuoden 2027 alusta teoriakokeet pidetään valvottuina ryhmäkoetilaisuuksina. Samassa tilaisuudessa on enintään 10 kokelasta, ja kaikki aloittavat yhtä aikaa. Jokainen vastaa omaan kokeeseensa itsenäisesti ja saa lähteä, kun on valmis. Paikalla on aina valvoja, ja tilassa on tallentava kameravalvonta. Traficomin mukaan muutoksella halutaan parantaa kokeiden luotettavuutta.
 
-Kysymysten määrä ja pisterajat on kuvattu Traficomin kuljettajantutkintosivulla: B-luokan kokeessa on 70 kysymystä kolmessa osassa, ja vastausaikaa on 30 minuuttia. Osiot ja sallitut virheet on avattu sivulla [teoriakokeen kysymykset ja rakenne](/teoriakoe/kysymykset/).
+Kysymysten määrä ja pisterajat on kuvattu Traficomin teoriakoesivulla: B-luokan kokeessa on 70 kysymystä kolmessa osassa, ja vastausaikaa on 30 minuuttia. Osiot ja sallitut virheet on avattu sivulla [teoriakokeen kysymykset ja rakenne](/teoriakoe/kysymykset/).
 
 ## Ota nämä mukaan koepäivänä
 
-Traficomin ohjeen mukaan henkilöllisyys tarkistetaan ennen koetta, joten varaa mukaan passi tai henkilökortti. Jos suoritat ensimmäistä ajokorttiasi, tarvitset lisäksi paperisen todistuksen ensimmäisen ajokortin suorittajan koulutuksesta. Ajokorttiluvan voimassaolon palveluntuottaja tarkistaa itse Traficomin järjestelmästä.
+Tule palvelupisteeseen viimeistään 15 minuuttia ennen kokeen alkua. Traficomin ohjeen mukaan tarvitset
 
-Tavarat jätetään koetilan ulkopuolelle ennen kuin koe alkaa. Kuka kokeeseen pääsee ja missä iässä, kerrotaan [teoriakokeen pääsivulla](/teoriakoe/).
+- kuvallisen henkilötodistuksen, kuten passin tai henkilökortin
+- paperisen todistuksen ensimmäisen ajokortin suorittajan koulutuksesta (EAS), jos sinulla ei ole aiempaa ajokorttia
+- huoltajan suostumuksen, jos olet alaikäinen ja suoritat ajokorttia, jonka voi saada alle 18-vuotiaana
+- oppilaitoksen koulutustodistuksen tai hyväksymisasiakirjan ja huoltajan suostumuksen, jos suoritat B-korttia ammatillisessa koulutuksessa 17-vuotiaana.
+
+Ajokorttilupaa ei tarvitse tuoda, sillä palveluntuottaja tarkistaa sen voimassaolon Traficomin järjestelmästä. Kuka kokeeseen pääsee ja missä iässä, kerrotaan [teoriakokeen pääsivulla](/teoriakoe/).
+
+### Mitä koetilaan ei saa viedä
+
+Matkapuhelin, kuulokkeet, muut viestintä- ja tallennusvälineet, ulkovaatteet ja muut asusteet jätetään koetilan ulkopuolelle. Jos et luovuta niitä tai henkilöllisyyttäsi ei voida varmistaa, et pääse kokeeseen. Poikkeuksia on kolme:
+
+- **Päähineet ja peruukit:** uskonnollinen päähine ja terveydellisestä syystä käytettävä päähine tai peruukki ovat sallittuja. Ne tarkistetaan ennen koetta. Kasvot peittävä asuste riisutaan henkilöllisyyden tarkastamista varten.
+- **Terveyden seuranta:** laitteen, jota tarvitset esimerkiksi verensokerin seurantaan, saat ottaa mukaan, kun näytät siitä lääkärinlausunnon tai sairauskertomuksen merkinnän. Kerro valvojalle ennen kuin käytät laitetta kokeen aikana.
+- **Sanakirja:** jos äidinkielesi on muu kuin suomi, ruotsi tai englanti ja teet kokeen suullisena tai tulkin kanssa, saat ottaa mukaan painetun sanakirjan. Sekin tarkastetaan ennen koetta.
 
 ## Jos olet jo aloittanut ajokortin suorittamisen
 

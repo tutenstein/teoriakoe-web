@@ -15,7 +15,7 @@ sources:
   - 'Ajoneuvolaki 82/2021, 12 § (Finlex, tarkistettu 15.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2021/82'
   - 'Rikoslaki 39/1889, 23 luvun 3 ja 12 § (Finlex, tarkistettu 14.12.2026) | https://www.finlex.fi/fi/lainsaadanto/1889/39'
   - 'Pelastuslaki 379/2011, 3 § (Finlex, tarkistettu 15.12.2026) | https://www.finlex.fi/fi/lainsaadanto/2011/379'
-  - 'Traficom: Kuljettajantutkinto (teoriakokeen kysymysmäärät ja pisterajat, tarkistettu 31.12.2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto'
+  - 'Traficom: Kuljettajantutkinnon teoriakoe (kysymysmäärät ja pisterajat, tarkistettu 1.1.2027) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinnon-teoriakoe'
 ---
 
 {{harjoitus}}

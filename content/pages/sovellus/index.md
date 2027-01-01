@@ -64,7 +64,7 @@ Premium avaa kaikki harjoituskokeet ja harjoitustehtävät, harjoittelun aiheitt
 
 ### Ovatko harjoituskysymykset samoja kuin oikeassa teoriakokeessa?
 
-Eivät. Sovelluksen tehtävät ovat teoriakokeen tyylisiä harjoituskysymyksiä, mutta ne eivät ole varsinaisen kokeen kysymyksiä. Harjoituskoe noudattaa koerakennetta, jossa on kolme osiota, 70 tehtävää ja yhteinen 30 minuutin aika. Kokeen ajantasaiset tiedot kannattaa aina tarkistaa [Traficomin kuljettajantutkintosivulta](https://traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto).
+Eivät. Sovelluksen tehtävät ovat teoriakokeen tyylisiä harjoituskysymyksiä, mutta ne eivät ole varsinaisen kokeen kysymyksiä. Harjoituskoe noudattaa koerakennetta, jossa on kolme osiota, 70 tehtävää ja yhteinen 30 minuutin aika. Kokeen ajantasaiset tiedot kannattaa aina tarkistaa [Traficomin teoriakoesivulta](https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinnon-teoriakoe).
 
 ### Toimiiko sovellus ilman verkkoyhteyttä?
 

@@ -6,16 +6,17 @@ crumb: Teoriprov
 lead: Hur teoriprovet för kategori B går till, på vilka språk du kan avlägga det, hur tidsbokningen fungerar från januari 2027 och vad provet kostar.
 fi: /teoriakoe/
 published: 2026-12-08
-updated: 2026-12-31
+updated: 2027-01-01
 disclaimer: true
 ctaTitle: Öva på provets upplägg på svenska
 ctaText: Appen Teoriakoe FI har ett provtest med samma tre delar och samma tid på 30 minuter, plus 989 övningsuppgifter. Det är gratis att ladda ned appen. Premium låser upp alla provtest, och från version 1.10.0 är det första gratis.
 sources:
-  - 'Traficom: Förarexamen (kontrollerad 30.12.2026) | https://www.traficom.fi/sv/bilister/korkort/forarexamen'
+  - 'Traficom: Teoriprov för förarexamen (uppdaterad 31.12.2026, kontrollerad 1.1.2027) | https://www.traficom.fi/sv/bilister/korkort/teoriprov-forarexamen'
+  - 'Traficoms föreskrift om teoriprovet, i kraft från 29.5.2026 (Finlex, på finska) | https://www.finlex.fi/api/media/authority-regulation/922379/mainPdf/main.pdf'
   - 'Traficom: Att skaffa körkort för personbil | https://www.traficom.fi/sv/bilister/korkort/att-skaffa-korkort-personbil'
   - 'Traficom: Examens- och tillståndstjänsterna inom vägtrafiken förnyas – tips för ärendehanteringen (4.12.2026) | https://www.traficom.fi/sv/nyheter/examens-och-tillstandstjansterna-inom-vagtrafiken-fornyas-tips-arendehanteringen'
   - 'Traficom: Serviceställen för examens- och tillståndstjänster inom vägtrafiken | https://www.traficom.fi/sv/bilister/korkort/servicestallen-examens-och-tillstandstjanster-inom-vagtrafiken'
-  - 'Traficom: Kundpriser för examens- och tillståndstjänster inom vägtrafiken (uppdaterad 21.12.2026) | https://www.traficom.fi/sv/traficoms-priser-och-avgifter/kundpriser-examens-och-tillstandstjanster-inom-vagtrafiken'
+  - 'Traficom: Kundpriser för examens- och tillståndstjänster inom vägtrafiken (uppdaterad 1.1.2027) | https://www.traficom.fi/sv/traficoms-priser-och-avgifter/kundpriser-examens-och-tillstandstjanster-inom-vagtrafiken'
   - 'Kommunikationsministeriets förordning 1292/2026: Traficoms avgifter år 2027 (Finlex) | https://www.finlex.fi/sv/lagstiftning/forfattningssamling/2026/1292'
 ---
 
@@ -49,7 +50,14 @@ I ett muntligt teoriprov är svarstiden 60 minuter, och examensmottagaren kan l�
 
 ### Tolk i provet
 
-Tolk får användas endast i det muntliga provet och endast i två fall: ditt modersmål är något annat än finska, svenska eller engelska och du behärskar inte något av dessa språk väl, eller du är döv och ditt modersmål är teckenspråk. Tolken påvisar sin kompetens med ett examensbetyg från ett universitet, en yrkeshögskola eller en yrkesläroanstalt, och du betalar själv kostnaderna för tolken. Kontrollera behörigheten på förhand, eftersom en tolk vars behörighet inte kan säkerställas inte får närvara vid provet. Om du behöver tolk ska du boka tid för provet per telefon.
+Tolk får användas i två fall:
+
+- Ditt modersmål är något annat än finska, svenska eller engelska och du behärskar inte något av dessa språk väl. Enligt Traficom kan tolken då vara med både vid ett vanligt och vid ett muntligt teoriprov.
+- Du är döv och ditt modersmål är teckenspråk. Då kan tolken vara med vid ett muntligt prov.
+
+Dessutom kan Traficom bevilja undantag om du behöver tolk av hälsoskäl.
+
+Med tolk avlägger du provet i en separat lokal där bara mottagaren av provet och tolken är närvarande. Tolken påvisar sin kompetens med ett examensbetyg från ett universitet, en yrkeshögskola eller en yrkesläroanstalt, och du betalar själv kostnaderna för tolken. Enligt föreskriften duger också en anteckning i registret över auktoriserade translatorer eller i registret över rättstolkar. Kontrollera behörigheten på förhand, eftersom en tolk vars behörighet inte kan säkerställas inte får närvara vid provet. Om du behöver tolk ska du boka tid för provet per telefon. Om orsaken är språket, fråga samtidigt vilketdera provet som bokas för dig: det vanliga provet kostar 46 euro och svarstiden är 30 minuter, det muntliga kostar 119 euro och svarstiden är 60 minuter.
 
 Dispenser för distanstolkning eller från behörighetskravet för tolk beviljas inte längre, och enligt Traficom gäller tidigare beviljade dispenser inte efter 31.12.2026. År 2027 ska tolken alltså vara behörig och på plats vid provet.
 
@@ -69,13 +77,17 @@ Alla 43 orter och adresser finns på vår sida [Koepaikat ja varaaminen 2027](/t
 
 ### Prov i grupp från 2027
 
-Från början av 2027 ordnas teoriprovet som ett övervakat provtillfälle i grupp. Flera deltagare avlägger sina egna prov i samma lokal, alla börjar samtidigt och du får lämna lokalen när du är klar. I provlokalen finns alltid en övervakare och inspelande kameraövervakning.
+Från början av 2027 ordnas teoriprovet som ett övervakat provtillfälle i grupp. Högst 10 deltagare avlägger sina egna prov i samma lokal, alla börjar samtidigt och du får lämna lokalen när du är klar. I provlokalen finns alltid en övervakare och inspelande kameraövervakning.
 
 Om du har påbörjat körkortet före förändringen gäller de delar du redan har avlagt och ditt körkortstillstånd fortfarande. Du kan fortsätta på vilket serviceställe som helst som erbjuder tjänsten.
 
 ## På provdagen
 
-Ta med ett identitetsbevis med fotografi, till exempel pass eller identitetskort, och för det första körkortet intyget i pappersform över EAS-utbildningen. Dina tillhörigheter lämnas utanför provlokalen, bland annat mobiltelefoner, hörlurar, andra kommunikations- eller lagringsmedel, ytterkläder och andra accessoarer. Religiösa huvudbonader samt huvudbonader och peruker som används av hälsoskäl är tillåtna, och de kontrolleras innan du går in.
+Kom senast 15 minuter innan provet börjar. Ta med ett identitetsbevis med fotografi, till exempel pass eller identitetskort, och för det första körkortet intyget i pappersform över EAS-utbildningen. Om du avlägger körkort för kategori B inom yrkesutbildningen vid 17 års ålder behöver du också ett utbildningsintyg eller godkännandedokument från läroanstalten och vårdnadshavarens samtycke. Dina tillhörigheter lämnas utanför provlokalen, bland annat mobiltelefoner, hörlurar, andra kommunikations- eller inspelningsmedel, ytterkläder och andra accessoarer. Religiösa huvudbonader samt huvudbonader och peruker som används av hälsoskäl är tillåtna, och de kontrolleras innan du går in. Om du inte lämnar ifrån dig dina saker eller om din identitet inte kan fastställas, får du inte delta i provet.
+
+En anordning som du behöver för att följa ditt hälsotillstånd får du ta med om du visar upp ett läkarutlåtande eller en anteckning i sjukjournalen. Berätta för övervakaren innan du använder den under provet.
+
+Om ditt modersmål är något annat än finska, svenska eller engelska och du avlägger provet muntligt eller med tolk får du också ta med en tryckt ordbok. Den kontrolleras före provet.
 
 Fusk, till exempel att kopiera provuppgifter eller avlägga provet för någon annan, leder till ett sex månaders förbud att delta i teoriprovet.
 
@@ -89,6 +101,8 @@ Serviceställena tar ut Traficoms kundpriser, så priset är detsamma oavsett vi
 | Muntligt teoriprov | 119 € |
 | Muntligt teoriprov av hälsoskäl | 46 € |
 | Avbokning av muntligt teoriprov | 50 % av priset |
+
+För ett muntligt prov tas avbokningsavgiften ut om du uteblir, kommer för sent eller avbokar mindre än 12 timmar innan provet börjar, eller om provet inte kan genomföras av en orsak som beror på dig. Om du insjuknar plötsligt och lämnar in ett intyg från hälso- och sjukvården tas den inte ut.
 
 Avgifterna fastställs i kommunikationsministeriets förordning, som gäller till utgången av 2027.
 
@@ -108,7 +122,7 @@ Högst fyra av de 15 flervalsfrågorna, sju av de 50 bildfrågorna och ett av de
 
 ### Får jag ta med en tolk?
 
-Endast till ett muntligt teoriprov och endast om ditt modersmål är något annat än finska, svenska eller engelska och du inte behärskar något av dessa språk väl, eller om du är döv och ditt modersmål är teckenspråk. Tolken behöver ett examensbetyg, och du betalar själv kostnaderna.
+Ja, om ditt modersmål är något annat än finska, svenska eller engelska och du inte behärskar något av dessa språk väl, eller om du är döv och ditt modersmål är teckenspråk. Tolken måste kunna styrka sin kompetens, och du betalar själv kostnaderna.
 
 ### Var bokar jag teoriprovet 2027?
 

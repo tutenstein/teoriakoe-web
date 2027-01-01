@@ -5,11 +5,11 @@ h1: Teoriakokeen kysymykset ja rakenne
 crumb: Kysymykset ja rakenne
 lead: B-luokan teoriakokeessa on 70 kysymystä kolmessa osassa ja 30 minuuttia aikaa. Jokainen osa arvioidaan erikseen, joten kokeen läpäisy riippuu heikoimmasta osasta.
 published: 2026-11-05
-updated: 2026-12-31
+updated: 2027-01-01
 disclaimer: true
 sources:
-  - 'Traficom: Kuljettajantutkinto (teoriakokeen kysymysmäärät ja pisterajat, tarkistettu 8.12.2026) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinto'
-  - 'Traficomin määräys kuljettajantutkinnosta, voimassa 29.5.2026 alkaen (Finlex) | https://www.finlex.fi/api/media/authority-regulation/922379/mainPdf/main.pdf'
+  - 'Traficom: Kuljettajantutkinnon teoriakoe (päivitetty 31.12.2026, tarkistettu 1.1.2027) | https://www.traficom.fi/fi/autoilijat/ajokortit/kuljettajantutkinnon-teoriakoe'
+  - 'Traficomin määräys kuljettajantutkinnon teoriakokeesta, voimassa 29.5.2026 alkaen (Finlex) | https://www.finlex.fi/api/media/authority-regulation/922379/mainPdf/main.pdf'
 ---
 
 ## Kokeen kolme osaa
@@ -22,7 +22,7 @@ Traficomin mukaan teoriakokeen kysymykset jakautuvat kolmeen osaan. Henkilöauto
 | Kuvakysymykset liikennetilanteista | 50 | 43 | 7 |
 | Riskientunnistamisen kysymykset | 5 | 4 | 1 |
 
-Virheiden enimmäismäärä on laskettu kysymysmäärän ja vähimmäispistemäärän erotuksena. Tiedot on tarkistettu Traficomin sivulta joulukuussa 2026; tarkista ajantasainen taulukko ennen koetta.
+Virheiden enimmäismäärä on laskettu kysymysmäärän ja vähimmäispistemäärän erotuksena. Tiedot on tarkistettu Traficomin sivulta 1.1.2027.
 
 Koko kokeeseen on aikaa 30 minuuttia, ja vastaukset tarkastetaan sähköisesti. Ratkaisevaa on oikeiden vastausten määrä kussakin osassa. Jos yksikin osa jää alle rajan, koko teoriakoe hylätään, vaikka muut osat menisivät virheettä.
 
@@ -61,6 +61,10 @@ Traficom neuvoo valmistautumaan kokeeseen autokouluopettajan tai opetuslupaopett
 ### Onko suullisessa teoriakokeessa enemmän aikaa?
 
 On. Suullisessa kokeessa vastausaika on 60 minuuttia, ja tutkinnon vastaanottaja voi lukea kysymykset ääneen suomeksi, ruotsiksi tai englanniksi. Suulliseen kokeeseen on oltava peruste, esimerkiksi lukihäiriö tai muu terveydellinen syy.
+
+### Montako virhettä mopon teoriakokeessa saa olla?
+
+Yhtä monta kuin henkilöauton kokeessa: enintään neljä monivalinnoissa, seitsemän kuvakysymyksissä ja yksi riskientunnistamisessa. Samat rajat koskevat mopoauton ja traktorin koetta.
 
 ### Ovatko teoriakokeen kysymykset julkisia?
 
